@@ -148,6 +148,11 @@ for _lang in LANGS:
     _mod = importlib.util.module_from_spec(_spec)
     _spec.loader.exec_module(_mod)
     FAQ_SECTIONS[_lang] = _mod.SECTIONS
+_spec = importlib.util.spec_from_file_location('adapters_data', Path(__file__).resolve().parent / 'adapters' / 'adapters_data.py')
+_mod = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_mod)
+ADAPTERS = _mod.L
+ADAPTER_GROUPS = _mod.GROUPS
 FAQ = {_lang: [qa for _, qs in _s for qa in qs] for _lang, _s in FAQ_SECTIONS.items()}
 T['pl']['icon_alt'] = 'Ikona aplikacji Bimmer Dashboard'
 T['en']['icon_alt'] = 'Bimmer Dashboard app icon'
@@ -168,7 +173,8 @@ def app_schema(lang):
         'description': t['home_desc'], 'url': url('home', lang), 'downloadUrl': PLAY, 'installUrl': PLAY,
         'operatingSystem': 'Android 8.0+', 'applicationCategory': 'AutoAndVehicles',
         'inLanguage': lang, 'image': ORIGIN + '/bimmer-dashboard/icon-512.png',
-        'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+        'featureList': [ADAPTERS[lang]['title'] + ': ' + ', '.join(dict.fromkeys(
+            name for g in ('bt', 'wifi', 'usb', 'enet') for name, _, _, _ in ADAPTER_GROUPS[g]))],
         'author': {'@type': 'Organization', 'name': 'Kodzix', 'url': ORIGIN + '/'},
         'publisher': {'@type': 'Organization', 'name': 'Kodzix', 'url': ORIGIN + '/'},
     }
@@ -178,7 +184,7 @@ def faq_schema(lang):
         '@context': 'https://schema.org', '@type': 'FAQPage', '@id': url('faq', lang) + '#faq',
         'url': url('faq', lang), 'inLanguage': lang, 'name': T[lang]['faq_title'],
         'about': {'@id': APP_ID},
-        'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ[lang]],
+        'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a + (' ' + ADAPTERS[lang]['faq_link'] if i in ADAPTER_FAQ else '')}} for i, (q, a) in enumerate(FAQ[lang], 1)],
     }
 
 def shell(lang, kind, title, description, schemas, content):
@@ -222,7 +228,17 @@ def home(lang):
     feats = ''.join(f'<li><strong>{escape(a)}</strong><span>{escape(b)}</span></li>' for a, b in t['features'])
     launch = ''.join(f'<p>{escape(p)}</p>' for p in t['launch'])
     cars = ''.join(f'<p>{escape(p)}</p>' for p in t['cars'])
-    adapters = ''.join(f'<li><strong>{escape(a)}</strong> – {escape(b)}</li>' for a, b in t['adapters'])
+    a = ADAPTERS[lang]
+    def adapter_list(group):
+        rows = ''
+        for name, dk, confirmed, sfx in ADAPTER_GROUPS[group]:
+            label = name + (' ' + a['sfx_' + sfx] if sfx else '')
+            badge = f' <span class="badge">{escape(a["badge"])}</span>' if confirmed else ''
+            rows += f'<li><strong>{escape(label)}</strong>{badge}<span>{escape(a[dk])}</span></li>'
+        return f'<ul class="adapters">{rows}</ul>'
+    adapters = ''.join(f'<li><strong>{escape(x)}</strong> – {escape(y)}</li>' for x, y in t['adapters'])
+    groups = ''.join(f'<h3 id="adapters-{gid}">{escape(a[gk])}</h3>{adapter_list(g)}' + (f'<p>{escape(a["enet_note"])}</p>' if g == 'enet' else '')
+                     for gid, gk, g in (('bluetooth', 'g_bt', 'bt'), ('wifi', 'g_wifi', 'wifi'), ('usb', 'g_usb', 'usb'), ('enet', 'g_enet', 'enet'), ('basic', 'g_basic', 'basic')))
     pro = ''.join(f'<p>{escape(p)}</p>' for p in t['pro'])
     meta = ''.join(f'<span>{escape(m)}</span>' for m in t['meta'])
     content = f'''<div class="hero app-hero"><div class="wrap hero-grid"><div><div class="eyebrow">Kodzix · Android</div><h1>{escape(t['h1'])}</h1>
@@ -233,12 +249,15 @@ def home(lang):
 <section id="features"><h2>{escape(t['s_features'])}</h2><p>{escape(t['features_intro'])}</p><ul class="features">{feats}</ul></section>
 <section id="launch-control"><h2>{escape(t['s_launch'])}</h2>{launch}</section>
 <section id="cars"><h2>{escape(t['s_cars'])}</h2>{cars}</section>
-<section id="adapters"><h2>{escape(t['s_adapters'])}</h2><p>{escape(t['adapters_intro'])}</p><ul>{adapters}</ul><p>{escape(t['adapters_note'])}</p></section>
+<section id="adapters"><h2>{escape(t['s_adapters'])}</h2><p>{escape(t['adapters_intro'])}</p><ul>{adapters}</ul><p>{escape(t['adapters_note'])}</p>
+<div id="supported-adapters"><h3 class="adapters-title">{escape(a['title'])}</h3><p>{escape(a['intro'])}</p>{groups}</div></section>
 <section id="pro"><h2>{escape(t['s_pro'])}</h2>{pro}</section>
 <section id="faq"><h2>{escape(t['s_faq'])}</h2><p>{escape(t['faq_teaser'])}</p><p><a href="{PATHS['faq'][lang]}">{escape(t['to_faq'])}</a></p>
 <div class="cta">{play_button(lang)}<a class="secondary" href="{privacy_path}">{escape(t['privacy'])}</a></div><p class="note">{escape(t['safety'])}</p></section>
 </article></main>'''
     return shell(lang, 'home', t['home_title'], t['home_desc'], [app_schema(lang)], content)
+
+ADAPTER_FAQ = {3, 4, 5, 6}
 
 def faq(lang):
     t = T[lang]
@@ -247,7 +266,8 @@ def faq(lang):
         body = ''
         for q, a in qs:
             n += 1
-            body += f'<h3 id="q{n}">{escape(q)}</h3><p>{escape(a)}</p>'
+            link = f' <a href="{PATHS['home'][lang]}#supported-adapters">{escape(ADAPTERS[lang]["faq_link"])}</a>' if n in ADAPTER_FAQ else ''
+            body += f'<h3 id="q{n}">{escape(q)}</h3><p>{escape(a)}{link}</p>'
         items += f'<section id="s{si}"><h2>{escape(title)}</h2>{body}</section>'
         toc += f'<a href="#s{si}">{escape(title)}</a>'
     content = f'''<div class="hero"><div class="wrap"><div class="eyebrow">Bimmer Dashboard · Kodzix</div><h1>{escape(t['faq_h1'])}</h1>
@@ -260,7 +280,7 @@ CSS = '''/* Bimmer Dashboard app pages - additions to styles.css */
 .app-hero{padding:64px 0 52px}.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:40px;align-items:center}.app-hero h1{font-size:clamp(38px,6vw,62px);line-height:1.1;letter-spacing:-2px;margin:16px 0 10px}.tagline{font-size:22px;margin:0 0 16px;color:var(--text)}.app-icon{width:180px;height:180px;border-radius:40px;border:1px solid var(--line)}
 .cta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:26px}.play{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#04141a;font-weight:700;padding:12px 20px;border-radius:12px;text-decoration:none}.play:hover{filter:brightness(1.08)}.secondary{font-size:15px}
 .features{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 0}.features li{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px 18px;margin:0}.features strong{display:block;margin-bottom:4px}.features span{color:#c7d5df;font-size:14px}
-.language{flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;max-width:640px}.note{font-size:13px;color:var(--muted);margin-top:22px}.faq h2{font-size:24px;margin-top:40px}.faq h3{font-size:18px;margin:28px 0 8px;scroll-margin-top:80px}
+.language{flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;max-width:640px}.note{font-size:13px;color:var(--muted);margin-top:22px}.adapters-title{font-size:20px;margin:32px 0 12px}#supported-adapters h3{font-size:17px;margin:24px 0 8px}ul.adapters{list-style:none;padding:0;display:grid;gap:8px;margin:8px 0 0}ul.adapters li{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:10px 14px;margin:0;overflow-wrap:anywhere}ul.adapters strong{display:inline}ul.adapters li>span:not(.badge){display:block}.badge{display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid var(--accent);border-radius:999px;font-size:11px;color:var(--accent);white-space:nowrap;vertical-align:middle}.faq h2{font-size:24px;margin-top:40px}.faq h3{font-size:18px;margin:28px 0 8px;scroll-margin-top:80px}
 @media(max-width:760px){.top .wrap{flex-wrap:wrap;padding-top:14px;padding-bottom:12px;gap:10px 16px}.site-nav{order:3;width:100%;margin-left:0}.hero-grid{grid-template-columns:1fr}.app-icon{width:110px;height:110px;border-radius:26px;order:-1}.app-hero{padding:36px 0 30px}.app-hero h1{letter-spacing:-1px}.tagline{font-size:18px}.features{grid-template-columns:1fr}.language{width:100%;justify-content:flex-start;gap:6px 14px}}
 '''
 
@@ -273,6 +293,12 @@ Key facts:
 - Platform: Android 8.0 or newer. Free download on Google Play. The app has PRO features, including fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter.
 - Supported cars: BMW E, F, G, I and U series and MINI R, F, J and U series. Available features depend on the model and control units.
 - Adapters: ELM327-compatible Bluetooth (SPP/BLE) or Wi-Fi adapters, USB K+DCAN cable (OTG), ENET cable with USB-Ethernet or ENET Wi-Fi adapter (BMW F, G and I series). Full BMW data comes from an adapter with BMW protocols, e.g. UniCarScan UCSI-2100.
+- Supported adapters, Bluetooth (Classic SPP and BLE): UniCarScan UCSI-2000 / UCSI-2100; OBDLink CX, MX+, LX; vLinker BM, BM+, MC, MC+; Vgate iCar Pro, Vgate IOS-Vlink, V-LINK, Vgate; Veepeak OBDCheck BLE, BLE+; NEXAS NexLink; ELM327 v1.5 / v2.x; Bluetooth K+DCAN adapters that send BMW telegrams directly.
+- Supported adapters, Wi-Fi: ELM327 Wi-Fi; vLinker BM Wi-Fi, MC Wi-Fi; Wi-Fi K+DCAN adapters that send BMW telegrams directly.
+- Supported adapters, USB (OTG): K+DCAN / DCAN USB cable (FTDI FT232R and other FTDI, Prolific PL2303, Silicon Labs CP210x, WCH CH340/CH341, USB CDC).
+- Supported adapters, ENET (BMW F, G and I series): ENET cable with USB-Ethernet adapter; ENET Wi-Fi adapters, e.g. MHD ENET Wi-Fi, bootmod3 (bm3) ENET Wi-Fi, UniCarScan UCSI-3000 ENET Wi-Fi, xA Ultra Wi-Fi, DITUPA OBD Wi-Fi, Exctool ENET Wi-Fi, BMDiag ENET Wi-Fi, KIES ENET Wi-Fi.
+- Basic ELM327 clones over Bluetooth or Wi-Fi work with the app, but may show only some parameters.
+- Full list: {ORIGIN}/bimmer-dashboard/#supported-adapters and the same section on each language version of the app page.
 - Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine or DSC control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing.
 - TPMS (PRO): tyre pressure and temperature for each of the four wheels, read from external Bluetooth TPMS sensors or a USB receiver connected to the phone (not from the OBD port, so independent of the car model); sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
 - Other features: live gauges and charts with recording, acceleration measurement from OBD and GPS, fault codes with descriptions, injector corrections and fuel trims, misfire notification, DPF regeneration status, battery state of health and replacement registration, CBS/SIA service resets, component tests.
