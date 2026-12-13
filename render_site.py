@@ -63,7 +63,7 @@ def main():
     DIST.mkdir(exist_ok=True)
     (DIST / 'index.html').write_text(shell('pl', 'Prywatność i pomoc', 'Bimmer Dashboard: polityka prywatności oraz kontakt z deweloperem Kodzix.', '/', home), encoding='utf-8')
     (DIST / 'app-ads.txt').write_text('google.com, pub-1543055927972919, DIRECT, f08c47fec0942fa0\n', encoding='utf-8')
-    (DIST / 'robots.txt').write_text('User-agent: *\nAllow: /\n', encoding='utf-8')
+    (DIST / 'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: ' + ORIGIN + '/sitemap.xml\n', encoding='utf-8')
     print('Static HTML ready: homepage, Polish/English privacy and deletion pages, app-ads.txt, robots.txt.')
 
 if __name__ == '__main__':
