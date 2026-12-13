@@ -73,8 +73,8 @@ T = {
    'Bimmer Dashboard jest bezpłatny. Można go pobrać z Google Play, a wszystkie funkcje, w tym menu PRO z odczytem błędów, korektami wtryskiwaczy, DPF, akumulatorem, TPMS, hamownią drogową, dekoderem VIN, funkcjami serwisowymi i licznikiem launch control, są dostępne bezpłatnie, bez subskrypcji i bez zakupu.',
   ],
   faq_teaser='Odpowiedzi na najczęstsze pytania o aplikację, adaptery, obsługiwane auta i funkcje.',
-  faq_title='Bimmer Dashboard – pytania i odpowiedzi',
-  faq_desc='Odpowiedzi na pytania o Bimmer Dashboard: aplikacja OBD do BMW E46, licznik launch control, adaptery ELM327, kasowanie błędów, DPF, olej i PRO.',
+  faq_title='Diagnostyka BMW i MINI na Androidzie | FAQ Bimmer Dashboard',
+  faq_desc='Jak podłączyć BMW lub MINI, odczytać błędy i rozpoznać wypalanie DPF? Sprawdź dobór adaptera, odczyty skrzyni GM 5L40 w E46 i licznik Launch Control.',
   faq_h1='Pytania i odpowiedzi',
   faq_intro='Najczęstsze pytania o aplikację Bimmer Dashboard do diagnostyki BMW i MINI na Androida. Szczegóły funkcji są na <a href="/bimmer-dashboard/">stronie aplikacji</a>.',
   back='← Strona aplikacji',
@@ -127,8 +127,8 @@ T = {
    'Bimmer Dashboard is free. It can be downloaded from Google Play, and all features, including the PRO menu with fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter, are available free of charge, with no subscription or purchase.',
   ],
   faq_teaser='Answers to common questions about the app, adapters, supported cars and features.',
-  faq_title='Bimmer Dashboard – questions and answers',
-  faq_desc='Answers about Bimmer Dashboard: an OBD app for BMW E46, the launch control counter, ELM327 adapters, clearing fault codes, DPF, oil and PRO.',
+  faq_title='BMW and MINI diagnostics on Android | Bimmer Dashboard FAQ',
+  faq_desc='How to connect to a BMW or MINI, scan for fault codes and track DPF regeneration. Find adapter tips, E46 GM 5L40 readings and Launch Control counter help.',
   faq_h1='Questions and answers',
   faq_intro='Common questions about the Bimmer Dashboard app for BMW and MINI diagnostics on Android. Feature details are on the <a href="/en/bimmer-dashboard/">app page</a>.',
   back='← App page',
@@ -259,7 +259,14 @@ def home(lang):
 </article></main>'''
     return shell(lang, 'home', t['home_title'], t['home_desc'], [app_schema(lang)], content)
 
-ADAPTER_FAQ = {3, 4, 5, 6}
+ADAPTER_FAQ = {3, 4, 5, 6, 35, 36, 37, 38, 40}
+
+# Keep the existing question numbers stable across language versions and deep links.
+RELATED_FAQ = {
+    1: 51, 4: 35, 5: 37, 6: 38, 9: 56, 10: 41, 11: 43, 13: 63,
+    17: 59, 19: 50, 21: 57, 22: 71, 24: 70, 25: 75, 30: 65,
+    40: 53, 41: 46, 51: 1, 54: 35, 59: 17, 72: 73, 79: 80,
+}
 
 def faq(lang):
     t = T[lang]
@@ -269,15 +276,28 @@ def faq(lang):
         for q, a in qs:
             n += 1
             link = f' <a href="{PATHS['home'][lang]}#supported-adapters">{escape(ADAPTERS[lang]["faq_link"])}</a>' if n in ADAPTER_FAQ else ''
-            body += f'<h3 id="q{n}">{escape(q)}</h3><p>{escape(a)}{link}</p>'
-        items += f'<section id="s{si}"><h2>{escape(title)}</h2>{body}</section>'
+            body += f'<h3 id="q{n}"><a href="#q{n}">{escape(q)}</a></h3><p>{escape(a)}{link}</p>'
+            if n in RELATED_FAQ:
+                target = RELATED_FAQ[n]
+                label = escape(FAQ[lang][target - 1][0])
+                body += f'<a class="related" href="#q{target}">→ {label}</a>'
+        back = f'<a class="back-toc" href="#topics">↑ {escape(t["toc"])}</a>'
+        items += f'<section id="s{si}"><h2>{escape(title)}</h2>{body}{back}</section>'
         toc += f'<a href="#s{si}">{escape(title)}</a>'
     content = f'''<div class="hero"><div class="wrap"><div class="eyebrow">Bimmer Dashboard · Kodzix</div><h1>{escape(t['faq_h1'])}</h1>
 <p class="intro">{t['faq_intro']}</p><div class="cta">{play_button(lang)}<a class="secondary" href="{PATHS['home'][lang]}">{escape(t['back'])}</a></div></div></div>
-<main id="main" class="wrap layout"><nav class="toc" aria-label="{t['toc']}"><strong>{t['toc']}</strong>{toc}</nav><article class="faq">{items}</article></main>'''
+<main id="main" class="wrap layout"><nav class="toc" id="topics" aria-label="{t['toc']}"><strong>{t['toc']}</strong>{toc}</nav><article class="faq">{items}</article></main>'''
     return shell(lang, 'faq', t['faq_title'], t['faq_desc'], [faq_schema(lang)], content)
 
 CSS = '''/* Bimmer Dashboard app pages - additions to styles.css */
+.faq h3 a{color:inherit;text-decoration:none}.faq h3 a:hover,.faq h3 a:focus-visible{text-decoration:underline}
+.faq h3:target,.faq section:target h2{color:var(--accent)}
+.faq .related,.faq .back-toc{display:block;width:fit-content;font-size:14px;line-height:1.55;padding:4px 0}
+.faq .back-toc{margin-top:16px;color:var(--muted)}
+#topics a,.faq h3{overflow-wrap:anywhere}
+@media screen and (min-width:761px){#topics{max-height:calc(100vh - 56px);overflow-y:auto}}
+@media screen and (max-width:480px){#topics{columns:1}#topics a{font-size:14px;padding:7px 0}}
+@media print{.faq .related,.faq .back-toc{display:none}}
 .site-nav{display:flex;gap:18px;font-size:14px;margin-left:auto}.site-nav a{color:var(--muted);text-decoration:none}.site-nav a[aria-current],.site-nav a:hover{color:var(--accent)}
 .app-hero{padding:64px 0 52px}.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:40px;align-items:center}.app-hero h1{font-size:clamp(38px,6vw,62px);line-height:1.1;letter-spacing:-2px;margin:16px 0 10px}.tagline{font-size:22px;margin:0 0 16px;color:var(--text)}.app-icon{width:180px;height:180px;border-radius:40px;border:1px solid var(--line)}
 .cta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:26px}.play{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#04141a;font-weight:700;padding:12px 20px;border-radius:12px;text-decoration:none}.play:hover{filter:brightness(1.08)}.secondary{font-size:15px}
