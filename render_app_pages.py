@@ -136,80 +136,19 @@ T = {
  ),
 }
 
-FAQ = {
- 'pl': [
-  ('Jaka aplikacja OBD do BMW E46?',
-   'Bimmer Dashboard to aplikacja na Androida do diagnostyki BMW, także E46. Pokazuje parametry silnika i skrzyni na żywo, odczytuje i kasuje błędy ze wszystkich modułów E46, a w dieslu mierzy korekty wtryskiwaczy. Łączy się przez adapter ELM327 Bluetooth lub Wi-Fi albo kabel USB K+DCAN.'),
-  ('Jak sprawdzić licznik launch control w BMW M?',
-   'W Bimmer Dashboard otwórz PRO → Skrzynia biegów → Licznik Launch Control i naciśnij odczyt. Aplikacja pokaże liczbę startów z launch control zapisaną w sterowniku skrzyni, silnika albo DSC, razem z historią wcześniejszych odczytów. W sterownikach, które to zapisują, zobaczysz też liczbę resetów licznika lub kasowań statystyk zużycia.'),
-  ('W których autach działa licznik launch control?',
-   'Licznik można odczytać w autach ze skrzynią SMG, SSG lub DKG, np. w BMW M, oraz w wybranych autach ze skrzynią ZF, a także w części aut, w których licznik zapisuje sterownik silnika albo DSC. Dostęp zależy od sterownika i wersji jego oprogramowania, więc nie każde auto z launch control go udostępnia.'),
-  ('Jaki adapter OBD do BMW?',
-   'Bimmer Dashboard działa z adapterami Bluetooth lub Wi-Fi zgodnymi z ELM327, kablem USB K+DCAN oraz ENET (kabel z przejściówką USB-Ethernet albo adapter Wi-Fi ENET) w BMW serii F, G i I. Pełne dane BMW daje adapter z protokołami BMW, np. UniCarScan UCSI-2100.'),
-  ('Czy Bimmer Dashboard działa z ELM327?',
-   'Tak. Aplikacja obsługuje adaptery ELM327 v1.5 i v2.x, także dobre klony, przez Bluetooth klasyczny, BLE lub Wi-Fi. Tani ELM327 może pokazywać tylko część parametrów, a w BMW serii G i U zwykle daje ograniczone dane, bo te auta mają bramkę Ethernet.'),
-  ('Jak skasować błędy w BMW telefonem?',
-   'W Bimmer Dashboard połącz się z autem i otwórz PRO → Odczyt błędów. Aplikacja odczyta kody ze wszystkich modułów razem z opisami. Kasowanie odbywa się po potwierdzeniu, osobno dla wybranego modułu, zaznaczonych modułów albo wszystkich, a potem aplikacja ponownie odczytuje błędy.'),
-  ('Jak sprawdzić stan filtra DPF w BMW?',
-   'W menu PRO → DPF aplikacja pokazuje stan regeneracji, masę sadzy i popiołu, różnicę ciśnień, temperaturę przed filtrem i dystans od ostatniej regeneracji. Powiadamia też, gdy auto zaczyna wypalanie filtra. Zakres danych zależy od sterownika silnika.'),
-  ('Jak sprawdzić ciśnienie w oponach (TPMS) w BMW?',
-   'W Bimmer Dashboard otwórz menu PRO → TPMS. Aplikacja pokaże ciśnienie i temperaturę opon dla każdego koła, odczytane z zewnętrznych czujników TPMS Bluetooth albo z odbiornika USB podłączonego do telefonu. Czujniki przypisuje się do kół, a po ustawieniu progów aplikacja powiadomi o niskim lub wysokim ciśnieniu.'),
-  ('Jak sprawdzić poziom i temperaturę oleju w BMW?',
-   'Poziom oleju, temperaturę oleju silnikowego i temperaturę oleju skrzyni można wyświetlić jako wskaźnik lub kafelek na pulpicie, jeśli sterownik auta udostępnia te dane. W funkcjach serwisowych jest też reset serwisu olejowego (SIA) i reset CBS oleju silnikowego.'),
-  ('Czy Bimmer Dashboard działa z MINI?',
-   'Tak. Aplikacja obsługuje MINI serii R, F, J i U oraz BMW serii E, F, G, I i U. Dostępne funkcje zależą od modelu i sterowników.'),
-  ('Czy aplikacja działa przez ENET?',
-   'Tak, w BMW serii F, G i I. Można użyć kabla ENET z przejściówką USB-Ethernet albo adaptera Wi-Fi ENET; aplikacja sama wyszukuje auto w sieci adaptera albo łączy się z wpisanym ręcznie adresem IP. Starsze BMW serii E nie mają bramki Ethernet.'),
-  ('Czy Bimmer Dashboard jest darmowy?',
-   'Tak, Bimmer Dashboard można pobrać bezpłatnie z Google Play. Aplikacja ma też funkcje PRO, m.in. odczyt błędów, DPF, hamownię drogową, TPMS i licznik launch control.'),
-  ('Jak zmierzyć przyspieszenie 0–100 km/h w BMW?',
-   'Ekran przyspieszenia w menu PRO mierzy czas w zakresach od 0 do 200 km/h, do trzech zakresów naraz. Wynik liczony jest jednocześnie z danych OBD i z GPS, więc można porównać oba pomiary.'),
-  ('Na jakim telefonie działa Bimmer Dashboard?',
-   'Aplikacja działa na telefonach i tabletach z Androidem 8.0 lub nowszym. Bez auta i adaptera można ją wypróbować w trybie demo.'),
-  ('Czy Bimmer Dashboard koduje sterowniki?',
-   'Nie. Aplikacja służy do odczytu danych, błędów i funkcji serwisowych. Zapisuje w aucie tylko to, co wynika z wybranej funkcji, np. kasowanie błędów, reset serwisowy albo rejestrację wymiany akumulatora, zawsze po potwierdzeniu.'),
- ],
- 'en': [
-  ('Which OBD app works with a BMW E46?',
-   'Bimmer Dashboard is an Android app for BMW diagnostics, including the E46. It shows live engine and gearbox parameters, reads and clears faults from all E46 modules, and measures injector corrections on diesel engines. It connects through an ELM327 Bluetooth or Wi-Fi adapter or a USB K+DCAN cable.'),
-  ('How can I check the launch control counter in a BMW M?',
-   'In Bimmer Dashboard open PRO → Gearbox → Launch Control counter and start the reading. The app shows the number of launch control starts stored in the gearbox, engine or DSC control unit, together with the history of earlier readings. For control units that store it, you also see the number of counter resets or wear statistics clearings.'),
-  ('Which cars provide the launch control counter?',
-   'The counter can be read in cars with an SMG, SSG or DKG gearbox, e.g. BMW M models, and in selected cars with a ZF gearbox, as well as in some cars where the engine or DSC control unit stores it. Access depends on the control unit and its software version, so not every car with launch control provides it.'),
-  ('Which OBD adapter do I need for a BMW?',
-   'Bimmer Dashboard works with ELM327-compatible Bluetooth or Wi-Fi adapters, a USB K+DCAN cable, and ENET (an ENET cable with a USB-Ethernet adapter or an ENET Wi-Fi adapter) on BMW F, G and I series. Full BMW data comes from an adapter with BMW protocols, e.g. UniCarScan UCSI-2100.'),
-  ('Does Bimmer Dashboard work with ELM327?',
-   'Yes. The app supports ELM327 v1.5 and v2.x adapters, including good clones, over classic Bluetooth, BLE or Wi-Fi. A cheap ELM327 may show only some parameters, and on BMW G and U series it usually provides limited data because these cars have an Ethernet gateway.'),
-  ('How can I clear BMW fault codes with my phone?',
-   'In Bimmer Dashboard connect to the car and open PRO → Fault reading. The app reads the codes from all modules together with their descriptions. Clearing happens after confirmation, for a selected module, the selected modules or all modules, and the app then reads the faults again.'),
-  ('How can I check the DPF status in a BMW?',
-   'In the PRO → DPF menu the app shows the regeneration status, soot and ash mass, differential pressure, temperature before the filter and the distance since the last regeneration. It also notifies you when the car starts burning off the filter. The available data depends on the engine control unit.'),
-  ('How can I check tyre pressure (TPMS) in a BMW?',
-   'In Bimmer Dashboard open the PRO → TPMS menu. The app shows tyre pressure and temperature for each wheel, read from external Bluetooth TPMS sensors or a USB receiver connected to the phone. Sensors are assigned to wheels, and once you set pressure limits the app alerts you to low or high pressure.'),
-  ('How can I check the oil level and oil temperature in a BMW?',
-   'Oil level, engine oil temperature and gearbox oil temperature can be shown as a gauge or tile on the dashboard if the car control unit provides this data. The service functions also include an oil service reset (SIA) and a CBS engine oil reset.'),
-  ('Does Bimmer Dashboard work with MINI?',
-   'Yes. The app supports MINI R, F, J and U series and BMW E, F, G, I and U series. Available features depend on the model and control units.'),
-  ('Does the app work over ENET?',
-   'Yes, on BMW F, G and I series. You can use an ENET cable with a USB-Ethernet adapter or an ENET Wi-Fi adapter; the app searches for the car on the adapter network or connects to a manually entered IP address. Older BMW E series cars do not have an Ethernet gateway.'),
-  ('Is Bimmer Dashboard free?',
-   'Yes, Bimmer Dashboard is a free download on Google Play. The app also has PRO features, such as fault reading, DPF, the road dyno, TPMS and the launch control counter.'),
-  ('How can I measure 0–100 km/h acceleration in a BMW?',
-   'The acceleration screen in the PRO menu measures times for ranges from 0 to 200 km/h, up to three ranges at once. The result is calculated simultaneously from OBD data and from GPS, so you can compare both measurements.'),
-  ('Which phones run Bimmer Dashboard?',
-   'The app runs on phones and tablets with Android 8.0 or newer. You can try it in demo mode without a car or an adapter.'),
-  ('Does Bimmer Dashboard code control units?',
-   'No. The app is for reading data, faults and service functions. It only writes to the car what the chosen function requires, such as clearing faults, a service reset or battery replacement registration, always after confirmation.'),
- ],
-}
-
 import importlib.util
 for _lang in OTHER_LANGS:
     _spec = importlib.util.spec_from_file_location('i18n_' + _lang, Path(__file__).resolve().parent / 'i18n' / (_lang + '.py'))
     _mod = importlib.util.module_from_spec(_spec)
     _spec.loader.exec_module(_mod)
     T[_lang] = _mod.T
-    FAQ[_lang] = _mod.FAQ
+FAQ_SECTIONS = {}
+for _lang in LANGS:
+    _spec = importlib.util.spec_from_file_location('faq_' + _lang, Path(__file__).resolve().parent / 'faq' / (_lang + '.py'))
+    _mod = importlib.util.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    FAQ_SECTIONS[_lang] = _mod.SECTIONS
+FAQ = {_lang: [qa for _, qs in _s for qa in qs] for _lang, _s in FAQ_SECTIONS.items()}
 T['pl']['icon_alt'] = 'Ikona aplikacji Bimmer Dashboard'
 T['en']['icon_alt'] = 'Bimmer Dashboard app icon'
 
@@ -303,8 +242,14 @@ def home(lang):
 
 def faq(lang):
     t = T[lang]
-    items = ''.join(f'<section id="q{i}"><h2>{escape(q)}</h2><p>{escape(a)}</p></section>' for i, (q, a) in enumerate(FAQ[lang], 1))
-    toc = ''.join(f'<a href="#q{i}">{escape(q)}</a>' for i, (q, _) in enumerate(FAQ[lang], 1))
+    items, toc, n = '', '', 0
+    for si, (title, qs) in enumerate(FAQ_SECTIONS[lang], 1):
+        body = ''
+        for q, a in qs:
+            n += 1
+            body += f'<h3 id="q{n}">{escape(q)}</h3><p>{escape(a)}</p>'
+        items += f'<section id="s{si}"><h2>{escape(title)}</h2>{body}</section>'
+        toc += f'<a href="#s{si}">{escape(title)}</a>'
     content = f'''<div class="hero"><div class="wrap"><div class="eyebrow">Bimmer Dashboard · Kodzix</div><h1>{escape(t['faq_h1'])}</h1>
 <p class="intro">{t['faq_intro']}</p><div class="cta">{play_button(lang)}<a class="secondary" href="{PATHS['home'][lang]}">{escape(t['back'])}</a></div></div></div>
 <main id="main" class="wrap layout"><nav class="toc" aria-label="{t['toc']}"><strong>{t['toc']}</strong>{toc}</nav><article class="faq">{items}</article></main>'''
@@ -315,7 +260,7 @@ CSS = '''/* Bimmer Dashboard app pages - additions to styles.css */
 .app-hero{padding:64px 0 52px}.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:40px;align-items:center}.app-hero h1{font-size:clamp(38px,6vw,62px);line-height:1.1;letter-spacing:-2px;margin:16px 0 10px}.tagline{font-size:22px;margin:0 0 16px;color:var(--text)}.app-icon{width:180px;height:180px;border-radius:40px;border:1px solid var(--line)}
 .cta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:26px}.play{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#04141a;font-weight:700;padding:12px 20px;border-radius:12px;text-decoration:none}.play:hover{filter:brightness(1.08)}.secondary{font-size:15px}
 .features{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 0}.features li{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px 18px;margin:0}.features strong{display:block;margin-bottom:4px}.features span{color:#c7d5df;font-size:14px}
-.language{flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;max-width:640px}.note{font-size:13px;color:var(--muted);margin-top:22px}.faq h2{font-size:20px}
+.language{flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;max-width:640px}.note{font-size:13px;color:var(--muted);margin-top:22px}.faq h2{font-size:24px;margin-top:40px}.faq h3{font-size:18px;margin:28px 0 8px;scroll-margin-top:80px}
 @media(max-width:760px){.top .wrap{flex-wrap:wrap;padding-top:14px;padding-bottom:12px;gap:10px 16px}.site-nav{order:3;width:100%;margin-left:0}.hero-grid{grid-template-columns:1fr}.app-icon{width:110px;height:110px;border-radius:26px;order:-1}.app-hero{padding:36px 0 30px}.app-hero h1{letter-spacing:-1px}.tagline{font-size:18px}.features{grid-template-columns:1fr}.language{width:100%;justify-content:flex-start;gap:6px 14px}}
 '''
 
