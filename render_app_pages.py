@@ -41,19 +41,12 @@ T = {
    ('Hamownia drogowa', 'Pomiar mocy i momentu na drodze, z wykresami do porównania i udostępnienia.'),
    ('Dekoder VIN', 'Model, silnik, skrzynia i wyposażenie auta odczytane z VIN.'),
    ('Funkcje serwisowe', 'Kasowanie inspekcji, reset CBS (olej, klocki, płyn hamulcowy, przegląd) i testy podzespołów.'),
-   ('TPMS', 'Odczyt ciśnienia w oponach z czujników TPMS przez USB lub Bluetooth.'),
+   ('TPMS (PRO)', 'Ciśnienie i temperatura opon na każdym kole z zewnętrznych czujników TPMS Bluetooth albo odbiornika USB, z alarmem niskiego lub wysokiego ciśnienia.'),
   ],
   launch=[
-   'Licznik launch control pokazuje, ile razy auto startowało z launch control. Aplikacja odczytuje tę wartość prosto ze sterownika skrzyni, silnika albo DSC (układu stabilizacji toru jazdy), a w części aut także ze sterownika napędu elektrycznego.',
+   'Licznik launch control pokazuje, ile razy auto startowało z launch control. Aplikacja odczytuje tę wartość prosto ze sterownika skrzyni, silnika albo DSC (układu stabilizacji toru jazdy).',
    'Oprócz bieżącej liczby startów ekran pokazuje źródło odczytu, zmianę od poprzedniego odczytu oraz historię do 10 wcześniejszych odczytów. W sterownikach, które to zapisują, aplikacja pokazuje też liczbę resetów licznika, liczbę kasowań statystyk zużycia skrzyni i przebieg przy ostatnim takim kasowaniu.',
    'Licznik znajduje się w menu PRO → Skrzynia biegów. Dostęp do niego zależy od modelu sterownika i wersji jego oprogramowania, dlatego nie każde auto z launch control go udostępnia. Przy zakupie używanego auta warto porównać odczyt z historią serwisową.',
-  ],
-  launch_sources_title='Sterowniki, z których aplikacja odczytuje licznik:',
-  launch_sources=[
-   ('Sterownik skrzyni', 'SMG2, SMG_60, GS30, SSG_60, DKG_90, DKG_10, GSZF04GA, GSZF04GD, GSZF04GF, GSZF04GN, GSAW01, GSAW02FH, GSAW02FP'),
-   ('Sterownik silnika', 'D83BX7C0, D94BX7A0, DME98_R, DME98_L, DME9FF_R, DME9X2'),
-   ('Sterownik napędu elektrycznego', 'CCU_01, CCU_22, TEE1_01, TEE1_50, TEE2_50'),
-   ('Sterownik stabilizacji toru jazdy', 'DSC_87'),
   ],
   cars=[
    'Aplikacja obsługuje BMW serii E, F, G, I i U oraz MINI serii R, F, J i U. Odczyt błędów ze wszystkich modułów obejmuje m.in. BMW E46, E60, E90 i inne modele serii E, a także serie F i G. Zakres dostępnych funkcji zależy od modelu i sterowników.',
@@ -67,8 +60,8 @@ T = {
   ],
   adapters_note='BMW serii G i U połączone przez zwykły ELM327 dają zwykle ograniczone dane, bo za bramką Ethernet dostępne są głównie standardowe parametry OBD.',
   pro=[
-   'Bimmer Dashboard można pobrać bezpłatnie z Google Play; wersja w sklepie zawiera reklamy. Funkcje diagnostyczne, takie jak odczyt błędów, korekty wtryskiwaczy, DPF, akumulator, TPMS, hamownia drogowa, dekoder VIN, funkcje serwisowe i licznik launch control, znajdują się w menu PRO.',
-   'Gdy w danej wersji reklamy są włączone, PRO odblokowuje się na czas sesji po obejrzeniu trzech dobrowolnych reklam. Odblokowanie trwa do całkowitego zamknięcia aplikacji.',
+   'TPMS (PRO) pokazuje ciśnienie i temperaturę opon osobno dla każdego z czterech kół. Dane pochodzą z zewnętrznych czujników TPMS Bluetooth albo z odbiornika USB podłączonego do telefonu, a nie z gniazda OBD, więc działają niezależnie od modelu auta. Czujniki przypisuje się do kół, można ustawić progi ciśnienia dla przedniej i tylnej osi, a aplikacja powiadamia o niskim lub wysokim ciśnieniu. Ciśnienie i temperaturę opon można też wyświetlić na pulpicie.',
+   'Bimmer Dashboard można pobrać bezpłatnie z Google Play. Funkcje PRO, takie jak odczyt błędów, korekty wtryskiwaczy, DPF, akumulator, TPMS, hamownia drogowa, dekoder VIN, funkcje serwisowe i licznik launch control, znajdują się w menu PRO.',
   ],
   faq_teaser='Odpowiedzi na najczęstsze pytania o aplikację, adaptery, obsługiwane auta i funkcje.',
   faq_title='Bimmer Dashboard – pytania i odpowiedzi',
@@ -102,19 +95,12 @@ T = {
    ('Road dyno', 'Power and torque measurement on the road, with charts to compare and share.'),
    ('VIN decoder', "Your car's model, engine, gearbox and equipment, read from the VIN."),
    ('Service functions', 'Inspection reset, CBS reset (oil, brake pads, brake fluid, vehicle check) and component tests.'),
-   ('TPMS', 'Tyre pressure readings from TPMS sensors over USB or Bluetooth.'),
+   ('TPMS (PRO)', 'Tyre pressure and temperature for each wheel from external Bluetooth TPMS sensors or a USB receiver, with low or high pressure alerts.'),
   ],
   launch=[
-   'The launch control counter shows how many times the car has started with launch control. The app reads this value straight from the gearbox, engine or DSC (stability control) control unit, and in some cars from the electric drive control unit.',
+   'The launch control counter shows how many times the car has started with launch control. The app reads this value straight from the gearbox, engine or DSC (stability control) control unit.',
    'Besides the current number of starts, the screen shows the source of the reading, the change since the previous reading and a history of up to 10 earlier readings. For control units that store it, the app also shows the number of counter resets, the number of times the gearbox wear statistics were cleared and the odometer reading at the last clearing.',
    'The counter is in the PRO → Gearbox menu. Access depends on the control unit model and its software version, so not every car with launch control provides it. When buying a used car, it is worth comparing the reading with the service history.',
-  ],
-  launch_sources_title='Control units the app reads the counter from:',
-  launch_sources=[
-   ('Gearbox control unit', 'SMG2, SMG_60, GS30, SSG_60, DKG_90, DKG_10, GSZF04GA, GSZF04GD, GSZF04GF, GSZF04GN, GSAW01, GSAW02FH, GSAW02FP'),
-   ('Engine control unit', 'D83BX7C0, D94BX7A0, DME98_R, DME98_L, DME9FF_R, DME9X2'),
-   ('Electric drive control unit', 'CCU_01, CCU_22, TEE1_01, TEE1_50, TEE2_50'),
-   ('Stability control unit', 'DSC_87'),
   ],
   cars=[
    'The app supports BMW E, F, G, I and U series and MINI R, F, J and U series. Reading faults from all modules covers, among others, BMW E46, E60, E90 and other E series models, as well as the F and G series. The range of available features depends on the model and control units.',
@@ -128,8 +114,8 @@ T = {
   ],
   adapters_note='BMW G and U series cars connected through a plain ELM327 usually provide limited data, because behind the Ethernet gateway mostly standard OBD parameters are available.',
   pro=[
-   'Bimmer Dashboard is a free download on Google Play; the store version contains ads. Diagnostic tools such as fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter are in the PRO menu.',
-   'When ads are enabled in a given version, PRO is unlocked for the current session after watching three optional ads. The unlock lasts until the app is fully closed.',
+   'TPMS (PRO) shows tyre pressure and temperature separately for each of the four wheels. The data comes from external Bluetooth TPMS sensors or a USB receiver connected to the phone, not from the OBD port, so it works regardless of the car model. Sensors are assigned to wheels, pressure limits can be set for the front and rear axle, and the app alerts you to low or high pressure. Tyre pressure and temperature can also be shown on the dashboard.',
+   'Bimmer Dashboard is a free download on Google Play. PRO features such as fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter are in the PRO menu.',
   ],
   faq_teaser='Answers to common questions about the app, adapters, supported cars and features.',
   faq_title='Bimmer Dashboard – questions and answers',
@@ -148,7 +134,7 @@ FAQ = {
   ('Jak sprawdzić licznik launch control w BMW M?',
    'W Bimmer Dashboard otwórz PRO → Skrzynia biegów → Licznik Launch Control i naciśnij odczyt. Aplikacja pokaże liczbę startów z launch control zapisaną w sterowniku skrzyni, silnika albo DSC, razem z historią wcześniejszych odczytów. W sterownikach, które to zapisują, zobaczysz też liczbę resetów licznika lub kasowań statystyk zużycia.'),
   ('W których autach działa licznik launch control?',
-   'Licznik odczytywany jest ze sterowników skrzyni SMG, SSG, DKG i wybranych sterowników ZF, a także z wybranych sterowników silnika, napędu elektrycznego i DSC. Dostęp zależy od modelu sterownika i wersji jego oprogramowania, więc nie każde auto z launch control udostępnia licznik.'),
+   'Licznik można odczytać w autach ze skrzynią SMG, SSG lub DKG, np. w BMW M, oraz w wybranych autach ze skrzynią ZF, a także w części aut, w których licznik zapisuje sterownik silnika albo DSC. Dostęp zależy od sterownika i wersji jego oprogramowania, więc nie każde auto z launch control go udostępnia.'),
   ('Jaki adapter OBD do BMW?',
    'Bimmer Dashboard działa z adapterami Bluetooth lub Wi-Fi zgodnymi z ELM327, kablem USB K+DCAN oraz ENET (kabel z przejściówką USB-Ethernet albo adapter Wi-Fi ENET) w BMW serii F, G i I. Pełne dane BMW daje adapter z protokołami BMW, np. UniCarScan UCSI-2100.'),
   ('Czy Bimmer Dashboard działa z ELM327?',
@@ -157,6 +143,8 @@ FAQ = {
    'W Bimmer Dashboard połącz się z autem i otwórz PRO → Odczyt błędów. Aplikacja odczyta kody ze wszystkich modułów razem z opisami. Kasowanie odbywa się po potwierdzeniu, osobno dla wybranego modułu, zaznaczonych modułów albo wszystkich, a potem aplikacja ponownie odczytuje błędy.'),
   ('Jak sprawdzić stan filtra DPF w BMW?',
    'W menu PRO → DPF aplikacja pokazuje stan regeneracji, masę sadzy i popiołu, różnicę ciśnień, temperaturę przed filtrem i dystans od ostatniej regeneracji. Powiadamia też, gdy auto zaczyna wypalanie filtra. Zakres danych zależy od sterownika silnika.'),
+  ('Jak sprawdzić ciśnienie w oponach (TPMS) w BMW?',
+   'W Bimmer Dashboard otwórz menu PRO → TPMS. Aplikacja pokaże ciśnienie i temperaturę opon dla każdego koła, odczytane z zewnętrznych czujników TPMS Bluetooth albo z odbiornika USB podłączonego do telefonu. Czujniki przypisuje się do kół, a po ustawieniu progów aplikacja powiadomi o niskim lub wysokim ciśnieniu.'),
   ('Jak sprawdzić poziom i temperaturę oleju w BMW?',
    'Poziom oleju, temperaturę oleju silnikowego i temperaturę oleju skrzyni można wyświetlić jako wskaźnik lub kafelek na pulpicie, jeśli sterownik auta udostępnia te dane. W funkcjach serwisowych jest też reset serwisu olejowego (SIA) i reset CBS oleju silnikowego.'),
   ('Czy Bimmer Dashboard działa z MINI?',
@@ -164,7 +152,7 @@ FAQ = {
   ('Czy aplikacja działa przez ENET?',
    'Tak, w BMW serii F, G i I. Można użyć kabla ENET z przejściówką USB-Ethernet albo adaptera Wi-Fi ENET; aplikacja sama wyszukuje auto w sieci adaptera albo łączy się z wpisanym ręcznie adresem IP. Starsze BMW serii E nie mają bramki Ethernet.'),
   ('Czy Bimmer Dashboard jest darmowy?',
-   'Aplikację można pobrać bezpłatnie z Google Play, a wersja w sklepie zawiera reklamy. Gdy reklamy są włączone, funkcje PRO odblokowuje się na czas sesji po obejrzeniu trzech dobrowolnych reklam.'),
+   'Tak, Bimmer Dashboard można pobrać bezpłatnie z Google Play. Aplikacja ma też funkcje PRO, m.in. odczyt błędów, DPF, hamownię drogową, TPMS i licznik launch control.'),
   ('Jak zmierzyć przyspieszenie 0–100 km/h w BMW?',
    'Ekran przyspieszenia w menu PRO mierzy czas w zakresach od 0 do 200 km/h, do trzech zakresów naraz. Wynik liczony jest jednocześnie z danych OBD i z GPS, więc można porównać oba pomiary.'),
   ('Na jakim telefonie działa Bimmer Dashboard?',
@@ -178,7 +166,7 @@ FAQ = {
   ('How can I check the launch control counter in a BMW M?',
    'In Bimmer Dashboard open PRO → Gearbox → Launch Control counter and start the reading. The app shows the number of launch control starts stored in the gearbox, engine or DSC control unit, together with the history of earlier readings. For control units that store it, you also see the number of counter resets or wear statistics clearings.'),
   ('Which cars provide the launch control counter?',
-   'The counter is read from SMG, SSG, DKG and selected ZF gearbox control units, as well as from selected engine, electric drive and DSC control units. Access depends on the control unit model and its software version, so not every car with launch control provides the counter.'),
+   'The counter can be read in cars with an SMG, SSG or DKG gearbox, e.g. BMW M models, and in selected cars with a ZF gearbox, as well as in some cars where the engine or DSC control unit stores it. Access depends on the control unit and its software version, so not every car with launch control provides it.'),
   ('Which OBD adapter do I need for a BMW?',
    'Bimmer Dashboard works with ELM327-compatible Bluetooth or Wi-Fi adapters, a USB K+DCAN cable, and ENET (an ENET cable with a USB-Ethernet adapter or an ENET Wi-Fi adapter) on BMW F, G and I series. Full BMW data comes from an adapter with BMW protocols, e.g. UniCarScan UCSI-2100.'),
   ('Does Bimmer Dashboard work with ELM327?',
@@ -187,6 +175,8 @@ FAQ = {
    'In Bimmer Dashboard connect to the car and open PRO → Fault reading. The app reads the codes from all modules together with their descriptions. Clearing happens after confirmation, for a selected module, the selected modules or all modules, and the app then reads the faults again.'),
   ('How can I check the DPF status in a BMW?',
    'In the PRO → DPF menu the app shows the regeneration status, soot and ash mass, differential pressure, temperature before the filter and the distance since the last regeneration. It also notifies you when the car starts burning off the filter. The available data depends on the engine control unit.'),
+  ('How can I check tyre pressure (TPMS) in a BMW?',
+   'In Bimmer Dashboard open the PRO → TPMS menu. The app shows tyre pressure and temperature for each wheel, read from external Bluetooth TPMS sensors or a USB receiver connected to the phone. Sensors are assigned to wheels, and once you set pressure limits the app alerts you to low or high pressure.'),
   ('How can I check the oil level and oil temperature in a BMW?',
    'Oil level, engine oil temperature and gearbox oil temperature can be shown as a gauge or tile on the dashboard if the car control unit provides this data. The service functions also include an oil service reset (SIA) and a CBS engine oil reset.'),
   ('Does Bimmer Dashboard work with MINI?',
@@ -194,7 +184,7 @@ FAQ = {
   ('Does the app work over ENET?',
    'Yes, on BMW F, G and I series. You can use an ENET cable with a USB-Ethernet adapter or an ENET Wi-Fi adapter; the app searches for the car on the adapter network or connects to a manually entered IP address. Older BMW E series cars do not have an Ethernet gateway.'),
   ('Is Bimmer Dashboard free?',
-   'The app is a free download on Google Play, and the store version contains ads. When ads are enabled, PRO features are unlocked for the current session after watching three optional ads.'),
+   'Yes, Bimmer Dashboard is a free download on Google Play. The app also has PRO features, such as fault reading, DPF, the road dyno, TPMS and the launch control counter.'),
   ('How can I measure 0–100 km/h acceleration in a BMW?',
    'The acceleration screen in the PRO menu measures times for ranges from 0 to 200 km/h, up to three ranges at once. The result is calculated simultaneously from OBD data and from GPS, so you can compare both measurements.'),
   ('Which phones run Bimmer Dashboard?',
@@ -273,7 +263,6 @@ def home(lang):
     toc = ''.join(f'<a href="#{i}">{escape(n)}</a>' for i, n in toc_items)
     feats = ''.join(f'<li><strong>{escape(a)}</strong><span>{escape(b)}</span></li>' for a, b in t['features'])
     launch = ''.join(f'<p>{escape(p)}</p>' for p in t['launch'])
-    sources = ''.join(f'<li><strong>{escape(a)}:</strong> {escape(b)}</li>' for a, b in t['launch_sources'])
     cars = ''.join(f'<p>{escape(p)}</p>' for p in t['cars'])
     adapters = ''.join(f'<li><strong>{escape(a)}</strong> – {escape(b)}</li>' for a, b in t['adapters'])
     pro = ''.join(f'<p>{escape(p)}</p>' for p in t['pro'])
@@ -284,7 +273,7 @@ def home(lang):
 <div class="meta">{meta}</div></div><img class="app-icon" src="/bimmer-dashboard/icon-512.png" width="180" height="180" alt="{'Ikona aplikacji Bimmer Dashboard' if lang == 'pl' else 'Bimmer Dashboard app icon'}"></div></div>
 <main id="main" class="wrap layout"><nav class="toc" aria-label="{t['toc']}"><strong>{t['toc']}</strong>{toc}</nav><article>
 <section id="features"><h2>{escape(t['s_features'])}</h2><p>{escape(t['features_intro'])}</p><ul class="features">{feats}</ul></section>
-<section id="launch-control"><h2>{escape(t['s_launch'])}</h2>{launch}<p><strong>{escape(t['launch_sources_title'])}</strong></p><ul>{sources}</ul></section>
+<section id="launch-control"><h2>{escape(t['s_launch'])}</h2>{launch}</section>
 <section id="cars"><h2>{escape(t['s_cars'])}</h2>{cars}</section>
 <section id="adapters"><h2>{escape(t['s_adapters'])}</h2><p>{escape(t['adapters_intro'])}</p><ul>{adapters}</ul><p>{escape(t['adapters_note'])}</p></section>
 <section id="pro"><h2>{escape(t['s_pro'])}</h2>{pro}</section>
@@ -317,11 +306,12 @@ LLMS = f'''# Bimmer Dashboard
 
 Key facts:
 
-- Platform: Android 8.0 or newer. Free download on Google Play; the store version contains ads. PRO tools are unlocked for the session by watching three optional ads when ads are enabled.
+- Platform: Android 8.0 or newer. Free download on Google Play. The app has PRO features, including fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter.
 - Supported cars: BMW E, F, G, I and U series and MINI R, F, J and U series. Available features depend on the model and control units.
 - Adapters: ELM327-compatible Bluetooth (SPP/BLE) or Wi-Fi adapters, USB K+DCAN cable (OTG), ENET cable with USB-Ethernet or ENET Wi-Fi adapter (BMW F, G and I series). Full BMW data comes from an adapter with BMW protocols, e.g. UniCarScan UCSI-2100.
-- Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine, DSC or, in some cars, electric drive control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing.
-- Other features: live gauges and charts with recording, acceleration measurement from OBD and GPS, fault codes with descriptions, injector corrections and fuel trims, misfire notification, DPF regeneration status, battery state of health and replacement registration, TPMS, CBS/SIA service resets, component tests.
+- Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine or DSC control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing.
+- TPMS (PRO): tyre pressure and temperature for each of the four wheels, read from external Bluetooth TPMS sensors or a USB receiver connected to the phone (not from the OBD port, so independent of the car model); sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
+- Other features: live gauges and charts with recording, acceleration measurement from OBD and GPS, fault codes with descriptions, injector corrections and fuel trims, misfire notification, DPF regeneration status, battery state of health and replacement registration, CBS/SIA service resets, component tests.
 
 ## Pages
 

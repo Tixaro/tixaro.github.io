@@ -4,11 +4,12 @@
 
 Key facts:
 
-- Platform: Android 8.0 or newer. Free download on Google Play; the store version contains ads. PRO tools are unlocked for the session by watching three optional ads when ads are enabled.
+- Platform: Android 8.0 or newer. Free download on Google Play. The app has PRO features, including fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter.
 - Supported cars: BMW E, F, G, I and U series and MINI R, F, J and U series. Available features depend on the model and control units.
 - Adapters: ELM327-compatible Bluetooth (SPP/BLE) or Wi-Fi adapters, USB K+DCAN cable (OTG), ENET cable with USB-Ethernet or ENET Wi-Fi adapter (BMW F, G and I series). Full BMW data comes from an adapter with BMW protocols, e.g. UniCarScan UCSI-2100.
-- Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine, DSC or, in some cars, electric drive control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing.
-- Other features: live gauges and charts with recording, acceleration measurement from OBD and GPS, fault codes with descriptions, injector corrections and fuel trims, misfire notification, DPF regeneration status, battery state of health and replacement registration, TPMS, CBS/SIA service resets, component tests.
+- Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine or DSC control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing.
+- TPMS (PRO): tyre pressure and temperature for each of the four wheels, read from external Bluetooth TPMS sensors or a USB receiver connected to the phone (not from the OBD port, so independent of the car model); sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
+- Other features: live gauges and charts with recording, acceleration measurement from OBD and GPS, fault codes with descriptions, injector corrections and fuel trims, misfire notification, DPF regeneration status, battery state of health and replacement registration, CBS/SIA service resets, component tests.
 
 ## Pages
 
