@@ -52,7 +52,7 @@ def main():
         toc_title = 'Na tej stronie' if lang == 'pl' else 'On this page'
         toc = ''.join(f'<a href="#{s["id"]}">{escape(s["title"])}</a>' for s in page['sections'])
         sections = ''.join(f'<section id="{s["id"]}"><h2>{escape(s["title"])}</h2>{s["html"]}</section>' for s in page['sections'])
-        content = f'''<div class="hero"><div class="wrap"><div class="eyebrow">Bimmer Dashboard · Kodzix</div><h1>{escape(page['title'])}</h1><p class="intro">{escape(page['intro'])}</p><div class="meta"><span>27.10.2026</span><span>Konrad Koszela · Kodzix</span><span>bimmer.dashboard</span></div></div></div><main id="main" class="wrap layout"><nav class="toc" aria-label="{toc_title}"><strong>{toc_title}</strong>{toc}</nav><article>{sections}</article></main>'''
+        content = f'''<div class="hero"><div class="wrap"><div class="eyebrow">Bimmer Dashboard · Kodzix</div><h1>{escape(page['title'])}</h1><p class="intro">{escape(page['intro'])}</p><div class="meta"><span>{escape(page['updated'])}</span><span>Konrad Koszela · Kodzix</span><span>bimmer.dashboard</span></div></div></div><main id="main" class="wrap layout"><nav class="toc" aria-label="{toc_title}"><strong>{toc_title}</strong>{toc}</nav><article>{sections}</article></main>'''
         destination = DIST / path.strip('/') / 'index.html'
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(shell(lang, page['title'], page['intro'], path, content), encoding='utf-8')
@@ -64,7 +64,7 @@ def main():
     (DIST / 'index.html').write_text(shell('pl', 'Prywatność i pomoc', 'Bimmer Dashboard: polityka prywatności oraz kontakt z deweloperem Kodzix.', '/', home), encoding='utf-8')
     (DIST / 'app-ads.txt').write_text('google.com, pub-1543055927972919, DIRECT, f08c47fec0942fa0\n', encoding='utf-8')
     (DIST / 'robots.txt').write_text('User-agent: *\nAllow: /\n', encoding='utf-8')
-    print('Static HTML ready: homepage, Polish/English privacy policies, app-ads.txt, robots.txt.')
+    print('Static HTML ready: homepage, Polish/English privacy and deletion pages, app-ads.txt, robots.txt.')
 
 if __name__ == '__main__':
     main()
