@@ -22,7 +22,7 @@ def shell(lang, title, description, canonical, content):
 <meta name="theme-color" content="#070d13"><link rel="stylesheet" href="/styles.css"><link rel="canonical" href="{ORIGIN}{canonical}">
 <link rel="alternate" hreflang="pl" href="{ORIGIN}{pl_path}"><link rel="alternate" hreflang="en" href="{ORIGIN}{en_path}">
 </head><body><a class="skip" href="#main">{skip}</a>
-<header class="top"><div class="wrap"><a class="brand" href="/">{LOGO}<span>Bimmer Dashboard<small>KODZIX · ANDROID</small></span></a>
+<header class="top"><div class="wrap"><a class="brand" href="/">{LOGO}<span>Bimmer Dashboard<small>ANDROID</small></span></a>
 <nav class="language" aria-label="Language"><a href="{pl_path}" lang="pl"{pl}>Polski</a><a href="{en_path}" lang="en"{en}>English</a></nav></div></header>
 {content}
 <footer><div class="wrap"><div><p>Bimmer Dashboard · Kodzix</p><p>Konrad Koszela</p><p>Android · bimmer.dashboard</p></div><div><a href="/privacy/">Polityka prywatności</a> · <a href="/en/privacy/">Privacy policy</a><br><a href="/delete-data/">Usuwanie danych</a> · <a href="/en/delete-data/">Data deletion</a><br><a class="contact" href="mailto:kodzixdev@gmail.com">kodzixdev@gmail.com</a></div></div></footer>
@@ -56,7 +56,7 @@ def main():
         destination = DIST / path.strip('/') / 'index.html'
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(shell(lang, page['title'], page['intro'], path, content), encoding='utf-8')
-    home = f'''<main id="main" class="wrap"><div class="home"><div class="eyebrow">Kodzix · Android</div><h1>Bimmer Dashboard.<br>Prywatność i pomoc.</h1>
+    home = f'''<main id="main" class="wrap"><div class="home"><div class="eyebrow">Android</div><h1>Bimmer Dashboard.<br>Prywatność i pomoc.</h1>
 <p class="intro">Informacje o danych przetwarzanych przez aplikację, reklamach i kontakcie z deweloperem. Polityka prywatności jest dostępna w języku polskim i angielskim.</p>
 <div class="links"><a class="linkcard" href="/privacy/"><strong>Polityka prywatności ↗</strong><span>Polska wersja · dane, reklamy i Twoje prawa</span></a><a class="linkcard" href="/en/privacy/" lang="en"><strong>Privacy policy ↗</strong><span>English version · data, advertising and your rights</span></a></div>
 <div class="details"><div><strong>Deweloper</strong>Konrad Koszela · Kodzix</div><div><strong>Kontakt</strong><a href="mailto:kodzixdev@gmail.com">kodzixdev@gmail.com</a></div><div><strong>Aplikacja</strong>bimmer.dashboard</div></div></div></main>'''

@@ -208,7 +208,7 @@ def shell(lang, kind, title, description, schemas, content):
 <meta name="twitter:card" content="summary">
 {''.join(ld(s) for s in schemas)}
 </head><body><a class="skip" href="#main">{t['skip']}</a>
-<header class="top"><div class="wrap"><a class="brand" href="{PATHS['home'][lang]}">{LOGO}<span>Bimmer Dashboard<small>KODZIX · ANDROID</small></span></a>
+<header class="top"><div class="wrap"><a class="brand" href="{PATHS['home'][lang]}">{LOGO}<span>Bimmer Dashboard<small>ANDROID</small></span></a>
 <nav class="site-nav" aria-label="{t['app']}"><a href="{PATHS['home'][lang]}"{nav_home}>{t['home_nav']}</a><a href="{PATHS['faq'][lang]}"{nav_faq}>{t['faq']}</a></nav>
 <nav class="language" aria-label="{t['lang_label']}">{switcher}</nav></div></header>
 {content}
@@ -241,7 +241,7 @@ def home(lang):
                      for gid, gk, g in (('bluetooth', 'g_bt', 'bt'), ('wifi', 'g_wifi', 'wifi'), ('usb', 'g_usb', 'usb'), ('enet', 'g_enet', 'enet'), ('basic', 'g_basic', 'basic')))
     pro = ''.join(f'<p>{escape(p)}</p>' for p in t['pro'])
     meta = ''.join(f'<span>{escape(m)}</span>' for m in t['meta'])
-    content = f'''<div class="hero app-hero"><div class="wrap hero-grid"><div><div class="eyebrow">Kodzix · Android</div><h1>{escape(t['h1'])}</h1>
+    content = f'''<div class="hero app-hero"><div class="wrap hero-grid"><div><div class="eyebrow">Android</div><h1>{escape(t['h1'])}</h1>
 <p class="tagline">{escape(t['tagline'])}</p><p class="intro">{escape(t['intro'])}</p>
 <div class="cta">{play_button(lang)}<a class="secondary" href="{PATHS['faq'][lang]}">{escape(t['to_faq'])}</a><a class="secondary" href="{privacy_path}">{escape(t['privacy'])}</a></div>
 <div class="meta">{meta}</div></div><img class="app-icon" src="/bimmer-dashboard/icon-512.png" width="180" height="180" alt="{escape(t['icon_alt'], quote=True)}"></div></div>
