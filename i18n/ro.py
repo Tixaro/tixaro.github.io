@@ -8,7 +8,7 @@ T = dict(
   meta=['Android 8.0+', 'BMW: seriile E, F, G, I, U', 'MINI: seriile R, F, J, U', 'Dezvoltator: Kodzix'],
   toc='Pe această pagină',
   s_features='Funcții', s_launch='Contor launch control', s_cars='Mașini și unități de comandă compatibile',
-  s_adapters='Adaptoare', s_pro='Versiunea gratuită și PRO', s_faq='Întrebări și răspunsuri',
+  s_adapters='Adaptoare', s_pro='Meniul PRO – gratuit', s_faq='Întrebări și răspunsuri',
   features_intro='Funcțiile disponibile depind de modelul mașinii, de unitățile sale de comandă și de adaptorul folosit.',
   features=[
    ('Parametri în timp real', 'Indicatoare, dale și grafice configurabile, înregistrarea și redarea deplasării.'),
@@ -22,12 +22,12 @@ T = dict(
    ('Dinamometru rutier', 'Măsurarea puterii și a cuplului pe drum, cu grafice de comparat și de trimis mai departe.'),
    ('Decodor VIN', 'Modelul, motorul, cutia de viteze și echiparea mașinii, citite din VIN.'),
    ('Funcții de service', 'Resetarea inspecțiilor, reset CBS (ulei, plăcuțe, lichid de frână, revizie) și teste de componente.'),
-   ('TPMS (PRO)', 'Presiunea și temperatura anvelopelor pentru fiecare roată de la senzori TPMS Bluetooth externi sau de la un receptor USB, cu alertă de presiune scăzută sau ridicată.'),
+   ('TPMS', 'Presiunea și temperatura anvelopelor pentru fiecare roată de la senzori TPMS Bluetooth externi sau de la un receptor USB, cu alertă de presiune scăzută sau ridicată.'),
   ],
   launch=[
    'Contorul launch control arată de câte ori a pornit mașina cu launch control. Aplicația citește această valoare direct din unitatea de comandă a cutiei de viteze, a motorului sau a DSC (sistemul de control al stabilității).',
    'Pe lângă numărul actual de porniri, ecranul arată sursa citirii, modificarea față de citirea anterioară și un istoric de până la 10 citiri anterioare. La unitățile de comandă care stochează aceste date, aplicația arată și numărul de resetări ale contorului, de câte ori au fost șterse statisticile de uzură ale cutiei și kilometrajul la ultima ștergere.',
-   'Contorul se află în meniul PRO → Cutie de viteze. Disponibilitatea lui depinde de unitatea de comandă și de versiunea software-ului acesteia, așa că nu orice mașină cu launch control îl oferă. La cumpărarea unei mașini rulate, merită să compari citirea cu istoricul de service.',
+   'Contorul se află în meniul PRO → Cutie de viteze. Disponibilitatea lui depinde de unitatea de comandă și de versiunea software-ului acesteia, așa că nu orice mașină cu launch control îl oferă. La cumpărarea unei mașini rulate, merită să compari citirea cu istoricul de service. Contorul launch control este gratuit.',
   ],
   cars=[
    'Aplicația este compatibilă cu BMW din seriile E, F, G, I și U și MINI din seriile R, F, J și U. Citirea erorilor din toate modulele acoperă, printre altele, BMW E46, E60, E90 și alte modele din seria E, precum și seriile F și G. Gama de funcții disponibile depinde de model și de unitățile de comandă.',
@@ -41,8 +41,8 @@ T = dict(
   ],
   adapters_note='BMW-urile din seriile G și U conectate printr-un ELM327 obișnuit oferă de regulă date limitate, deoarece în spatele gateway-ului Ethernet sunt disponibili în principal parametrii OBD standard.',
   pro=[
-   'TPMS (PRO) afișează presiunea și temperatura anvelopelor separat pentru fiecare dintre cele patru roți. Datele provin de la senzori TPMS Bluetooth externi sau de la un receptor USB conectat la telefon, nu de la mufa OBD, așa că funcționează indiferent de modelul mașinii. Senzorii se atribuie roților, se pot seta limite de presiune pentru puntea față și spate, iar aplicația te alertează la presiune scăzută sau ridicată. Presiunea și temperatura anvelopelor pot fi afișate și pe bord.',
-   'Bimmer Dashboard poate fi descărcat gratuit din Google Play. Funcțiile PRO, cum ar fi citirea erorilor, corecțiile injectoarelor, DPF, bateria, TPMS, dinamometrul rutier, decodorul VIN, funcțiile de service și contorul launch control, se află în meniul PRO.',
+   'TPMS afișează presiunea și temperatura anvelopelor separat pentru fiecare dintre cele patru roți. Datele provin de la senzori TPMS Bluetooth externi sau de la un receptor USB conectat la telefon, nu de la mufa OBD, așa că funcționează indiferent de modelul mașinii. Senzorii se atribuie roților, se pot seta limite de presiune pentru puntea față și spate, iar aplicația te alertează la presiune scăzută sau ridicată. Presiunea și temperatura anvelopelor pot fi afișate și pe bord.',
+   'Bimmer Dashboard este gratuit. Poate fi descărcat din Google Play, iar toate funcțiile, inclusiv meniul PRO cu citirea erorilor, corecțiile injectoarelor, DPF, bateria, TPMS, dinamometrul rutier, decodorul VIN, funcțiile de service și contorul launch control, sunt disponibile gratuit, fără abonament și fără achiziție.',
   ],
   faq_teaser='Răspunsuri la cele mai frecvente întrebări despre aplicație, adaptoare, mașinile compatibile și funcții.',
   faq_title='Bimmer Dashboard – întrebări și răspunsuri',

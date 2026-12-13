@@ -8,7 +8,7 @@ T = dict(
   meta=['Android 8.0+', 'BMW : séries E, F, G, I, U', 'MINI : séries R, F, J, U', 'Développeur : Kodzix'],
   toc='Sur cette page',
   s_features='Fonctions', s_launch='Compteur de launch control', s_cars='Voitures et calculateurs compatibles',
-  s_adapters='Adaptateurs', s_pro='Version gratuite et PRO', s_faq='Questions et réponses',
+  s_adapters='Adaptateurs', s_pro='Menu PRO – gratuit', s_faq='Questions et réponses',
   features_intro="Les fonctions disponibles dépendent du modèle de la voiture, de ses calculateurs et de l'adaptateur utilisé.",
   features=[
    ('Paramètres en temps réel', 'Jauges, tuiles et graphiques personnalisés, enregistrement et lecture de vos trajets.'),
@@ -22,12 +22,12 @@ T = dict(
    ('Banc de puissance sur route', 'Mesure de la puissance et du couple sur route, avec des graphiques à comparer et à partager.'),
    ('Décodeur VIN', 'Modèle, moteur, boîte de vitesses et équipements de la voiture, lus à partir du VIN.'),
    ('Fonctions de service', 'Réinitialisation des inspections, reset CBS (huile, plaquettes, liquide de frein, contrôle véhicule) et tests des organes.'),
-   ('TPMS (PRO)', "Pression et température des pneus de chaque roue à partir de capteurs TPMS Bluetooth externes ou d'un récepteur USB, avec alerte de pression basse ou élevée."),
+   ('TPMS', "Pression et température des pneus de chaque roue à partir de capteurs TPMS Bluetooth externes ou d'un récepteur USB, avec alerte de pression basse ou élevée."),
   ],
   launch=[
    "Le compteur de launch control indique combien de fois la voiture a démarré en launch control. L'application lit cette valeur directement dans le calculateur de la boîte de vitesses, du moteur ou du DSC (contrôle de stabilité).",
    "Outre le nombre actuel de démarrages, l'écran affiche la source de la lecture, l'évolution depuis la lecture précédente et un historique allant jusqu'à 10 lectures antérieures. Pour les calculateurs qui l'enregistrent, l'application affiche aussi le nombre de réinitialisations du compteur, le nombre d'effacements des statistiques d'usure de la boîte et le kilométrage lors du dernier effacement.",
-   "Le compteur se trouve dans le menu PRO → Boîte de vitesses. Son accès dépend du calculateur et de la version de son logiciel, c'est pourquoi toutes les voitures équipées du launch control ne le proposent pas. Lors de l'achat d'une voiture d'occasion, il est utile de comparer la lecture avec l'historique d'entretien.",
+   "Le compteur se trouve dans le menu PRO → Boîte de vitesses. Son accès dépend du calculateur et de la version de son logiciel, c'est pourquoi toutes les voitures équipées du launch control ne le proposent pas. Lors de l'achat d'une voiture d'occasion, il est utile de comparer la lecture avec l'historique d'entretien. Le compteur de launch control est gratuit.",
   ],
   cars=[
    "L'application est compatible avec les BMW des séries E, F, G, I et U et les MINI des séries R, F, J et U. La lecture des défauts de tous les modules couvre notamment les BMW E46, E60, E90 et d'autres modèles de la série E, ainsi que les séries F et G. L'étendue des fonctions disponibles dépend du modèle et des calculateurs.",
@@ -41,8 +41,8 @@ T = dict(
   ],
   adapters_note="Les BMW des séries G et U connectées via un simple ELM327 fournissent généralement des données limitées, car derrière la passerelle Ethernet, seuls les paramètres OBD standard sont principalement disponibles.",
   pro=[
-   "TPMS (PRO) affiche la pression et la température des pneus séparément pour chacune des quatre roues. Les données proviennent de capteurs TPMS Bluetooth externes ou d'un récepteur USB branché au téléphone, et non de la prise OBD ; elles fonctionnent donc quel que soit le modèle de voiture. Les capteurs sont attribués aux roues, des seuils de pression peuvent être définis pour l'essieu avant et l'essieu arrière, et l'application vous alerte en cas de pression basse ou élevée. La pression et la température des pneus peuvent aussi être affichées sur le tableau de bord.",
-   "Bimmer Dashboard peut être téléchargé gratuitement sur Google Play. Les fonctions PRO, comme la lecture des défauts, les corrections d'injecteurs, le FAP/DPF, la batterie, le TPMS, le banc de puissance sur route, le décodeur VIN, les fonctions de service et le compteur de launch control, se trouvent dans le menu PRO.",
+   "TPMS affiche la pression et la température des pneus séparément pour chacune des quatre roues. Les données proviennent de capteurs TPMS Bluetooth externes ou d'un récepteur USB branché au téléphone, et non de la prise OBD ; elles fonctionnent donc quel que soit le modèle de voiture. Les capteurs sont attribués aux roues, des seuils de pression peuvent être définis pour l'essieu avant et l'essieu arrière, et l'application vous alerte en cas de pression basse ou élevée. La pression et la température des pneus peuvent aussi être affichées sur le tableau de bord.",
+   "Bimmer Dashboard est gratuite. Elle peut être téléchargée sur Google Play, et toutes les fonctions, y compris le menu PRO avec la lecture des défauts, les corrections d’injecteurs, le FAP/DPF, la batterie, le TPMS, le banc de puissance sur route, le décodeur VIN, les fonctions de service et le compteur de launch control, sont disponibles gratuitement, sans abonnement ni achat.",
   ],
   faq_teaser="Réponses aux questions fréquentes sur l'application, les adaptateurs, les voitures compatibles et les fonctions.",
   faq_title='Bimmer Dashboard – questions et réponses',

@@ -8,7 +8,7 @@ T = dict(
   meta=['Android 8.0+', 'BMW: řady E, F, G, I, U', 'MINI: řady R, F, J, U', 'Vývojář: Kodzix'],
   toc='Na této stránce',
   s_features='Funkce', s_launch='Počítadlo launch control', s_cars='Podporovaná auta a řídicí jednotky',
-  s_adapters='Adaptéry', s_pro='Bezplatná verze a PRO', s_faq='Otázky a odpovědi',
+  s_adapters='Adaptéry', s_pro='Menu PRO – zdarma', s_faq='Otázky a odpovědi',
   features_intro='Dostupné funkce závisí na modelu auta, jeho řídicích jednotkách a použitém adaptéru.',
   features=[
    ('Živé parametry', 'Vlastní ukazatele, dlaždice a grafy, záznam a přehrávání jízdy.'),
@@ -22,12 +22,12 @@ T = dict(
    ('Silniční dynamometr', 'Měření výkonu a točivého momentu na silnici, s grafy k porovnání a sdílení.'),
    ('Dekodér VIN', 'Model, motor, převodovka a výbava auta, přečtené z VIN.'),
    ('Servisní funkce', 'Reset prohlídek, reset CBS (olej, brzdové destičky, brzdová kapalina, prohlídka vozidla) a testy komponentů.'),
-   ('TPMS (PRO)', 'Tlak a teplota v pneumatikách na každém kole z externích Bluetooth snímačů TPMS nebo USB přijímače, s upozorněním na nízký nebo vysoký tlak.'),
+   ('TPMS', 'Tlak a teplota v pneumatikách na každém kole z externích Bluetooth snímačů TPMS nebo USB přijímače, s upozorněním na nízký nebo vysoký tlak.'),
   ],
   launch=[
    'Počítadlo launch control ukazuje, kolikrát auto startovalo s launch control. Aplikace tuto hodnotu načítá přímo z řídicí jednotky převodovky, motoru nebo DSC (systému stabilizace jízdy).',
    'Kromě aktuálního počtu startů obrazovka ukazuje zdroj načtení, změnu od předchozího načtení a historii až 10 dřívějších načtení. U řídicích jednotek, které to ukládají, aplikace ukazuje také počet resetů počítadla, kolikrát byla vymazána statistika opotřebení převodovky, a stav tachometru při posledním vymazání.',
-   'Počítadlo najdeš v menu PRO → Převodovka. Jeho dostupnost závisí na řídicí jednotce a verzi jejího softwaru, proto ho nenabízí každé auto s launch control. Při koupi ojetého auta se vyplatí porovnat načtenou hodnotu se servisní historií.',
+   'Počítadlo najdeš v menu PRO → Převodovka. Jeho dostupnost závisí na řídicí jednotce a verzi jejího softwaru, proto ho nenabízí každé auto s launch control. Při koupi ojetého auta se vyplatí porovnat načtenou hodnotu se servisní historií. Počítadlo launch control je zdarma.',
   ],
   cars=[
    'Aplikace podporuje BMW řad E, F, G, I a U a MINI řad R, F, J a U. Čtení závad ze všech modulů zahrnuje mimo jiné BMW E46, E60, E90 a další modely řady E i řady F a G. Rozsah dostupných funkcí závisí na modelu a řídicích jednotkách.',
@@ -41,8 +41,8 @@ T = dict(
   ],
   adapters_note='BMW řad G a U připojené přes běžný ELM327 obvykle poskytují jen omezená data, protože za ethernetovou bránou jsou dostupné hlavně standardní parametry OBD.',
   pro=[
-   'TPMS (PRO) ukazuje tlak a teplotu v pneumatikách zvlášť pro každé ze čtyř kol. Data pocházejí z externích Bluetooth snímačů TPMS nebo z USB přijímače připojeného k telefonu, ne ze zásuvky OBD, takže fungují nezávisle na modelu auta. Snímače se přiřazují ke kolům, pro přední a zadní nápravu lze nastavit meze tlaku a aplikace upozorní na nízký nebo vysoký tlak. Tlak a teplotu v pneumatikách lze zobrazit i na přístrojové desce.',
-   'Bimmer Dashboard si můžeš zdarma stáhnout na Google Play. Funkce PRO, jako je čtení závad, korekce vstřikovačů, DPF, baterie, TPMS, silniční dynamometr, dekodér VIN, servisní funkce a počítadlo launch control, najdeš v menu PRO.',
+   'TPMS ukazuje tlak a teplotu v pneumatikách zvlášť pro každé ze čtyř kol. Data pocházejí z externích Bluetooth snímačů TPMS nebo z USB přijímače připojeného k telefonu, ne ze zásuvky OBD, takže fungují nezávisle na modelu auta. Snímače se přiřazují ke kolům, pro přední a zadní nápravu lze nastavit meze tlaku a aplikace upozorní na nízký nebo vysoký tlak. Tlak a teplotu v pneumatikách lze zobrazit i na přístrojové desce.',
+   'Bimmer Dashboard je zdarma. Můžeš si ho stáhnout na Google Play a všechny funkce, včetně menu PRO se čtením závad, korekcemi vstřikovačů, DPF, baterií, TPMS, silničním dynamometrem, dekodérem VIN, servisními funkcemi a počítadlem launch control, jsou dostupné zdarma, bez předplatného a bez nákupu.',
   ],
   faq_teaser='Odpovědi na nejčastější otázky o aplikaci, adaptérech, podporovaných autech a funkcích.',
   faq_title='Bimmer Dashboard – otázky a odpovědi',

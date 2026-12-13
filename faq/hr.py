@@ -49,9 +49,9 @@ SECTIONS = [
  ]),
  ('Performanse i Launch Control', [
   ('Kako provjeriti brojač Launch Controla na BMW-u M?',
-   'U aplikaciji Bimmer Dashboard otvori PRO → Mjenjač → Brojač Launch Controla i pokreni čitanje. Aplikacija će prikazati broj startova s Launch Controlom spremljen u upravljačkoj jedinici mjenjača, motora ili DSC-a, zajedno s poviješću ranijih čitanja. Kod upravljačkih jedinica koje to pohranjuju vidjet ćeš i broj resetiranja brojača ili brisanja statistike trošenja.'),
+   'U aplikaciji Bimmer Dashboard otvori PRO → Mjenjač → Brojač Launch Controla i pokreni čitanje. Aplikacija će prikazati broj startova s Launch Controlom spremljen u upravljačkoj jedinici mjenjača, motora ili DSC-a, zajedno s poviješću ranijih čitanja. Kod upravljačkih jedinica koje to pohranjuju vidjet ćeš i broj resetiranja brojača ili brisanja statistike trošenja. Brojač launch controla je besplatan.'),
   ('Kod kojih automobila radi brojač Launch Controla?',
-   'Brojač se može pročitati kod automobila s mjenjačem SMG, SSG ili DKG, npr. kod BMW-a M, kod odabranih automobila s mjenjačem ZF te kod dijela automobila u kojima ga pohranjuje upravljačka jedinica motora ili DSC-a. Dostupnost ovisi o upravljačkoj jedinici i verziji njezina softvera pa ga ne daje svaki automobil s Launch Controlom. Aplikacija samo čita brojač i ne uključuje Launch Control.'),
+   'Brojač se može pročitati kod automobila s mjenjačem SMG, SSG ili DKG, npr. kod BMW-a M, kod odabranih automobila s mjenjačem ZF te kod dijela automobila u kojima ga pohranjuje upravljačka jedinica motora ili DSC-a. Dostupnost ovisi o upravljačkoj jedinici i verziji njezina softvera pa ga ne daje svaki automobil s Launch Controlom. Aplikacija samo čita brojač i ne uključuje Launch Control. Brojač launch controla je besplatan.'),
   ('Kako izmjeriti ubrzanje 0–100 km/h na BMW-u?',
    'Zaslon ubrzanja u izborniku PRO mjeri vremena u rasponima od 0 do 200 km/h, do tri raspona istodobno. Rezultat se istodobno računa iz OBD podataka i iz GPS-a pa možeš usporediti oba mjerenja.'),
   ('Mogu li aplikacijom izmjeriti snagu i okretni moment motora?',
@@ -65,7 +65,7 @@ SECTIONS = [
   ('Čita li TPMS senzore ugrađene u moj BMW i koji senzori rade?',
    'Ne. Funkcija TPMS radi sa zasebnim senzorima ili prijemnikom, a ne sa senzorima ugrađenima u automobil niti preko OBD utičnice, pa radi neovisno o modelu automobila. Podržani su Bluetooth LE senzori s protokolom BCS ili TC.TPMS te USB prijemnici Deelife, Teyes i DUDU TPMS II.'),
   ('Je li Bimmer Dashboard besplatan?',
-   'Da, Bimmer Dashboard možeš besplatno preuzeti iz Google Playa. Aplikacija ima i PRO funkcije, npr. čitanje grešaka, DPF, cestovni dinamometar, TPMS i brojač Launch Controla.'),
+   'Da. Bimmer Dashboard je besplatan, a sve funkcije, uključujući izbornik PRO s čitanjem grešaka, DPF-om, cestovnim dinamometrom, TPMS-om i brojačem Launch Controla, dostupne su besplatno, bez pretplate i bez kupnje.'),
  ]),
  ('Aplikacija i mobitel', [
   ('Na kojim mobitelima radi Bimmer Dashboard?',

@@ -49,9 +49,9 @@ SECTIONS = [
  ]),
  ('Leistung und Launch Control', [
   ('Wie kann ich den Launch-Control-Zähler beim BMW M auslesen?',
-   'Öffne in Bimmer Dashboard PRO → Getriebe → Launch-Control-Zähler und starte die Auslesung. Die App zeigt die Anzahl der Starts mit Launch Control, die im Steuergerät des Getriebes, des Motors oder des DSC gespeichert ist, zusammen mit dem Verlauf früherer Auslesungen. Bei Steuergeräten, die das speichern, siehst du auch die Anzahl der Zähler-Resets oder der Löschungen der Verschleißstatistik.'),
+   'Öffne in Bimmer Dashboard PRO → Getriebe → Launch-Control-Zähler und starte die Auslesung. Die App zeigt die Anzahl der Starts mit Launch Control, die im Steuergerät des Getriebes, des Motors oder des DSC gespeichert ist, zusammen mit dem Verlauf früherer Auslesungen. Bei Steuergeräten, die das speichern, siehst du auch die Anzahl der Zähler-Resets oder der Löschungen der Verschleißstatistik. Der Launch-Control-Zähler ist kostenlos.'),
   ('In welchen Autos lässt sich der Launch-Control-Zähler auslesen?',
-   'Der Zähler lässt sich bei Autos mit SMG-, SSG- oder DKG-Getriebe auslesen, z. B. bei BMW M, sowie bei ausgewählten Autos mit ZF-Getriebe und bei manchen Autos, in denen ihn das Motor- oder DSC-Steuergerät speichert. Ob er verfügbar ist, hängt vom Steuergerät und dessen Softwareversion ab, deshalb stellt ihn nicht jedes Auto mit Launch Control bereit. Die App liest den Zähler nur aus und schaltet Launch Control nicht ein.'),
+   'Der Zähler lässt sich bei Autos mit SMG-, SSG- oder DKG-Getriebe auslesen, z. B. bei BMW M, sowie bei ausgewählten Autos mit ZF-Getriebe und bei manchen Autos, in denen ihn das Motor- oder DSC-Steuergerät speichert. Ob er verfügbar ist, hängt vom Steuergerät und dessen Softwareversion ab, deshalb stellt ihn nicht jedes Auto mit Launch Control bereit. Die App liest den Zähler nur aus und schaltet Launch Control nicht ein. Der Launch-Control-Zähler ist kostenlos.'),
   ('Wie kann ich die Beschleunigung 0–100 km/h beim BMW messen?',
    'Der Beschleunigungsbildschirm im Menü PRO misst Zeiten für Bereiche von 0 bis 200 km/h, bis zu drei Bereiche gleichzeitig. Das Ergebnis wird gleichzeitig aus OBD-Daten und aus GPS berechnet, sodass du beide Messungen vergleichen kannst.'),
   ('Kann ich Motorleistung und Drehmoment mit der App messen?',
@@ -65,7 +65,7 @@ SECTIONS = [
   ('Liest TPMS die im BMW verbauten Sensoren, und welche Sensoren funktionieren?',
    'Nein. Die TPMS-Funktion arbeitet mit separaten Sensoren oder einem Empfänger, nicht mit den im Auto verbauten Sensoren und nicht über die OBD-Buchse, daher funktioniert sie unabhängig vom Automodell. Unterstützt werden Bluetooth-LE-Sensoren mit BCS- oder TC.TPMS-Protokoll sowie USB-Empfänger von Deelife, Teyes und DUDU TPMS II.'),
   ('Ist Bimmer Dashboard kostenlos?',
-   'Ja, Bimmer Dashboard kann kostenlos bei Google Play heruntergeladen werden. Die App hat außerdem PRO-Funktionen, z. B. Fehlerauslesen, DPF, Straßen-Leistungsprüfstand, TPMS und Launch-Control-Zähler.'),
+   'Ja. Bimmer Dashboard ist kostenlos, und alle Funktionen, auch das Menü PRO mit Fehlerauslesen, DPF, Straßen-Leistungsprüfstand, TPMS und Launch-Control-Zähler, sind kostenlos verfügbar, ohne Abo und ohne Kauf.'),
  ]),
  ('App und Smartphone', [
   ('Auf welchen Smartphones läuft Bimmer Dashboard?',

@@ -49,9 +49,9 @@ SECTIONS = [
  ]),
  ('Zmogljivost in Launch Control', [
   ('Kako preverim števec Launch Control pri BMW M?',
-   'V Bimmer Dashboard odpri PRO → Menjalnik → Števec Launch Control in zaženi branje. Aplikacija bo prikazala število štartov z Launch Control, shranjeno v krmilniku menjalnika, motorja ali DSC, skupaj z zgodovino prejšnjih odčitkov. Pri krmilnikih, ki te podatke shranjujejo, boš videl tudi število ponastavitev števca ali brisanj statistike obrabe.'),
+   'V Bimmer Dashboard odpri PRO → Menjalnik → Števec Launch Control in zaženi branje. Aplikacija bo prikazala število štartov z Launch Control, shranjeno v krmilniku menjalnika, motorja ali DSC, skupaj z zgodovino prejšnjih odčitkov. Pri krmilnikih, ki te podatke shranjujejo, boš videl tudi število ponastavitev števca ali brisanj statistike obrabe. Števec launch control je brezplačen.'),
   ('Pri katerih avtomobilih deluje števec Launch Control?',
-   'Števec je mogoče prebrati pri avtomobilih z menjalnikom SMG, SSG ali DKG, npr. BMW M, pri izbranih avtomobilih z menjalnikom ZF ter pri nekaterih avtomobilih, kjer ga shranjuje krmilnik motorja ali DSC. Razpoložljivost je odvisna od krmilnika in različice njegove programske opreme, zato ga ne omogoča vsak avtomobil z Launch Control. Aplikacija števec le bere in Launch Control ne vklopi.'),
+   'Števec je mogoče prebrati pri avtomobilih z menjalnikom SMG, SSG ali DKG, npr. BMW M, pri izbranih avtomobilih z menjalnikom ZF ter pri nekaterih avtomobilih, kjer ga shranjuje krmilnik motorja ali DSC. Razpoložljivost je odvisna od krmilnika in različice njegove programske opreme, zato ga ne omogoča vsak avtomobil z Launch Control. Aplikacija števec le bere in Launch Control ne vklopi. Števec launch control je brezplačen.'),
   ('Kako izmerim pospešek 0–100 km/h pri BMW?',
    'Zaslon pospeška v meniju PRO meri čase v območjih od 0 do 200 km/h, do tri območja hkrati. Rezultat se izračuna hkrati iz podatkov OBD in GPS, zato lahko primerjaš obe meritvi.'),
   ('Ali lahko z aplikacijo izmerim moč in navor motorja?',
@@ -65,7 +65,7 @@ SECTIONS = [
   ('Ali TPMS bere senzorje, vgrajene v moj BMW, in kateri senzorji delujejo?',
    'Ne. Funkcija TPMS deluje z ločenimi senzorji ali sprejemnikom, ne s senzorji, vgrajenimi v avtomobil, in ne prek vtičnice OBD, zato deluje ne glede na model avtomobila. Podprti so senzorji Bluetooth LE s protokolom BCS ali TC.TPMS ter USB-sprejemniki Deelife, Teyes in DUDU TPMS II.'),
   ('Ali je Bimmer Dashboard brezplačen?',
-   'Da, Bimmer Dashboard lahko brezplačno preneseš iz Google Play. Aplikacija ima tudi funkcije PRO, npr. branje napak, DPF, cestni dinamometer, TPMS in števec Launch Control.'),
+   'Da. Bimmer Dashboard je brezplačen, vse funkcije, vključno z menijem PRO z branjem napak, DPF, cestnim dinamometrom, TPMS in števcem Launch Control, pa so na voljo brezplačno, brez naročnine in brez nakupa.'),
  ]),
  ('Aplikacija in telefon', [
   ('Na katerih telefonih deluje Bimmer Dashboard?',

@@ -4,7 +4,7 @@
 
 Key facts:
 
-- Platform: Android 8.0 or newer. Free download on Google Play. The app has PRO features, including fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter.
+- Platform: Android 8.0 or newer. The app is free to download on Google Play, and all features, including the PRO menu (fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter), are available free of charge, with no subscription or purchase.
 - Supported cars: BMW E, F, G, I and U series and MINI R, F, J and U series. Available features depend on the model and control units.
 - Adapters: ELM327-compatible Bluetooth (SPP/BLE) or Wi-Fi adapters, USB K+DCAN cable (OTG), ENET cable with USB-Ethernet or ENET Wi-Fi adapter (BMW F, G and I series). Full BMW data comes from an adapter with BMW protocols, e.g. UniCarScan UCSI-2100.
 - Supported adapters, Bluetooth (Classic SPP and BLE): UniCarScan UCSI-2000 / UCSI-2100; OBDLink CX, MX+, LX; vLinker BM, BM+, MC, MC+; Vgate iCar Pro, Vgate IOS-Vlink, V-LINK, Vgate; Veepeak OBDCheck BLE, BLE+; NEXAS NexLink; ELM327 v1.5 / v2.x; Bluetooth K+DCAN adapters that send BMW telegrams directly.
@@ -13,8 +13,8 @@ Key facts:
 - Supported adapters, ENET (BMW F, G and I series): ENET cable with USB-Ethernet adapter; ENET Wi-Fi adapters, e.g. MHD ENET Wi-Fi, bootmod3 (bm3) ENET Wi-Fi, UniCarScan UCSI-3000 ENET Wi-Fi, xA Ultra Wi-Fi, DITUPA OBD Wi-Fi, Exctool ENET Wi-Fi, BMDiag ENET Wi-Fi, KIES ENET Wi-Fi.
 - Basic ELM327 clones over Bluetooth or Wi-Fi work with the app, but may show only some parameters.
 - Full list: https://tixaro.github.io/bimmer-dashboard/#supported-adapters and the same section on each language version of the app page.
-- Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine or DSC control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing.
-- TPMS (PRO): tyre pressure and temperature for each of the four wheels, read from external Bluetooth TPMS sensors or a USB receiver connected to the phone (not from the OBD port, so independent of the car model); sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
+- Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine or DSC control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing. The launch control counter is free.
+- TPMS: tyre pressure and temperature for each of the four wheels, read from external Bluetooth TPMS sensors or a USB receiver connected to the phone (not from the OBD port, so independent of the car model); sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
 - Other features: live gauges and charts with recording, acceleration measurement from OBD and GPS, fault codes with descriptions, injector corrections and fuel trims, misfire notification, DPF regeneration status, battery state of health and replacement registration, CBS/SIA service resets, component tests.
 
 ## Pages

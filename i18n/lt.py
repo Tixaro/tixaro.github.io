@@ -8,7 +8,7 @@ T = dict(
   meta=['„Android 8.0+“', 'BMW: E, F, G, I, U serijos', 'MINI: R, F, J, U serijos', 'Kūrėjas: Kodzix'],
   toc='Šiame puslapyje',
   s_features='Funkcijos', s_launch='„Launch Control“ skaitiklis', s_cars='Palaikomi automobiliai ir valdikliai',
-  s_adapters='Adapteriai', s_pro='Nemokama versija ir PRO', s_faq='Klausimai ir atsakymai',
+  s_adapters='Adapteriai', s_pro='Meniu PRO – nemokamai', s_faq='Klausimai ir atsakymai',
   features_intro='Galimos funkcijos priklauso nuo automobilio modelio, jo valdiklių ir naudojamo adapterio.',
   features=[
    ('Gyvi parametrai', 'Konfigūruojami rodikliai, plytelės ir grafikai, važiavimo įrašymas ir atkūrimas.'),
@@ -22,12 +22,12 @@ T = dict(
    ('Kelio dinamometras', 'Galios ir sukimo momento matavimas kelyje, su grafikais palyginimui ir bendrinimui.'),
    ('VIN dekoderis', 'Automobilio modelis, variklis, pavarų dėžė ir įranga, nuskaityti iš VIN.'),
    ('Serviso funkcijos', 'Apžiūrų atstatymas, CBS atstatymas (alyva, kaladėlės, stabdžių skystis, patikra) ir komponentų testai.'),
-   ('TPMS (PRO)', 'Kiekvieno rato padangų slėgis ir temperatūra iš išorinių „Bluetooth“ TPMS jutiklių arba USB imtuvo, su įspėjimu apie žemą arba aukštą slėgį.'),
+   ('TPMS', 'Kiekvieno rato padangų slėgis ir temperatūra iš išorinių „Bluetooth“ TPMS jutiklių arba USB imtuvo, su įspėjimu apie žemą arba aukštą slėgį.'),
   ],
   launch=[
    '„Launch Control“ skaitiklis rodo, kiek kartų automobilis startavo su „launch control“. Programėlė šią reikšmę nuskaito tiesiai iš pavarų dėžės, variklio arba DSC (stabilumo kontrolės sistemos) valdiklio.',
    'Be dabartinio startų skaičiaus, ekrane rodomas nuskaitymo šaltinis, pokytis nuo ankstesnio nuskaitymo ir iki 10 ankstesnių nuskaitymų istorija. Valdikliuose, kurie tai saugo, programėlė taip pat rodo skaitiklio atstatymų skaičių, kiek kartų buvo ištrinta pavarų dėžės nusidėvėjimo statistika, ir ridą paskutinio ištrynimo metu.',
-   'Skaitiklis yra meniu PRO → Pavarų dėžė. Jo prieinamumas priklauso nuo valdiklio ir jo programinės įrangos versijos, todėl ne kiekvienas automobilis su „launch control“ jį pateikia. Perkant naudotą automobilį, verta palyginti nuskaitymą su serviso istorija.',
+   'Skaitiklis yra meniu PRO → Pavarų dėžė. Jo prieinamumas priklauso nuo valdiklio ir jo programinės įrangos versijos, todėl ne kiekvienas automobilis su „launch control“ jį pateikia. Perkant naudotą automobilį, verta palyginti nuskaitymą su serviso istorija. „Launch Control“ skaitiklis yra nemokamas.',
   ],
   cars=[
    'Programėlė palaiko BMW E, F, G, I ir U serijas bei MINI R, F, J ir U serijas. Klaidų nuskaitymas iš visų modulių apima, be kita ko, BMW E46, E60, E90 ir kitus E serijos modelius, taip pat F ir G serijas. Galimų funkcijų apimtis priklauso nuo modelio ir valdiklių.',
@@ -41,8 +41,8 @@ T = dict(
   ],
   adapters_note='BMW G ir U serijos, prijungtos per paprastą ELM327, paprastai pateikia ribotus duomenis, nes už eterneto šliuzo daugiausia prieinami standartiniai OBD parametrai.',
   pro=[
-   'TPMS (PRO) rodo padangų slėgį ir temperatūrą atskirai kiekvienam iš keturių ratų. Duomenys gaunami iš išorinių „Bluetooth“ TPMS jutiklių arba prie telefono prijungto USB imtuvo, o ne iš OBD jungties, todėl veikia nepriklausomai nuo automobilio modelio. Jutikliai priskiriami ratams, priekinei ir galinei ašiai galima nustatyti slėgio ribas, o programėlė įspėja apie žemą arba aukštą slėgį. Padangų slėgį ir temperatūrą galima rodyti ir prietaisų skydelyje.',
-   'Bimmer Dashboard galima nemokamai atsisiųsti iš „Google Play“. PRO funkcijos, tokios kaip klaidų nuskaitymas, purkštukų korekcijos, DPF, akumuliatorius, TPMS, kelio dinamometras, VIN dekoderis, serviso funkcijos ir „Launch Control“ skaitiklis, yra meniu PRO.',
+   'TPMS rodo padangų slėgį ir temperatūrą atskirai kiekvienam iš keturių ratų. Duomenys gaunami iš išorinių „Bluetooth“ TPMS jutiklių arba prie telefono prijungto USB imtuvo, o ne iš OBD jungties, todėl veikia nepriklausomai nuo automobilio modelio. Jutikliai priskiriami ratams, priekinei ir galinei ašiai galima nustatyti slėgio ribas, o programėlė įspėja apie žemą arba aukštą slėgį. Padangų slėgį ir temperatūrą galima rodyti ir prietaisų skydelyje.',
+   'Bimmer Dashboard yra nemokama. Ją galima atsisiųsti iš „Google Play“, o visos funkcijos, įskaitant meniu PRO su klaidų nuskaitymu, purkštukų korekcijomis, DPF, akumuliatoriumi, TPMS, kelio dinamometru, VIN dekoderiu, serviso funkcijomis ir „Launch Control“ skaitikliu, yra prieinamos nemokamai, be prenumeratos ir be pirkimo.',
   ],
   faq_teaser='Atsakymai į dažniausius klausimus apie programėlę, adapterius, palaikomus automobilius ir funkcijas.',
   faq_title='Bimmer Dashboard – klausimai ir atsakymai',

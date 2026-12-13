@@ -49,9 +49,9 @@ SECTIONS = [
  ]),
  ('Eksploatacinės savybės ir „Launch Control“', [
   ('Kaip patikrinti „Launch Control“ skaitiklį BMW M?',
-   '„Bimmer Dashboard“ atidarykite PRO → Pavarų dėžė → „Launch Control“ skaitiklis ir paleiskite nuskaitymą. Programėlė parodys paleidimų su „Launch Control“ skaičių, išsaugotą pavarų dėžės, variklio arba DSC valdymo bloke, kartu su ankstesnių nuskaitymų istorija. Valdymo blokuose, kurie tai saugo, matysite ir skaitiklio nustatymų iš naujo ar dėvėjimosi statistikos ištrynimų skaičių.'),
+   '„Bimmer Dashboard“ atidarykite PRO → Pavarų dėžė → „Launch Control“ skaitiklis ir paleiskite nuskaitymą. Programėlė parodys paleidimų su „Launch Control“ skaičių, išsaugotą pavarų dėžės, variklio arba DSC valdymo bloke, kartu su ankstesnių nuskaitymų istorija. Valdymo blokuose, kurie tai saugo, matysite ir skaitiklio nustatymų iš naujo ar dėvėjimosi statistikos ištrynimų skaičių. „Launch Control“ skaitiklis yra nemokamas.'),
   ('Kuriuose automobiliuose veikia „Launch Control“ skaitiklis?',
-   'Skaitiklį galima nuskaityti automobiliuose su SMG, SSG ar DKG pavarų dėže, pvz., BMW M, kai kuriuose automobiliuose su ZF pavarų dėže ir dalyje automobilių, kuriuose jį saugo variklio arba DSC valdymo blokas. Prieinamumas priklauso nuo valdymo bloko ir jo programinės įrangos versijos, todėl jo nepateikia kiekvienas automobilis su „Launch Control“. Programėlė skaitiklį tik nuskaito ir „Launch Control“ neįjungia.'),
+   'Skaitiklį galima nuskaityti automobiliuose su SMG, SSG ar DKG pavarų dėže, pvz., BMW M, kai kuriuose automobiliuose su ZF pavarų dėže ir dalyje automobilių, kuriuose jį saugo variklio arba DSC valdymo blokas. Prieinamumas priklauso nuo valdymo bloko ir jo programinės įrangos versijos, todėl jo nepateikia kiekvienas automobilis su „Launch Control“. Programėlė skaitiklį tik nuskaito ir „Launch Control“ neįjungia. „Launch Control“ skaitiklis yra nemokamas.'),
   ('Kaip išmatuoti BMW pagreitį 0–100 km/h?',
    'Pagreičio ekranas PRO meniu matuoja laiką ruožuose nuo 0 iki 200 km/h, iki trijų ruožų vienu metu. Rezultatas skaičiuojamas vienu metu pagal OBD duomenis ir GPS, todėl galite palyginti abu matavimus.'),
   ('Ar galiu programėle išmatuoti variklio galią ir sukimo momentą?',
@@ -65,7 +65,7 @@ SECTIONS = [
   ('Ar TPMS nuskaito mano BMW įmontuotus jutiklius ir kurie jutikliai veikia?',
    'Ne. TPMS funkcija veikia su atskirais jutikliais ar imtuvu, o ne su automobilyje įmontuotais jutikliais ir ne per OBD jungtį, todėl veikia nepriklausomai nuo automobilio modelio. Palaikomi „Bluetooth LE“ jutikliai su BCS arba TC.TPMS protokolu ir „Deelife“, „Teyes“ bei „DUDU TPMS II“ USB imtuvai.'),
   ('Ar „Bimmer Dashboard“ nemokama?',
-   'Taip, „Bimmer Dashboard“ galima atsisiųsti nemokamai iš „Google Play“. Programėlė turi ir PRO funkcijų, pvz., klaidų nuskaitymą, DPF, kelio dinamometrą, TPMS ir „Launch Control“ skaitiklį.'),
+   'Taip. „Bimmer Dashboard“ yra nemokama, o visos funkcijos, įskaitant meniu PRO su klaidų nuskaitymu, DPF, kelio dinamometru, TPMS ir „Launch Control“ skaitikliu, yra prieinamos nemokamai, be prenumeratos ir be pirkimo.'),
  ]),
  ('Programėlė ir telefonas', [
   ('Kokiuose telefonuose veikia „Bimmer Dashboard“?',

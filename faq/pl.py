@@ -49,9 +49,9 @@ SECTIONS = [
  ]),
  ('Osiągi i launch control', [
   ('Jak sprawdzić licznik launch control w BMW M?',
-   'W Bimmer Dashboard otwórz PRO → Skrzynia biegów → Licznik Launch Control i naciśnij odczyt. Aplikacja pokaże liczbę startów z launch control zapisaną w sterowniku skrzyni, silnika albo DSC, razem z historią wcześniejszych odczytów. W sterownikach, które to zapisują, zobaczysz też liczbę resetów licznika lub kasowań statystyk zużycia.'),
+   'W Bimmer Dashboard otwórz PRO → Skrzynia biegów → Licznik Launch Control i naciśnij odczyt. Aplikacja pokaże liczbę startów z launch control zapisaną w sterowniku skrzyni, silnika albo DSC, razem z historią wcześniejszych odczytów. W sterownikach, które to zapisują, zobaczysz też liczbę resetów licznika lub kasowań statystyk zużycia. Licznik launch control jest bezpłatny.'),
   ('W których autach działa licznik launch control?',
-   'Licznik można odczytać w autach ze skrzynią SMG, SSG lub DKG, np. w BMW M, oraz w wybranych autach ze skrzynią ZF, a także w części aut, w których licznik zapisuje sterownik silnika albo DSC. Dostęp zależy od sterownika i wersji jego oprogramowania, więc nie każde auto z launch control go udostępnia. Aplikacja tylko odczytuje licznik i nie włącza launch control.'),
+   'Licznik można odczytać w autach ze skrzynią SMG, SSG lub DKG, np. w BMW M, oraz w wybranych autach ze skrzynią ZF, a także w części aut, w których licznik zapisuje sterownik silnika albo DSC. Dostęp zależy od sterownika i wersji jego oprogramowania, więc nie każde auto z launch control go udostępnia. Aplikacja tylko odczytuje licznik i nie włącza launch control. Licznik launch control jest bezpłatny.'),
   ('Jak zmierzyć przyspieszenie 0–100 km/h w BMW?',
    'Ekran przyspieszenia w menu PRO mierzy czas w zakresach od 0 do 200 km/h, do trzech zakresów naraz. Wynik liczony jest jednocześnie z danych OBD i z GPS, więc można porównać oba pomiary.'),
   ('Czy zmierzę moc i moment silnika aplikacją?',
@@ -65,7 +65,7 @@ SECTIONS = [
   ('Czy TPMS czyta czujniki wbudowane w moje BMW i jakie czujniki działają?',
    'Nie. Funkcja TPMS współpracuje z osobnymi czujnikami albo odbiornikiem, a nie z czujnikami wbudowanymi w auto ani przez gniazdo OBD, więc działa niezależnie od modelu auta. Obsługiwane urządzenia to czujniki Bluetooth LE z protokołem BCS lub TC.TPMS oraz odbiorniki USB Deelife, Teyes i DUDU TPMS II.'),
   ('Czy Bimmer Dashboard jest darmowy?',
-   'Tak, Bimmer Dashboard można pobrać bezpłatnie z Google Play. Aplikacja ma też funkcje PRO, m.in. odczyt błędów, DPF, hamownię drogową, TPMS i licznik launch control.'),
+   'Tak. Bimmer Dashboard jest bezpłatny, a wszystkie funkcje, w tym menu PRO z odczytem błędów, DPF, hamownią drogową, TPMS i licznikiem launch control, są dostępne bezpłatnie, bez subskrypcji i bez zakupu.'),
  ]),
  ('Aplikacja i telefon', [
   ('Na jakim telefonie działa Bimmer Dashboard?',

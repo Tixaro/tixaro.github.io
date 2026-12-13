@@ -8,7 +8,7 @@ T = dict(
   meta=['Android 8.0+', 'BMW: series E, F, G, I, U', 'MINI: series R, F, J, U', 'Desarrollador: Kodzix'],
   toc='En esta página',
   s_features='Funciones', s_launch='Contador de launch control', s_cars='Coches y centralitas compatibles',
-  s_adapters='Adaptadores', s_pro='Versión gratuita y PRO', s_faq='Preguntas y respuestas',
+  s_adapters='Adaptadores', s_pro='Menú PRO – gratis', s_faq='Preguntas y respuestas',
   features_intro='Las funciones disponibles dependen del modelo del coche, sus centralitas y el adaptador utilizado.',
   features=[
    ('Parámetros en vivo', 'Indicadores, mosaicos y gráficos configurables, grabación y reproducción de la marcha.'),
@@ -22,12 +22,12 @@ T = dict(
    ('Banco de potencia en carretera', 'Medición de potencia y par en carretera, con gráficos para comparar y compartir.'),
    ('Decodificador VIN', 'Modelo, motor, caja de cambios y equipamiento del coche, leídos del VIN.'),
    ('Funciones de servicio', 'Borrado de inspecciones, reset CBS (aceite, pastillas, líquido de frenos, revisión) y pruebas de componentes.'),
-   ('TPMS (PRO)', 'Presión y temperatura de los neumáticos de cada rueda desde sensores TPMS Bluetooth externos o un receptor USB, con aviso de presión baja o alta.'),
+   ('TPMS', 'Presión y temperatura de los neumáticos de cada rueda desde sensores TPMS Bluetooth externos o un receptor USB, con aviso de presión baja o alta.'),
   ],
   launch=[
    'El contador de launch control muestra cuántas veces ha arrancado el coche con launch control. La aplicación lee este valor directamente de la centralita de la caja de cambios, del motor o del DSC (control de estabilidad).',
    'Además del número actual de arranques, la pantalla muestra el origen de la lectura, el cambio respecto a la lectura anterior y un historial de hasta 10 lecturas anteriores. En las centralitas que lo guardan, la aplicación muestra también el número de reinicios del contador, cuántas veces se borraron las estadísticas de desgaste de la caja y el kilometraje en el último borrado.',
-   'El contador está en el menú PRO → Caja de cambios. Su disponibilidad depende de la centralita y de la versión de su software, por lo que no todos los coches con launch control lo ofrecen. Al comprar un coche de ocasión, conviene comparar la lectura con el historial de mantenimiento.',
+   'El contador está en el menú PRO → Caja de cambios. Su disponibilidad depende de la centralita y de la versión de su software, por lo que no todos los coches con launch control lo ofrecen. Al comprar un coche de ocasión, conviene comparar la lectura con el historial de mantenimiento. El contador de launch control es gratis.',
   ],
   cars=[
    'La aplicación es compatible con BMW de las series E, F, G, I y U y MINI de las series R, F, J y U. La lectura de averías de todos los módulos abarca, entre otros, BMW E46, E60, E90 y otros modelos de la serie E, así como las series F y G. El alcance de las funciones disponibles depende del modelo y de las centralitas.',
@@ -41,8 +41,8 @@ T = dict(
   ],
   adapters_note='Los BMW de las series G y U conectados mediante un ELM327 sencillo suelen ofrecer datos limitados, porque detrás de la puerta de enlace Ethernet están disponibles sobre todo los parámetros OBD estándar.',
   pro=[
-   'TPMS (PRO) muestra la presión y la temperatura de los neumáticos por separado para cada una de las cuatro ruedas. Los datos proceden de sensores TPMS Bluetooth externos o de un receptor USB conectado al teléfono, no del puerto OBD, por lo que funcionan independientemente del modelo del coche. Los sensores se asignan a las ruedas, se pueden fijar límites de presión para el eje delantero y el trasero, y la aplicación avisa de presión baja o alta. La presión y la temperatura de los neumáticos también se pueden mostrar en el panel.',
-   'Bimmer Dashboard se puede descargar gratis en Google Play. Las funciones PRO, como la lectura de averías, las correcciones de inyectores, DPF, batería, TPMS, el banco de potencia en carretera, el decodificador VIN, las funciones de servicio y el contador de launch control, están en el menú PRO.',
+   'TPMS muestra la presión y la temperatura de los neumáticos por separado para cada una de las cuatro ruedas. Los datos proceden de sensores TPMS Bluetooth externos o de un receptor USB conectado al teléfono, no del puerto OBD, por lo que funcionan independientemente del modelo del coche. Los sensores se asignan a las ruedas, se pueden fijar límites de presión para el eje delantero y el trasero, y la aplicación avisa de presión baja o alta. La presión y la temperatura de los neumáticos también se pueden mostrar en el panel.',
+   'Bimmer Dashboard es gratis. Se puede descargar en Google Play, y todas las funciones, incluido el menú PRO con la lectura de averías, las correcciones de inyectores, DPF, batería, TPMS, el banco de potencia en carretera, el decodificador VIN, las funciones de servicio y el contador de launch control, están disponibles gratis, sin suscripción ni compra.',
   ],
   faq_teaser='Respuestas a las preguntas más frecuentes sobre la aplicación, los adaptadores, los coches compatibles y las funciones.',
   faq_title='Bimmer Dashboard – preguntas y respuestas',

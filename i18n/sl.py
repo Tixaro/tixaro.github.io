@@ -8,7 +8,7 @@ T = dict(
   meta=['Android 8.0+', 'BMW: serije E, F, G, I, U', 'MINI: serije R, F, J, U', 'Razvijalec: Kodzix'],
   toc='Na tej strani',
   s_features='Funkcije', s_launch='Števec launch control', s_cars='Podprti avtomobili in krmilniki',
-  s_adapters='Adapterji', s_pro='Brezplačna različica in PRO', s_faq='Vprašanja in odgovori',
+  s_adapters='Adapterji', s_pro='Meni PRO – brezplačno', s_faq='Vprašanja in odgovori',
   features_intro='Razpoložljive funkcije so odvisne od modela avtomobila, njegovih krmilnikov in uporabljenega adapterja.',
   features=[
    ('Parametri v realnem času', 'Prilagodljivi merilniki, ploščice in grafi, snemanje in predvajanje vožnje.'),
@@ -22,12 +22,12 @@ T = dict(
    ('Cestni dinamometer', 'Merjenje moči in navora na cesti, z grafi za primerjavo in deljenje.'),
    ('Dekoder VIN', 'Model, motor, menjalnik in oprema avtomobila, prebrani iz VIN.'),
    ('Servisne funkcije', 'Ponastavitev pregledov, ponastavitev CBS (olje, zavorne ploščice, zavorna tekočina, pregled) in testi komponent.'),
-   ('TPMS (PRO)', 'Tlak in temperatura pnevmatik za vsako kolo z zunanjih senzorjev TPMS Bluetooth ali USB-sprejemnika, z opozorilom na nizek ali visok tlak.'),
+   ('TPMS', 'Tlak in temperatura pnevmatik za vsako kolo z zunanjih senzorjev TPMS Bluetooth ali USB-sprejemnika, z opozorilom na nizek ali visok tlak.'),
   ],
   launch=[
    'Števec launch control kaže, kolikokrat je avtomobil štartal z launch control. Aplikacija to vrednost prebere neposredno iz krmilnika menjalnika, motorja ali DSC (sistema za nadzor stabilnosti).',
    'Poleg trenutnega števila štartov zaslon kaže vir odčitka, spremembo glede na prejšnji odčitek in zgodovino do 10 prejšnjih odčitkov. Pri krmilnikih, ki te podatke shranjujejo, aplikacija kaže tudi število ponastavitev števca, kolikokrat je bila izbrisana statistika obrabe menjalnika in kilometrino ob zadnjem brisanju.',
-   'Števec je v meniju PRO → Menjalnik. Njegova razpoložljivost je odvisna od krmilnika in različice njegove programske opreme, zato ga ne omogoča vsak avtomobil z launch control. Pri nakupu rabljenega avtomobila je smiselno primerjati odčitek s servisno zgodovino.',
+   'Števec je v meniju PRO → Menjalnik. Njegova razpoložljivost je odvisna od krmilnika in različice njegove programske opreme, zato ga ne omogoča vsak avtomobil z launch control. Pri nakupu rabljenega avtomobila je smiselno primerjati odčitek s servisno zgodovino. Števec launch control je brezplačen.',
   ],
   cars=[
    'Aplikacija podpira BMW serij E, F, G, I in U ter MINI serij R, F, J in U. Branje napak iz vseh modulov med drugim zajema BMW E46, E60, E90 in druge modele serije E ter seriji F in G. Obseg razpoložljivih funkcij je odvisen od modela in krmilnikov.',
@@ -41,8 +41,8 @@ T = dict(
   ],
   adapters_note='BMW serij G in U, povezani prek običajnega ELM327, običajno zagotavljajo omejene podatke, ker so za ethernetnim prehodom na voljo predvsem standardni parametri OBD.',
   pro=[
-   'TPMS (PRO) prikazuje tlak in temperaturo pnevmatik ločeno za vsako od štirih koles. Podatki prihajajo z zunanjih senzorjev TPMS Bluetooth ali USB-sprejemnika, priključenega na telefon, in ne iz vtičnice OBD, zato deluje ne glede na model avtomobila. Senzorje dodeliš kolesom, nastaviš lahko meje tlaka za sprednjo in zadnjo os, aplikacija pa te opozori na nizek ali visok tlak. Tlak in temperaturo pnevmatik je mogoče prikazati tudi na armaturni plošči.',
-   'Bimmer Dashboard lahko brezplačno preneseš iz Google Play. Funkcije PRO, kot so branje napak, korekcije vbrizgalnih šob, DPF, akumulator, TPMS, cestni dinamometer, dekoder VIN, servisne funkcije in števec launch control, so v meniju PRO.',
+   'TPMS prikazuje tlak in temperaturo pnevmatik ločeno za vsako od štirih koles. Podatki prihajajo z zunanjih senzorjev TPMS Bluetooth ali USB-sprejemnika, priključenega na telefon, in ne iz vtičnice OBD, zato deluje ne glede na model avtomobila. Senzorje dodeliš kolesom, nastaviš lahko meje tlaka za sprednjo in zadnjo os, aplikacija pa te opozori na nizek ali visok tlak. Tlak in temperaturo pnevmatik je mogoče prikazati tudi na armaturni plošči.',
+   'Bimmer Dashboard je brezplačen. Lahko ga preneseš iz Google Play, vse funkcije, vključno z menijem PRO z branjem napak, korekcijami vbrizgalnih šob, DPF, akumulatorjem, TPMS, cestnim dinamometrom, dekoderjem VIN, servisnimi funkcijami in števcem launch control, pa so na voljo brezplačno, brez naročnine in brez nakupa.',
   ],
   faq_teaser='Odgovori na najpogostejša vprašanja o aplikaciji, adapterjih, podprtih avtomobilih in funkcijah.',
   faq_title='Bimmer Dashboard – vprašanja in odgovori',

@@ -49,9 +49,9 @@ SECTIONS = [
  ]),
  ('Performance and launch control', [
   ('How can I check the launch control counter in a BMW M?',
-   'In Bimmer Dashboard open PRO → Gearbox → Launch Control counter and start the reading. The app shows the number of launch control starts stored in the gearbox, engine or DSC control unit, together with the history of earlier readings. For control units that store it, you also see the number of counter resets or wear statistics clearings.'),
+   'In Bimmer Dashboard open PRO → Gearbox → Launch Control counter and start the reading. The app shows the number of launch control starts stored in the gearbox, engine or DSC control unit, together with the history of earlier readings. For control units that store it, you also see the number of counter resets or wear statistics clearings. The launch control counter is free.'),
   ('Which cars provide the launch control counter?',
-   'The counter can be read in cars with an SMG, SSG or DKG gearbox, e.g. BMW M models, and in selected cars with a ZF gearbox, as well as in some cars where the engine or DSC control unit stores it. Access depends on the control unit and its software version, so not every car with launch control provides it. The app only reads the counter and does not switch launch control on.'),
+   'The counter can be read in cars with an SMG, SSG or DKG gearbox, e.g. BMW M models, and in selected cars with a ZF gearbox, as well as in some cars where the engine or DSC control unit stores it. Access depends on the control unit and its software version, so not every car with launch control provides it. The app only reads the counter and does not switch launch control on. The launch control counter is free.'),
   ('How can I measure 0–100 km/h acceleration in a BMW?',
    'The acceleration screen in the PRO menu measures times for ranges from 0 to 200 km/h, up to three ranges at once. The result is calculated simultaneously from OBD data and from GPS, so you can compare both measurements.'),
   ('Can I measure engine power and torque with the app?',
@@ -65,7 +65,7 @@ SECTIONS = [
   ('Does the TPMS function read the sensors built into my BMW, and which sensors work?',
    'No. The TPMS function works with separate sensors or a receiver, not with the sensors built into the car and not through the OBD port, so it works regardless of the car model. The supported devices are Bluetooth LE sensors using the BCS or TC.TPMS protocol and Deelife, Teyes or DUDU TPMS II USB receivers.'),
   ('Is Bimmer Dashboard free?',
-   'Yes, Bimmer Dashboard is a free download on Google Play. The app also has PRO features, such as fault reading, DPF, the road dyno, TPMS and the launch control counter.'),
+   'Yes. Bimmer Dashboard is free, and all features, including the PRO menu with fault reading, DPF, the road dyno, TPMS and the launch control counter, are available free of charge, with no subscription or purchase.'),
  ]),
  ('App and phone', [
   ('Which phones run Bimmer Dashboard?',

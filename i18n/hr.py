@@ -8,7 +8,7 @@ T = dict(
   meta=['Android 8.0+', 'BMW: serije E, F, G, I, U', 'MINI: serije R, F, J, U', 'Razvojni programer: Kodzix'],
   toc='Na ovoj stranici',
   s_features='Funkcije', s_launch='Brojač launch controla', s_cars='Podržani auti i upravljačke jedinice',
-  s_adapters='Adapteri', s_pro='Besplatna verzija i PRO', s_faq='Pitanja i odgovori',
+  s_adapters='Adapteri', s_pro='Izbornik PRO – besplatno', s_faq='Pitanja i odgovori',
   features_intro='Dostupne funkcije ovise o modelu auta, njegovim upravljačkim jedinicama i korištenom adapteru.',
   features=[
    ('Parametri uživo', 'Prilagodljivi pokazivači, pločice i grafikoni, snimanje i reprodukcija vožnje.'),
@@ -22,12 +22,12 @@ T = dict(
    ('Cestovni dinamometar', 'Mjerenje snage i momenta na cesti, s grafikonima za usporedbu i dijeljenje.'),
    ('VIN dekoder', 'Model, motor, mjenjač i oprema auta, očitani iz VIN-a.'),
    ('Servisne funkcije', 'Poništavanje inspekcija, reset CBS-a (ulje, kočione pločice, kočiona tekućina, pregled) i testovi sklopova.'),
-   ('TPMS (PRO)', 'Tlak i temperatura u gumama svakog kotača s vanjskih Bluetooth TPMS senzora ili USB prijamnika, s upozorenjem na nizak ili visok tlak.'),
+   ('TPMS', 'Tlak i temperatura u gumama svakog kotača s vanjskih Bluetooth TPMS senzora ili USB prijamnika, s upozorenjem na nizak ili visok tlak.'),
   ],
   launch=[
    'Brojač launch controla pokazuje koliko je puta auto kretao s launch controlom. Aplikacija tu vrijednost očitava izravno iz upravljačke jedinice mjenjača, motora ili DSC-a (sustava za stabilnost vozila).',
    'Osim trenutačnog broja kretanja, zaslon prikazuje izvor očitanja, promjenu od prethodnog očitanja i povijest do 10 ranijih očitanja. Kod upravljačkih jedinica koje to pohranjuju aplikacija prikazuje i broj resetiranja brojača, koliko je puta izbrisana statistika istrošenosti mjenjača te kilometražu pri zadnjem brisanju.',
-   'Brojač se nalazi u izborniku PRO → Mjenjač. Dostupnost ovisi o upravljačkoj jedinici i verziji njezina softvera, pa ga ne nudi svaki auto s launch controlom. Pri kupnji rabljenog auta vrijedi usporediti očitanje sa servisnom poviješću.',
+   'Brojač se nalazi u izborniku PRO → Mjenjač. Dostupnost ovisi o upravljačkoj jedinici i verziji njezina softvera, pa ga ne nudi svaki auto s launch controlom. Pri kupnji rabljenog auta vrijedi usporediti očitanje sa servisnom poviješću. Brojač launch controla je besplatan.',
   ],
   cars=[
    'Aplikacija podržava BMW serije E, F, G, I i U te MINI serije R, F, J i U. Očitanje grešaka iz svih modula obuhvaća između ostalog BMW E46, E60, E90 i druge modele serije E, kao i serije F i G. Opseg dostupnih funkcija ovisi o modelu i upravljačkim jedinicama.',
@@ -41,8 +41,8 @@ T = dict(
   ],
   adapters_note='BMW serije G i U spojeni preko običnog ELM327 obično daju ograničene podatke jer su iza Ethernet pristupnika dostupni uglavnom standardni OBD parametri.',
   pro=[
-   'TPMS (PRO) prikazuje tlak i temperaturu u gumama zasebno za svaki od četiri kotača. Podaci dolaze s vanjskih Bluetooth TPMS senzora ili USB prijamnika spojenog na telefon, a ne iz OBD priključka, pa rade neovisno o modelu auta. Senzori se dodjeljuju kotačima, za prednju i stražnju osovinu mogu se postaviti granice tlaka, a aplikacija upozorava na nizak ili visok tlak. Tlak i temperatura u gumama mogu se prikazati i na nadzornoj ploči.',
-   'Bimmer Dashboard možeš besplatno preuzeti na Google Playu. PRO funkcije, kao što su očitanje grešaka, korekcije ubrizgavača, DPF, akumulator, TPMS, cestovni dinamometar, VIN dekoder, servisne funkcije i brojač launch controla, nalaze se u izborniku PRO.',
+   'TPMS prikazuje tlak i temperaturu u gumama zasebno za svaki od četiri kotača. Podaci dolaze s vanjskih Bluetooth TPMS senzora ili USB prijamnika spojenog na telefon, a ne iz OBD priključka, pa rade neovisno o modelu auta. Senzori se dodjeljuju kotačima, za prednju i stražnju osovinu mogu se postaviti granice tlaka, a aplikacija upozorava na nizak ili visok tlak. Tlak i temperatura u gumama mogu se prikazati i na nadzornoj ploči.',
+   'Bimmer Dashboard je besplatan. Možeš ga preuzeti na Google Playu, a sve funkcije, uključujući izbornik PRO s očitanjem grešaka, korekcijama ubrizgavača, DPF-om, akumulatorom, TPMS-om, cestovnim dinamometrom, VIN dekoderom, servisnim funkcijama i brojačem launch controla, dostupne su besplatno, bez pretplate i bez kupnje.',
   ],
   faq_teaser='Odgovori na najčešća pitanja o aplikaciji, adapterima, podržanim autima i funkcijama.',
   faq_title='Bimmer Dashboard – pitanja i odgovori',

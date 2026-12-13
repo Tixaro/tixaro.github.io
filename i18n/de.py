@@ -8,7 +8,7 @@ T = dict(
   meta=['Android 8.0+', 'BMW: Baureihen E, F, G, I, U', 'MINI: Baureihen R, F, J, U', 'Entwickler: Kodzix'],
   toc='Auf dieser Seite',
   s_features='Funktionen', s_launch='Launch-Control-Zähler', s_cars='Unterstützte Autos und Steuergeräte',
-  s_adapters='Adapter', s_pro='Kostenlose Version und PRO', s_faq='Fragen und Antworten',
+  s_adapters='Adapter', s_pro='Menü PRO – kostenlos', s_faq='Fragen und Antworten',
   features_intro='Welche Funktionen verfügbar sind, hängt vom Modell, seinen Steuergeräten und dem verwendeten Adapter ab.',
   features=[
    ('Live-Parameter', 'Frei konfigurierbare Anzeigen, Kacheln und Diagramme, Aufnahme und Wiedergabe der Fahrt.'),
@@ -22,12 +22,12 @@ T = dict(
    ('Straßen-Leistungsprüfstand', 'Messung von Leistung und Drehmoment auf der Straße, mit Diagrammen zum Vergleichen und Teilen.'),
    ('VIN-Decoder', 'Modell, Motor, Getriebe und Ausstattung des Autos, aus dem VIN ausgelesen.'),
    ('Servicefunktionen', 'Inspektionsrückstellung, CBS-Reset (Öl, Bremsbeläge, Bremsflüssigkeit, Fahrzeugcheck) und Bauteiltests.'),
-   ('TPMS (PRO)', 'Reifendruck und Reifentemperatur jedes Rads von externen Bluetooth-TPMS-Sensoren oder einem USB-Empfänger, mit Warnung bei zu niedrigem oder zu hohem Druck.'),
+   ('TPMS', 'Reifendruck und Reifentemperatur jedes Rads von externen Bluetooth-TPMS-Sensoren oder einem USB-Empfänger, mit Warnung bei zu niedrigem oder zu hohem Druck.'),
   ],
   launch=[
    'Der Launch-Control-Zähler zeigt, wie oft das Auto mit Launch Control gestartet ist. Die App liest diesen Wert direkt aus dem Steuergerät des Getriebes, des Motors oder des DSC (Fahrstabilitätsregelung) aus.',
    'Neben der aktuellen Anzahl der Starts zeigt der Bildschirm die Quelle der Auslesung, die Veränderung seit der letzten Auslesung und einen Verlauf von bis zu 10 früheren Auslesungen. Bei Steuergeräten, die das speichern, zeigt die App außerdem die Anzahl der Zähler-Resets, wie oft die Verschleißstatistik des Getriebes gelöscht wurde, und den Kilometerstand beim letzten Löschen.',
-   'Den Zähler findest du im Menü PRO → Getriebe. Ob er verfügbar ist, hängt vom Steuergerät und dessen Softwareversion ab, deshalb stellt ihn nicht jedes Auto mit Launch Control bereit. Beim Kauf eines Gebrauchtwagens lohnt es sich, die Auslesung mit der Servicehistorie zu vergleichen.',
+   'Den Zähler findest du im Menü PRO → Getriebe. Ob er verfügbar ist, hängt vom Steuergerät und dessen Softwareversion ab, deshalb stellt ihn nicht jedes Auto mit Launch Control bereit. Beim Kauf eines Gebrauchtwagens lohnt es sich, die Auslesung mit der Servicehistorie zu vergleichen. Der Launch-Control-Zähler ist kostenlos.',
   ],
   cars=[
    'Die App unterstützt BMW der Baureihen E, F, G, I und U sowie MINI der Baureihen R, F, J und U. Das Auslesen der Fehler aus allen Modulen umfasst unter anderem BMW E46, E60, E90 und weitere Modelle der E-Baureihe sowie die Baureihen F und G. Der Umfang der verfügbaren Funktionen hängt vom Modell und den Steuergeräten ab.',
@@ -41,8 +41,8 @@ T = dict(
   ],
   adapters_note='BMW der Baureihen G und U liefern über einen einfachen ELM327 meist nur eingeschränkte Daten, weil hinter dem Ethernet-Gateway hauptsächlich Standard-OBD-Parameter verfügbar sind.',
   pro=[
-   'TPMS (PRO) zeigt Reifendruck und Reifentemperatur für jedes der vier Räder einzeln an. Die Daten stammen von externen Bluetooth-TPMS-Sensoren oder einem USB-Empfänger am Telefon, nicht vom OBD-Anschluss, deshalb funktioniert das unabhängig vom Automodell. Die Sensoren werden den Rädern zugeordnet, für Vorder- und Hinterachse lassen sich Druckgrenzen festlegen, und die App warnt bei zu niedrigem oder zu hohem Druck. Reifendruck und Reifentemperatur lassen sich auch auf dem Dashboard anzeigen.',
-   'Bimmer Dashboard kann kostenlos bei Google Play heruntergeladen werden. PRO-Funktionen wie Fehlerauslesen, Injektorkorrekturen, DPF, Batterie, TPMS, Straßen-Leistungsprüfstand, VIN-Decoder, Servicefunktionen und Launch-Control-Zähler findest du im Menü PRO.',
+   'TPMS zeigt Reifendruck und Reifentemperatur für jedes der vier Räder einzeln an. Die Daten stammen von externen Bluetooth-TPMS-Sensoren oder einem USB-Empfänger am Telefon, nicht vom OBD-Anschluss, deshalb funktioniert das unabhängig vom Automodell. Die Sensoren werden den Rädern zugeordnet, für Vorder- und Hinterachse lassen sich Druckgrenzen festlegen, und die App warnt bei zu niedrigem oder zu hohem Druck. Reifendruck und Reifentemperatur lassen sich auch auf dem Dashboard anzeigen.',
+   'Bimmer Dashboard ist kostenlos. Du kannst es bei Google Play herunterladen, und alle Funktionen, auch das Menü PRO mit Fehlerauslesen, Injektorkorrekturen, DPF, Batterie, TPMS, Straßen-Leistungsprüfstand, VIN-Decoder, Servicefunktionen und Launch-Control-Zähler, sind kostenlos verfügbar, ohne Abo und ohne Kauf.',
   ],
   faq_teaser='Antworten auf häufige Fragen zur App, zu Adaptern, unterstützten Autos und Funktionen.',
   faq_title='Bimmer Dashboard – Fragen und Antworten',

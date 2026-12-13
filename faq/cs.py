@@ -49,9 +49,9 @@ SECTIONS = [
  ]),
  ('Výkon a Launch Control', [
   ('Jak zkontrolovat počítadlo Launch Control u BMW M?',
-   'V Bimmer Dashboard otevři PRO → Převodovka → Počítadlo Launch Control a spusť čtení. Aplikace zobrazí počet startů s Launch Control uložený v řídicí jednotce převodovky, motoru nebo DSC spolu s historií dřívějších čtení. U řídicích jednotek, které to ukládají, uvidíš i počet resetů počítadla nebo vymazání statistiky opotřebení.'),
+   'V Bimmer Dashboard otevři PRO → Převodovka → Počítadlo Launch Control a spusť čtení. Aplikace zobrazí počet startů s Launch Control uložený v řídicí jednotce převodovky, motoru nebo DSC spolu s historií dřívějších čtení. U řídicích jednotek, které to ukládají, uvidíš i počet resetů počítadla nebo vymazání statistiky opotřebení. Počítadlo launch control je zdarma.'),
   ('U kterých aut funguje počítadlo Launch Control?',
-   'Počítadlo lze přečíst u aut s převodovkou SMG, SSG nebo DKG, např. u BMW M, u vybraných aut s převodovkou ZF a také u části aut, kde ho ukládá řídicí jednotka motoru nebo DSC. Dostupnost závisí na řídicí jednotce a verzi jejího softwaru, takže ho neposkytuje každé auto s Launch Control. Aplikace počítadlo pouze čte a Launch Control nezapíná.'),
+   'Počítadlo lze přečíst u aut s převodovkou SMG, SSG nebo DKG, např. u BMW M, u vybraných aut s převodovkou ZF a také u části aut, kde ho ukládá řídicí jednotka motoru nebo DSC. Dostupnost závisí na řídicí jednotce a verzi jejího softwaru, takže ho neposkytuje každé auto s Launch Control. Aplikace počítadlo pouze čte a Launch Control nezapíná. Počítadlo launch control je zdarma.'),
   ('Jak změřit zrychlení 0–100 km/h u BMW?',
    'Obrazovka zrychlení v nabídce PRO měří časy v rozsazích od 0 do 200 km/h, až tři rozsahy najednou. Výsledek se počítá současně z dat OBD a z GPS, takže můžeš porovnat obě měření.'),
   ('Mohu aplikací změřit výkon a točivý moment motoru?',
@@ -65,7 +65,7 @@ SECTIONS = [
   ('Čte TPMS senzory zabudované v mém BMW a jaké senzory fungují?',
    'Ne. Funkce TPMS pracuje se samostatnými senzory nebo přijímačem, ne se senzory zabudovanými v autě a ne přes zásuvku OBD, takže funguje bez ohledu na model auta. Podporovaná zařízení jsou senzory Bluetooth LE s protokolem BCS nebo TC.TPMS a USB přijímače Deelife, Teyes a DUDU TPMS II.'),
   ('Je Bimmer Dashboard zdarma?',
-   'Ano, Bimmer Dashboard si můžeš zdarma stáhnout z Google Play. Aplikace má také funkce PRO, např. čtení závad, DPF, silniční dynamometr, TPMS a počítadlo Launch Control.'),
+   'Ano. Bimmer Dashboard je zdarma a všechny funkce, včetně menu PRO se čtením závad, DPF, silničním dynamometrem, TPMS a počítadlem Launch Control, jsou dostupné zdarma, bez předplatného a bez nákupu.'),
  ]),
  ('Aplikace a telefon', [
   ('Na jakých telefonech funguje Bimmer Dashboard?',

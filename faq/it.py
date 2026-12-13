@@ -49,9 +49,9 @@ SECTIONS = [
  ]),
  ('Prestazioni e Launch Control', [
   ('Come controllare il contatore Launch Control su una BMW M?',
-   'In Bimmer Dashboard apri PRO → Cambio → Contatore Launch Control e avvia la lettura. L’app mostrerà il numero di partenze con Launch Control memorizzato nella centralina del cambio, del motore o del DSC, insieme allo storico delle letture precedenti. Per le centraline che lo memorizzano vedrai anche il numero di azzeramenti del contatore o di cancellazioni delle statistiche di usura.'),
+   'In Bimmer Dashboard apri PRO → Cambio → Contatore Launch Control e avvia la lettura. L’app mostrerà il numero di partenze con Launch Control memorizzato nella centralina del cambio, del motore o del DSC, insieme allo storico delle letture precedenti. Per le centraline che lo memorizzano vedrai anche il numero di azzeramenti del contatore o di cancellazioni delle statistiche di usura. Il contatore launch control è gratuito.'),
   ('Su quali auto funziona il contatore Launch Control?',
-   'Il contatore si può leggere su auto con cambio SMG, SSG o DKG, ad esempio le BMW M, su alcune auto con cambio ZF e su una parte delle auto in cui lo memorizza la centralina del motore o del DSC. La disponibilità dipende dalla centralina e dalla versione del suo software, quindi non tutte le auto con Launch Control lo forniscono. L’app legge soltanto il contatore e non attiva il Launch Control.'),
+   'Il contatore si può leggere su auto con cambio SMG, SSG o DKG, ad esempio le BMW M, su alcune auto con cambio ZF e su una parte delle auto in cui lo memorizza la centralina del motore o del DSC. La disponibilità dipende dalla centralina e dalla versione del suo software, quindi non tutte le auto con Launch Control lo forniscono. L’app legge soltanto il contatore e non attiva il Launch Control. Il contatore launch control è gratuito.'),
   ('Come misurare l’accelerazione 0–100 km/h su una BMW?',
    'La schermata dell’accelerazione nel menu PRO misura i tempi in intervalli da 0 a 200 km/h, fino a tre intervalli alla volta. Il risultato viene calcolato contemporaneamente dai dati OBD e dal GPS, quindi puoi confrontare le due misure.'),
   ('Posso misurare potenza e coppia del motore con l’app?',
@@ -65,7 +65,7 @@ SECTIONS = [
   ('Il TPMS legge i sensori integrati nella mia BMW e quali sensori funzionano?',
    'No. La funzione TPMS lavora con sensori o un ricevitore separati, non con i sensori integrati nell’auto né attraverso la presa OBD, quindi funziona indipendentemente dal modello dell’auto. I dispositivi supportati sono sensori Bluetooth LE con protocollo BCS o TC.TPMS e ricevitori USB Deelife, Teyes e DUDU TPMS II.'),
   ('Bimmer Dashboard è gratuita?',
-   'Sì, Bimmer Dashboard si può scaricare gratuitamente da Google Play. L’app ha anche funzioni PRO, ad esempio la lettura degli errori, il DPF, il banco prova su strada, il TPMS e il contatore Launch Control.'),
+   'Sì. Bimmer Dashboard è gratuita e tutte le funzioni, compreso il menu PRO con la lettura degli errori, il DPF, il banco prova su strada, il TPMS e il contatore Launch Control, sono disponibili gratuitamente, senza abbonamento né acquisto.'),
  ]),
  ('App e smartphone', [
   ('Su quali smartphone funziona Bimmer Dashboard?',

@@ -49,9 +49,9 @@ SECTIONS = [
  ]),
  ('Performanță și Launch Control', [
   ('Cum verific contorul Launch Control la un BMW M?',
-   'În Bimmer Dashboard deschide PRO → Cutie de viteze → Contor Launch Control și pornește citirea. Aplicația va afișa numărul de porniri cu Launch Control salvat în unitatea de comandă a cutiei de viteze, a motorului sau a DSC, împreună cu istoricul citirilor anterioare. La unitățile de comandă care stochează aceste date vei vedea și numărul de resetări ale contorului sau de ștergeri ale statisticilor de uzură.'),
+   'În Bimmer Dashboard deschide PRO → Cutie de viteze → Contor Launch Control și pornește citirea. Aplicația va afișa numărul de porniri cu Launch Control salvat în unitatea de comandă a cutiei de viteze, a motorului sau a DSC, împreună cu istoricul citirilor anterioare. La unitățile de comandă care stochează aceste date vei vedea și numărul de resetări ale contorului sau de ștergeri ale statisticilor de uzură. Contorul launch control este gratuit.'),
   ('La ce mașini funcționează contorul Launch Control?',
-   'Contorul poate fi citit la mașinile cu cutie SMG, SSG sau DKG, de ex. BMW M, la anumite mașini cu cutie ZF, precum și la unele mașini în care este stocat de unitatea de comandă a motorului sau a DSC. Disponibilitatea depinde de unitatea de comandă și de versiunea software-ului acesteia, așa că nu orice mașină cu Launch Control îl oferă. Aplicația doar citește contorul și nu activează Launch Control.'),
+   'Contorul poate fi citit la mașinile cu cutie SMG, SSG sau DKG, de ex. BMW M, la anumite mașini cu cutie ZF, precum și la unele mașini în care este stocat de unitatea de comandă a motorului sau a DSC. Disponibilitatea depinde de unitatea de comandă și de versiunea software-ului acesteia, așa că nu orice mașină cu Launch Control îl oferă. Aplicația doar citește contorul și nu activează Launch Control. Contorul launch control este gratuit.'),
   ('Cum măsor accelerația 0–100 km/h la un BMW?',
    'Ecranul de accelerație din meniul PRO măsoară timpii pe intervale de la 0 la 200 km/h, până la trei intervale simultan. Rezultatul este calculat simultan din datele OBD și din GPS, așa că poți compara ambele măsurători.'),
   ('Pot măsura puterea și cuplul motorului cu aplicația?',
@@ -65,7 +65,7 @@ SECTIONS = [
   ('TPMS citește senzorii încorporați în BMW-ul meu și ce senzori funcționează?',
    'Nu. Funcția TPMS lucrează cu senzori sau cu un receptor separate, nu cu senzorii încorporați în mașină și nu prin mufa OBD, deci funcționează indiferent de modelul mașinii. Sunt acceptați senzori Bluetooth LE cu protocol BCS sau TC.TPMS și receptoare USB Deelife, Teyes și DUDU TPMS II.'),
   ('Bimmer Dashboard este gratuit?',
-   'Da, Bimmer Dashboard poate fi descărcat gratuit din Google Play. Aplicația are și funcții PRO, de ex. citirea erorilor, DPF, dinamometrul rutier, TPMS și contorul Launch Control.'),
+   'Da. Bimmer Dashboard este gratuit, iar toate funcțiile, inclusiv meniul PRO cu citirea erorilor, DPF, dinamometrul rutier, TPMS și contorul Launch Control, sunt disponibile gratuit, fără abonament și fără achiziție.'),
  ]),
  ('Aplicația și telefonul', [
   ('Pe ce telefoane funcționează Bimmer Dashboard?',
