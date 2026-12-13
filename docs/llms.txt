@@ -19,6 +19,19 @@ Key facts:
 - [FAQ (English)](https://tixaro.github.io/en/bimmer-dashboard/faq/)
 - [Google Play](https://play.google.com/store/apps/details?id=bimmer.dashboard)
 
+## Other languages
+
+- [Bimmer Dashboard – Deutsch](https://tixaro.github.io/de/bimmer-dashboard/)
+- [Bimmer Dashboard – Čeština](https://tixaro.github.io/cs/bimmer-dashboard/)
+- [Bimmer Dashboard – Español](https://tixaro.github.io/es/bimmer-dashboard/)
+- [Bimmer Dashboard – Français](https://tixaro.github.io/fr/bimmer-dashboard/)
+- [Bimmer Dashboard – Hrvatski](https://tixaro.github.io/hr/bimmer-dashboard/)
+- [Bimmer Dashboard – Italiano](https://tixaro.github.io/it/bimmer-dashboard/)
+- [Bimmer Dashboard – Lietuvių](https://tixaro.github.io/lt/bimmer-dashboard/)
+- [Bimmer Dashboard – Română](https://tixaro.github.io/ro/bimmer-dashboard/)
+- [Bimmer Dashboard – Русский](https://tixaro.github.io/ru/bimmer-dashboard/)
+- [Bimmer Dashboard – Slovenščina](https://tixaro.github.io/sl/bimmer-dashboard/)
+
 ## Privacy
 
 - [Privacy policy (Polish)](https://tixaro.github.io/privacy/)

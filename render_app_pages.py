@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the draft Bimmer Dashboard app pages (PL/EN home + FAQ), llms.txt, sitemap.xml and robots.txt.
+"""Generate the Bimmer Dashboard app pages (home + FAQ in 12 languages), llms.txt, sitemap.xml and robots.txt.
 Static HTML in the existing site style (docs/styles.css). Existing pages are not touched."""
 import json
 from html import escape
@@ -11,10 +11,19 @@ PLAY = 'https://play.google.com/store/apps/details?id=bimmer.dashboard'
 LOGO = '<svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="13" fill="#101a24" stroke="#243441"/><path d="M12 31a15 15 0 1 1 24 0" fill="none" stroke="#4cdef3" stroke-width="3" stroke-linecap="round"/><path d="m24 25 8-9" stroke="#e9f1f8" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="25" r="3" fill="#e9f1f8"/></svg>'
 PLAY_ICON = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 2.5v19l16.5-9.5z" fill="currentColor"/></svg>'
 
-PATHS = {
-    'home': {'pl': '/bimmer-dashboard/', 'en': '/en/bimmer-dashboard/'},
-    'faq': {'pl': '/bimmer-dashboard/faq/', 'en': '/en/bimmer-dashboard/faq/'},
-}
+LANGS = ['pl', 'en', 'de', 'cs', 'es', 'fr', 'hr', 'it', 'lt', 'ro', 'ru', 'sl']
+OTHER_LANGS = LANGS[2:]
+LANG_NAMES = {'pl': 'Polski', 'en': 'English', 'de': 'Deutsch', 'cs': 'Čeština', 'es': 'Español',
+              'fr': 'Français', 'hr': 'Hrvatski', 'it': 'Italiano', 'lt': 'Lietuvių', 'ro': 'Română',
+              'ru': 'Русский', 'sl': 'Slovenščina'}
+OG_LOCALES = {'pl': 'pl_PL', 'en': 'en_US', 'de': 'de_DE', 'cs': 'cs_CZ', 'es': 'es_ES', 'fr': 'fr_FR',
+              'hr': 'hr_HR', 'it': 'it_IT', 'lt': 'lt_LT', 'ro': 'ro_RO', 'ru': 'ru_RU', 'sl': 'sl_SI'}
+
+def lang_path(kind, lang):
+    prefix = '' if lang == 'pl' else '/' + lang
+    return prefix + '/bimmer-dashboard/' + ('faq/' if kind == 'faq' else '')
+
+PATHS = {kind: {lang: lang_path(kind, lang) for lang in LANGS} for kind in ('home', 'faq')}
 
 T = {
  'pl': dict(
@@ -194,6 +203,16 @@ FAQ = {
  ],
 }
 
+import importlib.util
+for _lang in OTHER_LANGS:
+    _spec = importlib.util.spec_from_file_location('i18n_' + _lang, Path(__file__).resolve().parent / 'i18n' / (_lang + '.py'))
+    _mod = importlib.util.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    T[_lang] = _mod.T
+    FAQ[_lang] = _mod.FAQ
+T['pl']['icon_alt'] = 'Ikona aplikacji Bimmer Dashboard'
+T['en']['icon_alt'] = 'Bimmer Dashboard app icon'
+
 def url(kind, lang):
     return ORIGIN + PATHS[kind][lang]
 
@@ -225,28 +244,28 @@ def faq_schema(lang):
 
 def shell(lang, kind, title, description, schemas, content):
     t = T[lang]
-    pl_href = PATHS[kind]['pl']
-    en_href = PATHS[kind]['en']
     privacy_path = '/privacy/' if lang == 'pl' else '/en/privacy/'
     cur = lambda l: ' aria-current="page"' if l == lang else ''
     nav_home = ' aria-current="page"' if kind == 'home' else ''
     nav_faq = ' aria-current="page"' if kind == 'faq' else ''
-    og_locale = 'pl_PL' if lang == 'pl' else 'en_US'
-    og_alt = 'en_US' if lang == 'pl' else 'pl_PL'
+    og_locale = OG_LOCALES[lang]
+    hreflang = ''.join(f'<link rel="alternate" hreflang="{l}" href="{url(kind, l)}">' for l in LANGS)
+    hreflang += f'<link rel="alternate" hreflang="x-default" href="{url(kind, 'en')}">'
+    switcher = ''.join(f'<a href="{PATHS[kind][l]}" lang="{l}" hreflang="{l}"{cur(l)}>{LANG_NAMES[l]}</a>' for l in LANGS)
     return f'''<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(description, quote=True)}">
 <meta name="theme-color" content="#070d13"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/bimmer-dashboard/app.css">
 <link rel="canonical" href="{url(kind, lang)}">
-<link rel="alternate" hreflang="pl" href="{url(kind, 'pl')}"><link rel="alternate" hreflang="en" href="{url(kind, 'en')}"><link rel="alternate" hreflang="x-default" href="{url(kind, 'en')}">
+{hreflang}
 <link rel="icon" type="image/png" href="/bimmer-dashboard/icon-512.png">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Bimmer Dashboard"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{url(kind, lang)}"><meta property="og:image" content="{ORIGIN}/bimmer-dashboard/icon-512.png"><meta property="og:locale" content="{og_locale}"><meta property="og:locale:alternate" content="{og_alt}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Bimmer Dashboard"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{url(kind, lang)}"><meta property="og:image" content="{ORIGIN}/bimmer-dashboard/icon-512.png"><meta property="og:locale" content="{og_locale}">
 <meta name="twitter:card" content="summary">
 {''.join(ld(s) for s in schemas)}
 </head><body><a class="skip" href="#main">{t['skip']}</a>
 <header class="top"><div class="wrap"><a class="brand" href="{PATHS['home'][lang]}">{LOGO}<span>Bimmer Dashboard<small>KODZIX · ANDROID</small></span></a>
 <nav class="site-nav" aria-label="{t['app']}"><a href="{PATHS['home'][lang]}"{nav_home}>{t['home_nav']}</a><a href="{PATHS['faq'][lang]}"{nav_faq}>{t['faq']}</a></nav>
-<nav class="language" aria-label="{t['lang_label']}"><a href="{pl_href}" lang="pl"{cur('pl')}>Polski</a><a href="{en_href}" lang="en"{cur('en')}>English</a></nav></div></header>
+<nav class="language" aria-label="{t['lang_label']}">{switcher}</nav></div></header>
 {content}
 <footer><div class="wrap"><div><p>Bimmer Dashboard · Kodzix</p><p>Konrad Koszela</p><p>Android · bimmer.dashboard</p></div><div><a href="{PATHS['home']['pl']}">Bimmer Dashboard</a> · <a href="{PATHS['faq']['pl']}">Pytania i odpowiedzi</a><br><a href="{PATHS['home']['en']}" lang="en">Bimmer Dashboard (English)</a> · <a href="{PATHS['faq']['en']}" lang="en">FAQ</a><br><a href="/privacy/">Polityka prywatności</a> · <a href="/en/privacy/" lang="en">Privacy policy</a><br><a href="/delete-data/">Usuwanie danych</a> · <a href="/en/delete-data/" lang="en">Data deletion</a><br><a class="contact" href="mailto:kodzixdev@gmail.com">kodzixdev@gmail.com</a></div></div></footer>
 </body></html>
@@ -270,7 +289,7 @@ def home(lang):
     content = f'''<div class="hero app-hero"><div class="wrap hero-grid"><div><div class="eyebrow">Kodzix · Android</div><h1>{escape(t['h1'])}</h1>
 <p class="tagline">{escape(t['tagline'])}</p><p class="intro">{escape(t['intro'])}</p>
 <div class="cta">{play_button(lang)}<a class="secondary" href="{PATHS['faq'][lang]}">{escape(t['to_faq'])}</a><a class="secondary" href="{privacy_path}">{escape(t['privacy'])}</a></div>
-<div class="meta">{meta}</div></div><img class="app-icon" src="/bimmer-dashboard/icon-512.png" width="180" height="180" alt="{'Ikona aplikacji Bimmer Dashboard' if lang == 'pl' else 'Bimmer Dashboard app icon'}"></div></div>
+<div class="meta">{meta}</div></div><img class="app-icon" src="/bimmer-dashboard/icon-512.png" width="180" height="180" alt="{escape(t['icon_alt'], quote=True)}"></div></div>
 <main id="main" class="wrap layout"><nav class="toc" aria-label="{t['toc']}"><strong>{t['toc']}</strong>{toc}</nav><article>
 <section id="features"><h2>{escape(t['s_features'])}</h2><p>{escape(t['features_intro'])}</p><ul class="features">{feats}</ul></section>
 <section id="launch-control"><h2>{escape(t['s_launch'])}</h2>{launch}</section>
@@ -291,13 +310,13 @@ def faq(lang):
 <main id="main" class="wrap layout"><nav class="toc" aria-label="{t['toc']}"><strong>{t['toc']}</strong>{toc}</nav><article class="faq">{items}</article></main>'''
     return shell(lang, 'faq', t['faq_title'], t['faq_desc'], [faq_schema(lang)], content)
 
-CSS = '''/* Bimmer Dashboard app pages (draft) - additions to styles.css */
+CSS = '''/* Bimmer Dashboard app pages - additions to styles.css */
 .site-nav{display:flex;gap:18px;font-size:14px;margin-left:auto}.site-nav a{color:var(--muted);text-decoration:none}.site-nav a[aria-current],.site-nav a:hover{color:var(--accent)}
 .app-hero{padding:64px 0 52px}.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:40px;align-items:center}.app-hero h1{font-size:clamp(38px,6vw,62px);line-height:1.1;letter-spacing:-2px;margin:16px 0 10px}.tagline{font-size:22px;margin:0 0 16px;color:var(--text)}.app-icon{width:180px;height:180px;border-radius:40px;border:1px solid var(--line)}
 .cta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:26px}.play{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#04141a;font-weight:700;padding:12px 20px;border-radius:12px;text-decoration:none}.play:hover{filter:brightness(1.08)}.secondary{font-size:15px}
 .features{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 0}.features li{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px 18px;margin:0}.features strong{display:block;margin-bottom:4px}.features span{color:#c7d5df;font-size:14px}
-.note{font-size:13px;color:var(--muted);margin-top:22px}.faq h2{font-size:20px}
-@media(max-width:760px){.top .wrap{flex-wrap:wrap;padding-top:14px;padding-bottom:12px;gap:10px 16px}.site-nav{order:3;width:100%;margin-left:0}.hero-grid{grid-template-columns:1fr}.app-icon{width:110px;height:110px;border-radius:26px;order:-1}.app-hero{padding:36px 0 30px}.app-hero h1{letter-spacing:-1px}.tagline{font-size:18px}.features{grid-template-columns:1fr}}
+.language{flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;max-width:640px}.note{font-size:13px;color:var(--muted);margin-top:22px}.faq h2{font-size:20px}
+@media(max-width:760px){.top .wrap{flex-wrap:wrap;padding-top:14px;padding-bottom:12px;gap:10px 16px}.site-nav{order:3;width:100%;margin-left:0}.hero-grid{grid-template-columns:1fr}.app-icon{width:110px;height:110px;border-radius:26px;order:-1}.app-hero{padding:36px 0 30px}.app-hero h1{letter-spacing:-1px}.tagline{font-size:18px}.features{grid-template-columns:1fr}.language{width:100%;justify-content:flex-start;gap:6px 14px}}
 '''
 
 LLMS = f'''# Bimmer Dashboard
@@ -331,8 +350,12 @@ Key facts:
 Bimmer Dashboard is an independent app, not affiliated with BMW AG.
 '''
 
+LLMS_OTHER = '## Other languages\n\n' + '\n'.join(
+    f"- [Bimmer Dashboard – {LANG_NAMES[l]}]({ORIGIN}{PATHS['home'][l]})" for l in OTHER_LANGS) + '\n\n'
+
 SITEMAP_URLS = ['/', '/privacy/', '/en/privacy/', '/delete-data/', '/en/delete-data/',
-                '/bimmer-dashboard/', '/en/bimmer-dashboard/', '/bimmer-dashboard/faq/', '/en/bimmer-dashboard/faq/']
+                '/bimmer-dashboard/', '/en/bimmer-dashboard/', '/bimmer-dashboard/faq/', '/en/bimmer-dashboard/faq/'] + \
+    [PATHS[kind][lang] for lang in OTHER_LANGS for kind in ('home', 'faq')]
 
 def sitemap():
     items = ''.join(f'  <url><loc>{ORIGIN}{u}</loc></url>\n' for u in SITEMAP_URLS)
@@ -346,11 +369,11 @@ def write(path, text):
     dest.write_text(text, encoding='utf-8')
 
 def main():
-    for lang in ('pl', 'en'):
+    for lang in LANGS:
         write(PATHS['home'][lang], home(lang))
         write(PATHS['faq'][lang], faq(lang))
     write('/bimmer-dashboard/app.css', CSS)
-    write('/llms.txt', LLMS)
+    write('/llms.txt', LLMS.replace('## Privacy', LLMS_OTHER + '## Privacy'))
     write('/sitemap.xml', sitemap())
     write('/robots.txt', 'User-agent: *\nAllow: /\n\nSitemap: ' + ORIGIN + '/sitemap.xml\n')
     print('Draft pages written.')
