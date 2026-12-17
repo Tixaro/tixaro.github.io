@@ -22,7 +22,7 @@ T = dict(
    ('Kelio dinamometras', 'Galios ir sukimo momento matavimas kelyje, su grafikais palyginimui ir bendrinimui.'),
    ('VIN dekoderis', 'Automobilio modelis, variklis, pavarų dėžė ir įranga, nuskaityti iš VIN.'),
    ('Serviso funkcijos', 'Apžiūrų atstatymas, CBS atstatymas (alyva, kaladėlės, stabdžių skystis, patikra) ir komponentų testai.'),
-   ('TPMS', 'Kiekvieno rato padangų slėgis ir temperatūra iš išorinių „Bluetooth“ TPMS jutiklių arba USB imtuvo, su įspėjimu apie žemą arba aukštą slėgį.'),
+   ('TPMS', 'Kiekvienos padangos slėgis ir temperatūra iš gamyklinių BMW jutiklių (RDC) arba iš „Bluetooth“ TPMS jutiklių ir USB imtuvo, su įspėjimu apie žemą arba aukštą slėgį.'),
   ],
   launch=[
    '„Launch Control“ skaitiklis rodo, kiek kartų automobilis startavo su „launch control“. Programėlė šią reikšmę nuskaito tiesiai iš pavarų dėžės, variklio arba DSC (stabilumo kontrolės sistemos) valdiklio.',
@@ -41,7 +41,7 @@ T = dict(
   ],
   adapters_note='BMW G ir U serijos, prijungtos per paprastą ELM327, paprastai pateikia ribotus duomenis, nes už eterneto šliuzo daugiausia prieinami standartiniai OBD parametrai.',
   pro=[
-   'TPMS rodo padangų slėgį ir temperatūrą atskirai kiekvienam iš keturių ratų. Duomenys gaunami iš išorinių „Bluetooth“ TPMS jutiklių arba prie telefono prijungto USB imtuvo, o ne iš OBD jungties, todėl veikia nepriklausomai nuo automobilio modelio. Jutikliai priskiriami ratams, priekinei ir galinei ašiai galima nustatyti slėgio ribas, o programėlė įspėja apie žemą arba aukštą slėgį. Padangų slėgį ir temperatūrą galima rodyti ir prietaisų skydelyje.',
+   'TPMS rodo padangų slėgį ir temperatūrą atskirai kiekvienam iš keturių ratų. Duomenys gaunami iš gamyklinių BMW jutiklių (RDC) automobiliuose, kuriuose jie yra, arba iš „Bluetooth“ TPMS jutiklių ir USB imtuvo automobiliuose be jų. Jutikliai priskiriami ratams, priekinei ir galinei ašiai galima nustatyti slėgio ribas, o programėlė įspėja apie žemą arba aukštą slėgį. Padangų slėgį ir temperatūrą galima rodyti ir prietaisų skydelyje.',
    'Bimmer Dashboard yra nemokama. Ją galima atsisiųsti iš „Google Play“, o visos funkcijos, įskaitant meniu PRO su klaidų nuskaitymu, purkštukų korekcijomis, DPF, akumuliatoriumi, TPMS, kelio dinamometru, VIN dekoderiu, serviso funkcijomis ir „Launch Control“ skaitikliu, yra prieinamos nemokamai, be prenumeratos ir be pirkimo.',
   ],
   faq_teaser='Atsakymai į dažniausius klausimus apie programėlę, adapterius, palaikomus automobilius ir funkcijas.',

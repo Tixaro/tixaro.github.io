@@ -22,7 +22,7 @@ T = dict(
    ('Straßen-Leistungsprüfstand', 'Messung von Leistung und Drehmoment auf der Straße, mit Diagrammen zum Vergleichen und Teilen.'),
    ('VIN-Decoder', 'Modell, Motor, Getriebe und Ausstattung des Autos, aus dem VIN ausgelesen.'),
    ('Servicefunktionen', 'Inspektionsrückstellung, CBS-Reset (Öl, Bremsbeläge, Bremsflüssigkeit, Fahrzeugcheck) und Bauteiltests.'),
-   ('TPMS', 'Reifendruck und Reifentemperatur jedes Rads von externen Bluetooth-TPMS-Sensoren oder einem USB-Empfänger, mit Warnung bei zu niedrigem oder zu hohem Druck.'),
+   ('TPMS', 'Reifendruck und Reifentemperatur jedes Reifens von den werkseitigen BMW-Sensoren (RDC) oder von Bluetooth-TPMS-Sensoren und einem USB-Empfänger, mit Warnung bei zu niedrigem oder zu hohem Druck.'),
   ],
   launch=[
    'Der Launch-Control-Zähler zeigt, wie oft das Auto mit Launch Control gestartet ist. Die App liest diesen Wert direkt aus dem Steuergerät des Getriebes, des Motors oder des DSC (Fahrstabilitätsregelung) aus.',
@@ -41,7 +41,7 @@ T = dict(
   ],
   adapters_note='BMW der Baureihen G und U liefern über einen einfachen ELM327 meist nur eingeschränkte Daten, weil hinter dem Ethernet-Gateway hauptsächlich Standard-OBD-Parameter verfügbar sind.',
   pro=[
-   'TPMS zeigt Reifendruck und Reifentemperatur für jedes der vier Räder einzeln an. Die Daten stammen von externen Bluetooth-TPMS-Sensoren oder einem USB-Empfänger am Telefon, nicht vom OBD-Anschluss, deshalb funktioniert das unabhängig vom Automodell. Die Sensoren werden den Rädern zugeordnet, für Vorder- und Hinterachse lassen sich Druckgrenzen festlegen, und die App warnt bei zu niedrigem oder zu hohem Druck. Reifendruck und Reifentemperatur lassen sich auch auf dem Dashboard anzeigen.',
+   'TPMS zeigt Reifendruck und Reifentemperatur für jedes der vier Räder einzeln an. Die Daten stammen von den werkseitigen BMW-Sensoren (RDC) in Fahrzeugen, die diese haben, oder von Bluetooth-TPMS-Sensoren und einem USB-Empfänger in Fahrzeugen ohne diese. Die Sensoren werden den Rädern zugeordnet, für Vorder- und Hinterachse lassen sich Druckgrenzen festlegen, und die App warnt bei zu niedrigem oder zu hohem Druck. Reifendruck und Reifentemperatur lassen sich auch auf dem Dashboard anzeigen.',
    'Bimmer Dashboard ist kostenlos. Du kannst es bei Google Play herunterladen, und alle Funktionen, auch das Menü PRO mit Fehlerauslesen, Injektorkorrekturen, DPF, Batterie, TPMS, Straßen-Leistungsprüfstand, VIN-Decoder, Servicefunktionen und Launch-Control-Zähler, sind kostenlos verfügbar, ohne Abo und ohne Kauf.',
   ],
   faq_teaser='Antworten auf häufige Fragen zur App, zu Adaptern, unterstützten Autos und Funktionen.',

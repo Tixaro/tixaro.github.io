@@ -22,7 +22,7 @@ T = dict(
    ('Banco prova su strada', 'Misurazione di potenza e coppia su strada, con grafici da confrontare e condividere.'),
    ('Decoder VIN', "Modello, motore, cambio e allestimento dell'auto, letti dal VIN."),
    ('Funzioni di servizio', 'Azzeramento delle ispezioni, reset CBS (olio, pastiglie, liquido freni, controllo veicolo) e test dei componenti.'),
-   ('TPMS', 'Pressione e temperatura degli pneumatici di ogni ruota da sensori TPMS Bluetooth esterni o da un ricevitore USB, con avviso di pressione bassa o alta.'),
+   ('TPMS', 'Pressione e temperatura di ogni pneumatico dai sensori di fabbrica BMW (RDC) o da sensori TPMS Bluetooth e da un ricevitore USB, con avviso di pressione bassa o alta.'),
   ],
   launch=[
    "Il contatore launch control indica quante volte l'auto è partita con il launch control. L'app legge questo valore direttamente dalla centralina del cambio, del motore o del DSC (controllo di stabilità).",
@@ -41,7 +41,7 @@ T = dict(
   ],
   adapters_note='Le BMW serie G e U collegate tramite un semplice ELM327 di solito forniscono dati limitati, perché dietro il gateway Ethernet sono disponibili soprattutto i parametri OBD standard.',
   pro=[
-   "TPMS mostra la pressione e la temperatura degli pneumatici separatamente per ciascuna delle quattro ruote. I dati provengono da sensori TPMS Bluetooth esterni o da un ricevitore USB collegato al telefono, non dalla presa OBD, quindi funzionano indipendentemente dal modello dell'auto. I sensori vengono assegnati alle ruote, si possono impostare soglie di pressione per l'asse anteriore e posteriore e l'app avvisa in caso di pressione bassa o alta. Pressione e temperatura degli pneumatici possono essere mostrate anche sul cruscotto.",
+   "TPMS mostra la pressione e la temperatura degli pneumatici separatamente per ciascuna delle quattro ruote. I dati provengono dai sensori di fabbrica BMW (RDC) nelle auto che li hanno, oppure da sensori TPMS Bluetooth e da un ricevitore USB nelle auto che non li hanno. I sensori vengono assegnati alle ruote, si possono impostare soglie di pressione per l'asse anteriore e posteriore e l'app avvisa in caso di pressione bassa o alta. Pressione e temperatura degli pneumatici possono essere mostrate anche sul cruscotto.",
    "Bimmer Dashboard è gratuita. Si può scaricare da Google Play e tutte le funzioni, compreso il menu PRO con la lettura degli errori, le correzioni iniettori, DPF, batteria, TPMS, il banco prova su strada, il decoder VIN, le funzioni di servizio e il contatore launch control, sono disponibili gratuitamente, senza abbonamento né acquisto.",
   ],
   faq_teaser="Risposte alle domande più comuni sull'app, sugli adattatori, sulle auto supportate e sulle funzioni.",

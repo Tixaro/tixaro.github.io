@@ -22,7 +22,7 @@ T = dict(
    ('Silniční dynamometr', 'Měření výkonu a točivého momentu na silnici, s grafy k porovnání a sdílení.'),
    ('Dekodér VIN', 'Model, motor, převodovka a výbava auta, přečtené z VIN.'),
    ('Servisní funkce', 'Reset prohlídek, reset CBS (olej, brzdové destičky, brzdová kapalina, prohlídka vozidla) a testy komponentů.'),
-   ('TPMS', 'Tlak a teplota v pneumatikách na každém kole z externích Bluetooth snímačů TPMS nebo USB přijímače, s upozorněním na nízký nebo vysoký tlak.'),
+   ('TPMS', 'Tlak a teplota každé pneumatiky z továrních snímačů BMW (RDC) nebo ze snímačů TPMS s Bluetooth a USB přijímače, s upozorněním na nízký nebo vysoký tlak.'),
   ],
   launch=[
    'Počítadlo launch control ukazuje, kolikrát auto startovalo s launch control. Aplikace tuto hodnotu načítá přímo z řídicí jednotky převodovky, motoru nebo DSC (systému stabilizace jízdy).',
@@ -41,7 +41,7 @@ T = dict(
   ],
   adapters_note='BMW řad G a U připojené přes běžný ELM327 obvykle poskytují jen omezená data, protože za ethernetovou bránou jsou dostupné hlavně standardní parametry OBD.',
   pro=[
-   'TPMS ukazuje tlak a teplotu v pneumatikách zvlášť pro každé ze čtyř kol. Data pocházejí z externích Bluetooth snímačů TPMS nebo z USB přijímače připojeného k telefonu, ne ze zásuvky OBD, takže fungují nezávisle na modelu auta. Snímače se přiřazují ke kolům, pro přední a zadní nápravu lze nastavit meze tlaku a aplikace upozorní na nízký nebo vysoký tlak. Tlak a teplotu v pneumatikách lze zobrazit i na přístrojové desce.',
+   'TPMS ukazuje tlak a teplotu v pneumatikách zvlášť pro každé ze čtyř kol. Data pocházejí z továrních snímačů BMW (RDC) v autech, která je mají, nebo ze snímačů TPMS s Bluetooth a USB přijímače v autech bez nich. Snímače se přiřazují ke kolům, pro přední a zadní nápravu lze nastavit meze tlaku a aplikace upozorní na nízký nebo vysoký tlak. Tlak a teplotu v pneumatikách lze zobrazit i na přístrojové desce.',
    'Bimmer Dashboard je zdarma. Můžeš si ho stáhnout na Google Play a všechny funkce, včetně menu PRO se čtením závad, korekcemi vstřikovačů, DPF, baterií, TPMS, silničním dynamometrem, dekodérem VIN, servisními funkcemi a počítadlem launch control, jsou dostupné zdarma, bez předplatného a bez nákupu.',
   ],
   faq_teaser='Odpovědi na nejčastější otázky o aplikaci, adaptérech, podporovaných autech a funkcích.',

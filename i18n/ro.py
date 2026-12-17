@@ -22,7 +22,7 @@ T = dict(
    ('Dinamometru rutier', 'Măsurarea puterii și a cuplului pe drum, cu grafice de comparat și de trimis mai departe.'),
    ('Decodor VIN', 'Modelul, motorul, cutia de viteze și echiparea mașinii, citite din VIN.'),
    ('Funcții de service', 'Resetarea inspecțiilor, reset CBS (ulei, plăcuțe, lichid de frână, revizie) și teste de componente.'),
-   ('TPMS', 'Presiunea și temperatura anvelopelor pentru fiecare roată de la senzori TPMS Bluetooth externi sau de la un receptor USB, cu alertă de presiune scăzută sau ridicată.'),
+   ('TPMS', 'Presiunea și temperatura fiecărei anvelope de la senzorii din fabrică BMW (RDC) sau de la senzori TPMS Bluetooth și un receptor USB, cu alertă de presiune scăzută sau ridicată.'),
   ],
   launch=[
    'Contorul launch control arată de câte ori a pornit mașina cu launch control. Aplicația citește această valoare direct din unitatea de comandă a cutiei de viteze, a motorului sau a DSC (sistemul de control al stabilității).',
@@ -41,7 +41,7 @@ T = dict(
   ],
   adapters_note='BMW-urile din seriile G și U conectate printr-un ELM327 obișnuit oferă de regulă date limitate, deoarece în spatele gateway-ului Ethernet sunt disponibili în principal parametrii OBD standard.',
   pro=[
-   'TPMS afișează presiunea și temperatura anvelopelor separat pentru fiecare dintre cele patru roți. Datele provin de la senzori TPMS Bluetooth externi sau de la un receptor USB conectat la telefon, nu de la mufa OBD, așa că funcționează indiferent de modelul mașinii. Senzorii se atribuie roților, se pot seta limite de presiune pentru puntea față și spate, iar aplicația te alertează la presiune scăzută sau ridicată. Presiunea și temperatura anvelopelor pot fi afișate și pe bord.',
+   'TPMS afișează presiunea și temperatura anvelopelor separat pentru fiecare dintre cele patru roți. Datele provin de la senzorii din fabrică BMW (RDC) în mașinile care îi au, sau de la senzori TPMS Bluetooth și un receptor USB în mașinile care nu îi au. Senzorii se atribuie roților, se pot seta limite de presiune pentru puntea față și spate, iar aplicația te alertează la presiune scăzută sau ridicată. Presiunea și temperatura anvelopelor pot fi afișate și pe bord.',
    'Bimmer Dashboard este gratuit. Poate fi descărcat din Google Play, iar toate funcțiile, inclusiv meniul PRO cu citirea erorilor, corecțiile injectoarelor, DPF, bateria, TPMS, dinamometrul rutier, decodorul VIN, funcțiile de service și contorul launch control, sunt disponibile gratuit, fără abonament și fără achiziție.',
   ],
   faq_teaser='Răspunsuri la cele mai frecvente întrebări despre aplicație, adaptoare, mașinile compatibile și funcții.',

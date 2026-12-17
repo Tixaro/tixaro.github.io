@@ -50,7 +50,7 @@ T = {
    ('Hamownia drogowa', 'Pomiar mocy i momentu na drodze, z wykresami do porównania i udostępnienia.'),
    ('Dekoder VIN', 'Model, silnik, skrzynia i wyposażenie auta odczytane z VIN.'),
    ('Funkcje serwisowe', 'Kasowanie inspekcji, reset CBS (olej, klocki, płyn hamulcowy, przegląd) i testy podzespołów.'),
-   ('TPMS', 'Ciśnienie i temperatura opon na każdym kole z zewnętrznych czujników TPMS Bluetooth albo odbiornika USB, z alarmem niskiego lub wysokiego ciśnienia.'),
+   ('TPMS', 'Ciśnienie i temperatura każdej opony z fabrycznych czujników BMW (RDC) albo z czujników TPMS Bluetooth i odbiornika USB, z alarmem za niskiego lub za wysokiego ciśnienia.'),
   ],
   launch=[
    'Licznik launch control pokazuje, ile razy auto startowało z launch control. Aplikacja odczytuje tę wartość prosto ze sterownika skrzyni, silnika albo DSC (układu stabilizacji toru jazdy).',
@@ -69,7 +69,7 @@ T = {
   ],
   adapters_note='BMW serii G i U połączone przez zwykły ELM327 dają zwykle ograniczone dane, bo za bramką Ethernet dostępne są głównie standardowe parametry OBD.',
   pro=[
-   'TPMS pokazuje ciśnienie i temperaturę opon osobno dla każdego z czterech kół. Dane pochodzą z zewnętrznych czujników TPMS Bluetooth albo z odbiornika USB podłączonego do telefonu, a nie z gniazda OBD, więc działają niezależnie od modelu auta. Czujniki przypisuje się do kół, można ustawić progi ciśnienia dla przedniej i tylnej osi, a aplikacja powiadamia o niskim lub wysokim ciśnieniu. Ciśnienie i temperaturę opon można też wyświetlić na pulpicie.',
+   'TPMS pokazuje ciśnienie i temperaturę opon osobno dla każdego z czterech kół. Dane pochodzą z fabrycznych czujników BMW (RDC) w autach, które je mają, albo z czujników TPMS Bluetooth i odbiornika USB w autach bez nich. Czujniki przypisuje się do kół, można ustawić progi ciśnienia dla przedniej i tylnej osi, a aplikacja powiadamia o niskim lub wysokim ciśnieniu. Ciśnienie i temperaturę opon można też wyświetlić na pulpicie.',
    'Bimmer Dashboard jest bezpłatny. Można go pobrać z Google Play, a wszystkie funkcje, w tym menu PRO z odczytem błędów, korektami wtryskiwaczy, DPF, akumulatorem, TPMS, hamownią drogową, dekoderem VIN, funkcjami serwisowymi i licznikiem launch control, są dostępne bezpłatnie, bez subskrypcji i bez zakupu.',
   ],
   faq_teaser='Odpowiedzi na najczęstsze pytania o aplikację, adaptery, obsługiwane auta i funkcje.',
@@ -104,7 +104,7 @@ T = {
    ('Road dyno', 'Power and torque measurement on the road, with charts to compare and share.'),
    ('VIN decoder', "Your car's model, engine, gearbox and equipment, read from the VIN."),
    ('Service functions', 'Inspection reset, CBS reset (oil, brake pads, brake fluid, vehicle check) and component tests.'),
-   ('TPMS', 'Tyre pressure and temperature for each wheel from external Bluetooth TPMS sensors or a USB receiver, with low or high pressure alerts.'),
+   ('TPMS', 'Tyre pressure and temperature of each tyre from the factory BMW sensors (RDC) or from Bluetooth TPMS sensors and a USB receiver, with low or high pressure alerts.'),
   ],
   launch=[
    'The launch control counter shows how many times the car has started with launch control. The app reads this value straight from the gearbox, engine or DSC (stability control) control unit.',
@@ -123,7 +123,7 @@ T = {
   ],
   adapters_note='BMW G and U series cars connected through a plain ELM327 usually provide limited data, because behind the Ethernet gateway mostly standard OBD parameters are available.',
   pro=[
-   'TPMS shows tyre pressure and temperature separately for each of the four wheels. The data comes from external Bluetooth TPMS sensors or a USB receiver connected to the phone, not from the OBD port, so it works regardless of the car model. Sensors are assigned to wheels, pressure limits can be set for the front and rear axle, and the app alerts you to low or high pressure. Tyre pressure and temperature can also be shown on the dashboard.',
+   'TPMS shows tyre pressure and temperature separately for each of the four wheels. The data comes from the factory BMW sensors (RDC) in cars that have them, or from Bluetooth TPMS sensors and a USB receiver in cars without them. Sensors are assigned to wheels, pressure limits can be set for the front and rear axle, and the app alerts you to low or high pressure. Tyre pressure and temperature can also be shown on the dashboard.',
    'Bimmer Dashboard is free. It can be downloaded from Google Play, and all features, including the PRO menu with fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter, are available free of charge, with no subscription or purchase.',
   ],
   faq_teaser='Answers to common questions about the app, adapters, supported cars and features.',
@@ -322,7 +322,7 @@ Key facts:
 - Basic ELM327 clones over Bluetooth or Wi-Fi work with the app, but may show only some parameters.
 - Full list: {ORIGIN}/bimmer-dashboard/#supported-adapters and the same section on each language version of the app page.
 - Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine or DSC control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing. The launch control counter is free.
-- TPMS: tyre pressure and temperature for each of the four wheels, read from external Bluetooth TPMS sensors or a USB receiver connected to the phone (not from the OBD port, so independent of the car model); sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
+- TPMS: tyre pressure and temperature for each of the four wheels, read from the factory BMW sensors (RDC) in cars that have them, or from Bluetooth TPMS sensors or a USB receiver in cars without them; sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
 - Other features: live gauges and charts with recording, acceleration measurement from OBD and GPS, fault codes with descriptions, injector corrections and fuel trims, misfire notification, DPF regeneration status, battery state of health and replacement registration, CBS/SIA service resets, component tests.
 
 ## Pages

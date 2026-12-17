@@ -22,7 +22,7 @@ T = dict(
    ('Banc de puissance sur route', 'Mesure de la puissance et du couple sur route, avec des graphiques à comparer et à partager.'),
    ('Décodeur VIN', 'Modèle, moteur, boîte de vitesses et équipements de la voiture, lus à partir du VIN.'),
    ('Fonctions de service', 'Réinitialisation des inspections, reset CBS (huile, plaquettes, liquide de frein, contrôle véhicule) et tests des organes.'),
-   ('TPMS', "Pression et température des pneus de chaque roue à partir de capteurs TPMS Bluetooth externes ou d'un récepteur USB, avec alerte de pression basse ou élevée."),
+   ('TPMS', "Pression et température de chaque pneu à partir des capteurs d'origine BMW (RDC) ou de capteurs TPMS Bluetooth et d'un récepteur USB, avec alerte de pression basse ou élevée."),
   ],
   launch=[
    "Le compteur de launch control indique combien de fois la voiture a démarré en launch control. L'application lit cette valeur directement dans le calculateur de la boîte de vitesses, du moteur ou du DSC (contrôle de stabilité).",
@@ -41,7 +41,7 @@ T = dict(
   ],
   adapters_note="Les BMW des séries G et U connectées via un simple ELM327 fournissent généralement des données limitées, car derrière la passerelle Ethernet, seuls les paramètres OBD standard sont principalement disponibles.",
   pro=[
-   "TPMS affiche la pression et la température des pneus séparément pour chacune des quatre roues. Les données proviennent de capteurs TPMS Bluetooth externes ou d'un récepteur USB branché au téléphone, et non de la prise OBD ; elles fonctionnent donc quel que soit le modèle de voiture. Les capteurs sont attribués aux roues, des seuils de pression peuvent être définis pour l'essieu avant et l'essieu arrière, et l'application vous alerte en cas de pression basse ou élevée. La pression et la température des pneus peuvent aussi être affichées sur le tableau de bord.",
+   "TPMS affiche la pression et la température des pneus séparément pour chacune des quatre roues. Les données proviennent des capteurs d'origine BMW (RDC) dans les voitures qui en sont équipées, ou de capteurs TPMS Bluetooth et d'un récepteur USB dans les voitures qui n'en ont pas. Les capteurs sont attribués aux roues, des seuils de pression peuvent être définis pour l'essieu avant et l'essieu arrière, et l'application vous alerte en cas de pression basse ou élevée. La pression et la température des pneus peuvent aussi être affichées sur le tableau de bord.",
    "Bimmer Dashboard est gratuite. Elle peut être téléchargée sur Google Play, et toutes les fonctions, y compris le menu PRO avec la lecture des défauts, les corrections d’injecteurs, le FAP/DPF, la batterie, le TPMS, le banc de puissance sur route, le décodeur VIN, les fonctions de service et le compteur de launch control, sont disponibles gratuitement, sans abonnement ni achat.",
   ],
   faq_teaser="Réponses aux questions fréquentes sur l'application, les adaptateurs, les voitures compatibles et les fonctions.",

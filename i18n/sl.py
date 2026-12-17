@@ -22,7 +22,7 @@ T = dict(
    ('Cestni dinamometer', 'Merjenje moči in navora na cesti, z grafi za primerjavo in deljenje.'),
    ('Dekoder VIN', 'Model, motor, menjalnik in oprema avtomobila, prebrani iz VIN.'),
    ('Servisne funkcije', 'Ponastavitev pregledov, ponastavitev CBS (olje, zavorne ploščice, zavorna tekočina, pregled) in testi komponent.'),
-   ('TPMS', 'Tlak in temperatura pnevmatik za vsako kolo z zunanjih senzorjev TPMS Bluetooth ali USB-sprejemnika, z opozorilom na nizek ali visok tlak.'),
+   ('TPMS', 'Tlak in temperatura vsake pnevmatike s tovarniških senzorjev BMW (RDC) ali s senzorjev TPMS Bluetooth in USB-sprejemnika, z opozorilom na nizek ali visok tlak.'),
   ],
   launch=[
    'Števec launch control kaže, kolikokrat je avtomobil štartal z launch control. Aplikacija to vrednost prebere neposredno iz krmilnika menjalnika, motorja ali DSC (sistema za nadzor stabilnosti).',
@@ -41,7 +41,7 @@ T = dict(
   ],
   adapters_note='BMW serij G in U, povezani prek običajnega ELM327, običajno zagotavljajo omejene podatke, ker so za ethernetnim prehodom na voljo predvsem standardni parametri OBD.',
   pro=[
-   'TPMS prikazuje tlak in temperaturo pnevmatik ločeno za vsako od štirih koles. Podatki prihajajo z zunanjih senzorjev TPMS Bluetooth ali USB-sprejemnika, priključenega na telefon, in ne iz vtičnice OBD, zato deluje ne glede na model avtomobila. Senzorje dodeliš kolesom, nastaviš lahko meje tlaka za sprednjo in zadnjo os, aplikacija pa te opozori na nizek ali visok tlak. Tlak in temperaturo pnevmatik je mogoče prikazati tudi na armaturni plošči.',
+   'TPMS prikazuje tlak in temperaturo pnevmatik ločeno za vsako od štirih koles. Podatki prihajajo s tovarniških senzorjev BMW (RDC) v avtomobilih, ki jih imajo, ali s senzorjev TPMS Bluetooth in USB-sprejemnika v avtomobilih brez njih. Senzorje dodeliš kolesom, nastaviš lahko meje tlaka za sprednjo in zadnjo os, aplikacija pa te opozori na nizek ali visok tlak. Tlak in temperaturo pnevmatik je mogoče prikazati tudi na armaturni plošči.',
    'Bimmer Dashboard je brezplačen. Lahko ga preneseš iz Google Play, vse funkcije, vključno z menijem PRO z branjem napak, korekcijami vbrizgalnih šob, DPF, akumulatorjem, TPMS, cestnim dinamometrom, dekoderjem VIN, servisnimi funkcijami in števcem launch control, pa so na voljo brezplačno, brez naročnine in brez nakupa.',
   ],
   faq_teaser='Odgovori na najpogostejša vprašanja o aplikaciji, adapterjih, podprtih avtomobilih in funkcijah.',

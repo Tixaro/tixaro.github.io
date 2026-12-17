@@ -14,7 +14,7 @@ Key facts:
 - Basic ELM327 clones over Bluetooth or Wi-Fi work with the app, but may show only some parameters.
 - Full list: https://tixaro.github.io/bimmer-dashboard/#supported-adapters and the same section on each language version of the app page.
 - Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine or DSC control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing. The launch control counter is free.
-- TPMS: tyre pressure and temperature for each of the four wheels, read from external Bluetooth TPMS sensors or a USB receiver connected to the phone (not from the OBD port, so independent of the car model); sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
+- TPMS: tyre pressure and temperature for each of the four wheels, read from the factory BMW sensors (RDC) in cars that have them, or from Bluetooth TPMS sensors or a USB receiver in cars without them; sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
 - Other features: live gauges and charts with recording, acceleration measurement from OBD and GPS, fault codes with descriptions, injector corrections and fuel trims, misfire notification, DPF regeneration status, battery state of health and replacement registration, CBS/SIA service resets, component tests.
 
 ## Pages

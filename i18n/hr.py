@@ -22,7 +22,7 @@ T = dict(
    ('Cestovni dinamometar', 'Mjerenje snage i momenta na cesti, s grafikonima za usporedbu i dijeljenje.'),
    ('VIN dekoder', 'Model, motor, mjenjač i oprema auta, očitani iz VIN-a.'),
    ('Servisne funkcije', 'Poništavanje inspekcija, reset CBS-a (ulje, kočione pločice, kočiona tekućina, pregled) i testovi sklopova.'),
-   ('TPMS', 'Tlak i temperatura u gumama svakog kotača s vanjskih Bluetooth TPMS senzora ili USB prijamnika, s upozorenjem na nizak ili visok tlak.'),
+   ('TPMS', 'Tlak i temperatura svake gume s tvorničkih BMW senzora (RDC) ili s Bluetooth TPMS senzora i USB prijamnika, s upozorenjem na nizak ili visok tlak.'),
   ],
   launch=[
    'Brojač launch controla pokazuje koliko je puta auto kretao s launch controlom. Aplikacija tu vrijednost očitava izravno iz upravljačke jedinice mjenjača, motora ili DSC-a (sustava za stabilnost vozila).',
@@ -41,7 +41,7 @@ T = dict(
   ],
   adapters_note='BMW serije G i U spojeni preko običnog ELM327 obično daju ograničene podatke jer su iza Ethernet pristupnika dostupni uglavnom standardni OBD parametri.',
   pro=[
-   'TPMS prikazuje tlak i temperaturu u gumama zasebno za svaki od četiri kotača. Podaci dolaze s vanjskih Bluetooth TPMS senzora ili USB prijamnika spojenog na telefon, a ne iz OBD priključka, pa rade neovisno o modelu auta. Senzori se dodjeljuju kotačima, za prednju i stražnju osovinu mogu se postaviti granice tlaka, a aplikacija upozorava na nizak ili visok tlak. Tlak i temperatura u gumama mogu se prikazati i na nadzornoj ploči.',
+   'TPMS prikazuje tlak i temperaturu u gumama zasebno za svaki od četiri kotača. Podaci dolaze s tvorničkih BMW senzora (RDC) u autima koja ih imaju ili s Bluetooth TPMS senzora i USB prijamnika u autima bez njih. Senzori se dodjeljuju kotačima, za prednju i stražnju osovinu mogu se postaviti granice tlaka, a aplikacija upozorava na nizak ili visok tlak. Tlak i temperatura u gumama mogu se prikazati i na nadzornoj ploči.',
    'Bimmer Dashboard je besplatan. Možeš ga preuzeti na Google Playu, a sve funkcije, uključujući izbornik PRO s očitanjem grešaka, korekcijama ubrizgavača, DPF-om, akumulatorom, TPMS-om, cestovnim dinamometrom, VIN dekoderom, servisnim funkcijama i brojačem launch controla, dostupne su besplatno, bez pretplate i bez kupnje.',
   ],
   faq_teaser='Odgovori na najčešća pitanja o aplikaciji, adapterima, podržanim autima i funkcijama.',

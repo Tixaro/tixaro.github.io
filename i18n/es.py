@@ -22,7 +22,7 @@ T = dict(
    ('Banco de potencia en carretera', 'Medición de potencia y par en carretera, con gráficos para comparar y compartir.'),
    ('Decodificador VIN', 'Modelo, motor, caja de cambios y equipamiento del coche, leídos del VIN.'),
    ('Funciones de servicio', 'Borrado de inspecciones, reset CBS (aceite, pastillas, líquido de frenos, revisión) y pruebas de componentes.'),
-   ('TPMS', 'Presión y temperatura de los neumáticos de cada rueda desde sensores TPMS Bluetooth externos o un receptor USB, con aviso de presión baja o alta.'),
+   ('TPMS', 'Presión y temperatura de cada neumático desde los sensores de fábrica BMW (RDC) o desde sensores TPMS Bluetooth y un receptor USB, con aviso de presión baja o alta.'),
   ],
   launch=[
    'El contador de launch control muestra cuántas veces ha arrancado el coche con launch control. La aplicación lee este valor directamente de la centralita de la caja de cambios, del motor o del DSC (control de estabilidad).',
@@ -41,7 +41,7 @@ T = dict(
   ],
   adapters_note='Los BMW de las series G y U conectados mediante un ELM327 sencillo suelen ofrecer datos limitados, porque detrás de la puerta de enlace Ethernet están disponibles sobre todo los parámetros OBD estándar.',
   pro=[
-   'TPMS muestra la presión y la temperatura de los neumáticos por separado para cada una de las cuatro ruedas. Los datos proceden de sensores TPMS Bluetooth externos o de un receptor USB conectado al teléfono, no del puerto OBD, por lo que funcionan independientemente del modelo del coche. Los sensores se asignan a las ruedas, se pueden fijar límites de presión para el eje delantero y el trasero, y la aplicación avisa de presión baja o alta. La presión y la temperatura de los neumáticos también se pueden mostrar en el panel.',
+   'TPMS muestra la presión y la temperatura de los neumáticos por separado para cada una de las cuatro ruedas. Los datos proceden de los sensores de fábrica BMW (RDC) en los coches que los tienen, o de sensores TPMS Bluetooth y un receptor USB en los coches que no los tienen. Los sensores se asignan a las ruedas, se pueden fijar límites de presión para el eje delantero y el trasero, y la aplicación avisa de presión baja o alta. La presión y la temperatura de los neumáticos también se pueden mostrar en el panel.',
    'Bimmer Dashboard es gratis. Se puede descargar en Google Play, y todas las funciones, incluido el menú PRO con la lectura de averías, las correcciones de inyectores, DPF, batería, TPMS, el banco de potencia en carretera, el decodificador VIN, las funciones de servicio y el contador de launch control, están disponibles gratis, sin suscripción ni compra.',
   ],
   faq_teaser='Respuestas a las preguntas más frecuentes sobre la aplicación, los adaptadores, los coches compatibles y las funciones.',
