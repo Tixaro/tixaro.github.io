@@ -196,5 +196,7 @@ SECTIONS = [
    'W PRO → Funkcje serwisowe, w obsługiwanych sterownikach, są testy podzespołów: przepustnicy, pompy wstępnej paliwa, wentylatora chłodnicy, zaworu EGR, nastawnika turbosprężarki, klapy wydechu, żaluzji chłodnicy i dmuchawy klimatyzacji. Test uruchamiasz po potwierdzeniu, przy warunkach podanych na ekranie, np. zaciągniętym hamulcu postojowym, i możesz go zatrzymać wcześniej; które testy są dostępne, zależy od sterownika i wyposażenia auta.'),
   ('Jak sprawdzić korekty mieszanki (STFT i LTFT) w BMW?',
    'Korekty mieszanki krótkoterminowe (STFT) i długoterminowe (LTFT), dla banku 1 i banku 2, są pokazywane na ekranie cylindrów benzyny w PRO → Korekty wtryskiwaczy. Są dostępne w silnikach benzynowych, jeśli sterownik je udostępnia.'),
+  ('Czy Bimmer Dashboard robi kodowanie BMW na Androidzie?',
+   'Nie. Bimmer Dashboard nie wykonuje kodowania FDL ani VO (np. wyłączania Start/Stop czy zmiany opcji wyposażenia). Aplikacja służy do diagnostyki i prac serwisowych: odczytu i kasowania błędów, parametrów na żywo, DPF, rejestracji wymiany akumulatora, resetu CBS i adaptacji, testów podzespołów oraz TPMS.'),
  ]),
 ]
