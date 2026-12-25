@@ -76,7 +76,7 @@ T = {
   ],
   faq_teaser='Odpowiedzi na najczęstsze pytania o aplikację, adaptery, obsługiwane auta i funkcje.',
   faq_title='FAQ Bimmer Dashboard – adaptery OBD2, błędy, DPF i serwis',
-  faq_desc='86 odpowiedzi o diagnostyce BMW i MINI na Androidzie: jaki adapter OBD2 lub ENET wybrać, kasowanie błędów, DPF, rejestracja akumulatora, TPMS i adaptacje.',
+  faq_desc='90 odpowiedzi o diagnostyce BMW i MINI na Androidzie: jaki adapter OBD2 lub ENET wybrać, kasowanie błędów, DPF, rejestracja akumulatora, TPMS i adaptacje.',
   faq_h1='Pytania i odpowiedzi',
   faq_intro='Najczęstsze pytania o aplikację Bimmer Dashboard do diagnostyki BMW i MINI na Androida. Szczegóły funkcji są na <a href="/bimmer-dashboard/">stronie aplikacji</a>.',
   back='← Strona aplikacji',
