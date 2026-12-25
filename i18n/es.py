@@ -23,6 +23,7 @@ T = dict(
    ('Decodificador VIN', 'Modelo, motor, caja de cambios y equipamiento del coche, leídos del VIN.'),
    ('Funciones de servicio', 'Borrado de inspecciones, reset CBS (aceite, pastillas, líquido de frenos, revisión) y pruebas de componentes.'),
    ('TPMS', 'Presión y temperatura de cada neumático desde los sensores de fábrica BMW (RDC) o desde sensores TPMS Bluetooth y un receptor USB, con aviso de presión baja o alta.'),
+   ('Modificaciones del vehículo', 'Para motores modificados: sensor de presión del raíl (Rail), sensor de presión de sobrealimentación MAP y caudalímetro MAF, sensores no estándar y curvas de calibración propias, lecturas separadas para dos bancadas del motor y sensores digitales SENT.'),
   ],
   launch=[
    'El contador de launch control muestra cuántas veces ha arrancado el coche con launch control. La aplicación lee este valor directamente de la centralita de la caja de cambios, del motor o del DSC (control de estabilidad).',
@@ -42,6 +43,7 @@ T = dict(
   adapters_note='Los BMW de las series G y U conectados mediante un ELM327 sencillo suelen ofrecer datos limitados, porque detrás de la puerta de enlace Ethernet están disponibles sobre todo los parámetros OBD estándar.',
   pro=[
    'TPMS muestra la presión y la temperatura de los neumáticos por separado para cada una de las cuatro ruedas. Los datos proceden de los sensores de fábrica BMW (RDC) en los coches que los tienen, o de sensores TPMS Bluetooth y un receptor USB en los coches que no los tienen. Los sensores se asignan a las ruedas, se pueden fijar límites de presión para el eje delantero y el trasero, y la aplicación avisa de presión baja o alta. La presión y la temperatura de los neumáticos también se pueden mostrar en el panel.',
+   'Modificaciones del vehículo es una pantalla del menú PRO para motores modificados. Para el sensor de presión del raíl (Rail), el sensor de presión de sobrealimentación (MAP) y el caudalímetro (MAF) puedes introducir tu propia curva de calibración de un sensor no estándar: de 2 a 64 puntos, cada uno con una señal de entrada y el valor correspondiente. La pantalla muestra en directo la señal del sensor (tensión, frecuencia en Hz o valor SENT) y el valor recalculado con esa curva, es decir, la presión en bar o la masa de aire en kg/h. En motores con dos bancadas hay lecturas separadas para la segunda bancada, y las centralitas de motor más nuevas admiten sensores digitales SENT. La curva se guarda para ese coche si la aplicación puede leer su VIN. La función solo muestra lecturas y no escribe nada en la centralita; las señales disponibles dependen de la centralita del motor.',
    'Bimmer Dashboard es gratis. Se puede descargar en Google Play, y todas las funciones, incluido el menú PRO con la lectura de averías, las correcciones de inyectores, DPF, batería, TPMS, el banco de potencia en carretera, el decodificador VIN, las funciones de servicio y el contador de launch control, están disponibles gratis, sin suscripción ni compra.',
   ],
   faq_teaser='Respuestas a las preguntas más frecuentes sobre la aplicación, los adaptadores, los coches compatibles y las funciones.',

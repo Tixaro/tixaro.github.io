@@ -23,6 +23,7 @@ T = dict(
    ('VIN dekoderis', 'Automobilio modelis, variklis, pavarų dėžė ir įranga, nuskaityti iš VIN.'),
    ('Serviso funkcijos', 'Apžiūrų atstatymas, CBS atstatymas (alyva, kaladėlės, stabdžių skystis, patikra) ir komponentų testai.'),
    ('TPMS', 'Kiekvienos padangos slėgis ir temperatūra iš gamyklinių BMW jutiklių (RDC) arba iš „Bluetooth“ TPMS jutiklių ir USB imtuvo, su įspėjimu apie žemą arba aukštą slėgį.'),
+   ('Automobilio modifikacijos', 'Modifikuotiems varikliams: „Rail“ slėgio jutiklis, pripūtimo slėgio jutiklis MAP ir oro masės matuoklis MAF, nestandartiniai jutikliai ir savos charakteristikos, atskiri rodmenys dviem variklio blokams ir skaitmeniniai SENT jutikliai.'),
   ],
   launch=[
    '„Launch Control“ skaitiklis rodo, kiek kartų automobilis startavo su „launch control“. Programėlė šią reikšmę nuskaito tiesiai iš pavarų dėžės, variklio arba DSC (stabilumo kontrolės sistemos) valdiklio.',
@@ -42,6 +43,7 @@ T = dict(
   adapters_note='BMW G ir U serijos, prijungtos per paprastą ELM327, paprastai pateikia ribotus duomenis, nes už eterneto šliuzo daugiausia prieinami standartiniai OBD parametrai.',
   pro=[
    'TPMS rodo padangų slėgį ir temperatūrą atskirai kiekvienam iš keturių ratų. Duomenys gaunami iš gamyklinių BMW jutiklių (RDC) automobiliuose, kuriuose jie yra, arba iš „Bluetooth“ TPMS jutiklių ir USB imtuvo automobiliuose be jų. Jutikliai priskiriami ratams, priekinei ir galinei ašiai galima nustatyti slėgio ribas, o programėlė įspėja apie žemą arba aukštą slėgį. Padangų slėgį ir temperatūrą galima rodyti ir prietaisų skydelyje.',
+   '„Automobilio modifikacijos“ yra meniu PRO ekranas modifikuotiems varikliams. „Rail“ slėgio jutikliui, pripūtimo slėgio jutikliui (MAP) ir oro masės matuokliui (MAF) galite įvesti savo nestandartinio jutiklio charakteristiką: nuo 2 iki 64 taškų, kiekvienas su įėjimo signalu ir atitinkama verte. Ekrane realiuoju laiku rodomas jutiklio signalas (įtampa, dažnis Hz arba SENT vertė) ir pagal šią charakteristiką perskaičiuota vertė, t. y. slėgis barais arba oro masė kg/h. Varikliuose su dviem blokais yra atskiri antrojo bloko rodmenys, o naujesni variklio valdymo blokai palaiko skaitmeninius SENT jutiklius. Charakteristika išsaugoma konkrečiam automobiliui, jei programėlė gali nuskaityti jo VIN. Funkcija tik rodo rodmenis ir nieko nerašo į valdymo bloką, o galimi signalai priklauso nuo variklio valdymo bloko.',
    'Bimmer Dashboard yra nemokama. Ją galima atsisiųsti iš „Google Play“, o visos funkcijos, įskaitant meniu PRO su klaidų nuskaitymu, purkštukų korekcijomis, DPF, akumuliatoriumi, TPMS, kelio dinamometru, VIN dekoderiu, serviso funkcijomis ir „Launch Control“ skaitikliu, yra prieinamos nemokamai, be prenumeratos ir be pirkimo.',
   ],
   faq_teaser='Atsakymai į dažniausius klausimus apie programėlę, adapterius, palaikomus automobilius ir funkcijas.',

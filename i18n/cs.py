@@ -23,6 +23,7 @@ T = dict(
    ('Dekodér VIN', 'Model, motor, převodovka a výbava auta, přečtené z VIN.'),
    ('Servisní funkce', 'Reset prohlídek, reset CBS (olej, brzdové destičky, brzdová kapalina, prohlídka vozidla) a testy komponentů.'),
    ('TPMS', 'Tlak a teplota každé pneumatiky z továrních snímačů BMW (RDC) nebo ze snímačů TPMS s Bluetooth a USB přijímače, s upozorněním na nízký nebo vysoký tlak.'),
+   ('Úpravy vozidla', 'Pro upravené motory: snímač tlaku v railu (Rail), snímač plnicího tlaku MAP a snímač hmotnosti vzduchu MAF, nestandardní snímače a vlastní charakteristiky, samostatné údaje pro dvě řady válců a digitální snímače SENT.'),
   ],
   launch=[
    'Počítadlo launch control ukazuje, kolikrát auto startovalo s launch control. Aplikace tuto hodnotu načítá přímo z řídicí jednotky převodovky, motoru nebo DSC (systému stabilizace jízdy).',
@@ -42,6 +43,7 @@ T = dict(
   adapters_note='BMW řad G a U připojené přes běžný ELM327 obvykle poskytují jen omezená data, protože za ethernetovou bránou jsou dostupné hlavně standardní parametry OBD.',
   pro=[
    'TPMS ukazuje tlak a teplotu v pneumatikách zvlášť pro každé ze čtyř kol. Data pocházejí z továrních snímačů BMW (RDC) v autech, která je mají, nebo ze snímačů TPMS s Bluetooth a USB přijímače v autech bez nich. Snímače se přiřazují ke kolům, pro přední a zadní nápravu lze nastavit meze tlaku a aplikace upozorní na nízký nebo vysoký tlak. Tlak a teplotu v pneumatikách lze zobrazit i na přístrojové desce.',
+   'Úpravy vozidla je obrazovka v menu PRO pro upravené motory. Pro snímač tlaku v railu (Rail), snímač plnicího tlaku (MAP) a snímač hmotnosti vzduchu (MAF) můžeš zadat vlastní charakteristiku nestandardního snímače: 2 až 64 bodů, každý se vstupním signálem a odpovídající hodnotou. Obrazovka ukazuje živě signál snímače (napětí, frekvenci v Hz nebo hodnotu SENT) a hodnotu přepočtenou podle této charakteristiky, tedy tlak v barech nebo hmotnost vzduchu v kg/h. U motorů se dvěma řadami válců jsou samostatné údaje pro druhou řadu a novější řídicí jednotky podporují digitální snímače SENT. Charakteristika se uloží pro dané auto, pokud aplikace přečte jeho VIN. Funkce pouze zobrazuje údaje a nic nezapisuje do řídicí jednotky; dostupné signály závisí na řídicí jednotce motoru.',
    'Bimmer Dashboard je zdarma. Můžeš si ho stáhnout na Google Play a všechny funkce, včetně menu PRO se čtením závad, korekcemi vstřikovačů, DPF, baterií, TPMS, silničním dynamometrem, dekodérem VIN, servisními funkcemi a počítadlem launch control, jsou dostupné zdarma, bez předplatného a bez nákupu.',
   ],
   faq_teaser='Odpovědi na nejčastější otázky o aplikaci, adaptérech, podporovaných autech a funkcích.',

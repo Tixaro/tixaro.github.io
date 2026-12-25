@@ -23,6 +23,7 @@ T = dict(
    ('Dekoder VIN', 'Model, motor, menjalnik in oprema avtomobila, prebrani iz VIN.'),
    ('Servisne funkcije', 'Ponastavitev pregledov, ponastavitev CBS (olje, zavorne ploščice, zavorna tekočina, pregled) in testi komponent.'),
    ('TPMS', 'Tlak in temperatura vsake pnevmatike s tovarniških senzorjev BMW (RDC) ali s senzorjev TPMS Bluetooth in USB-sprejemnika, z opozorilom na nizek ali visok tlak.'),
+   ('Predelave vozila', 'Za predelane motorje: senzor tlaka v railu (Rail), senzor tlaka polnjenja MAP in merilnik mase zraka MAF, nestandardni senzorji in lastne karakteristike, ločeni odčitki za dve vrsti valjev in digitalni senzorji SENT.'),
   ],
   launch=[
    'Števec launch control kaže, kolikokrat je avtomobil štartal z launch control. Aplikacija to vrednost prebere neposredno iz krmilnika menjalnika, motorja ali DSC (sistema za nadzor stabilnosti).',
@@ -42,6 +43,7 @@ T = dict(
   adapters_note='BMW serij G in U, povezani prek običajnega ELM327, običajno zagotavljajo omejene podatke, ker so za ethernetnim prehodom na voljo predvsem standardni parametri OBD.',
   pro=[
    'TPMS prikazuje tlak in temperaturo pnevmatik ločeno za vsako od štirih koles. Podatki prihajajo s tovarniških senzorjev BMW (RDC) v avtomobilih, ki jih imajo, ali s senzorjev TPMS Bluetooth in USB-sprejemnika v avtomobilih brez njih. Senzorje dodeliš kolesom, nastaviš lahko meje tlaka za sprednjo in zadnjo os, aplikacija pa te opozori na nizek ali visok tlak. Tlak in temperaturo pnevmatik je mogoče prikazati tudi na armaturni plošči.',
+   'Predelave vozila je zaslon v meniju PRO za predelane motorje. Za senzor tlaka v railu (Rail), senzor tlaka polnjenja (MAP) in merilnik mase zraka (MAF) lahko vneseš lastno karakteristiko nestandardnega senzorja: od 2 do 64 točk, vsaka z vhodnim signalom in pripadajočo vrednostjo. Zaslon v živo prikazuje signal senzorja (napetost, frekvenco v Hz ali vrednost SENT) in vrednost, preračunano po tej karakteristiki, torej tlak v barih ali maso zraka v kg/h. Pri motorjih z dvema vrstama valjev so na voljo ločeni odčitki za drugo vrsto, novejši krmilniki motorja pa podpirajo digitalne senzorje SENT. Karakteristika se shrani za ta avtomobil, če aplikacija lahko prebere njegov VIN. Funkcija samo prikazuje odčitke in ničesar ne zapisuje v krmilnik, razpoložljivi signali pa so odvisni od krmilnika motorja.',
    'Bimmer Dashboard je brezplačen. Lahko ga preneseš iz Google Play, vse funkcije, vključno z menijem PRO z branjem napak, korekcijami vbrizgalnih šob, DPF, akumulatorjem, TPMS, cestnim dinamometrom, dekoderjem VIN, servisnimi funkcijami in števcem launch control, pa so na voljo brezplačno, brez naročnine in brez nakupa.',
   ],
   faq_teaser='Odgovori na najpogostejša vprašanja o aplikaciji, adapterjih, podprtih avtomobilih in funkcijah.',

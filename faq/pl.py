@@ -198,5 +198,7 @@ SECTIONS = [
    'Korekty mieszanki krótkoterminowe (STFT) i długoterminowe (LTFT), dla banku 1 i banku 2, są pokazywane na ekranie cylindrów benzyny w PRO → Korekty wtryskiwaczy. Są dostępne w silnikach benzynowych, jeśli sterownik je udostępnia.'),
   ('Czy Bimmer Dashboard robi kodowanie BMW na Androidzie?',
    'Nie. Bimmer Dashboard nie wykonuje kodowania FDL ani VO (np. wyłączania Start/Stop czy zmiany opcji wyposażenia). Aplikacja służy do diagnostyki i prac serwisowych: odczytu i kasowania błędów, parametrów na żywo, DPF, rejestracji wymiany akumulatora, resetu CBS i adaptacji, testów podzespołów oraz TPMS.'),
+  ('Jak ustawić niestandardowy czujnik Rail, MAP albo MAF po modyfikacji silnika?',
+   'Otwórz PRO → Modyfikacje samochodu i wybierz czujnik: ciśnienia Rail, ciśnienia doładowania MAP albo przepływomierz MAF. Wpisz własną charakterystykę, od 2 do 64 punktów, po jednym w wierszu w postaci sygnał = wartość, np. 0.50 = 0 i 4.50 = 2700 dla czujnika Rail. Ekran pokazuje na żywo sygnał czujnika (napięcie, Hz albo SENT) i przeliczoną wartość: ciśnienie w barach albo masę powietrza w kg/h, a dla porównania także wartość podawaną przez sterownik. Są osobne odczyty dla dwóch banków silnika i obsługa cyfrowych czujników SENT w nowszych sterownikach. Charakterystyka zapisuje się dla tego auta, jeśli aplikacja odczyta VIN. Funkcja tylko wyświetla wskazania i nie zmienia ustawień sterownika. Dostępne czujniki zależą od sterownika silnika.'),
  ]),
 ]

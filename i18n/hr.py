@@ -23,6 +23,7 @@ T = dict(
    ('VIN dekoder', 'Model, motor, mjenjač i oprema auta, očitani iz VIN-a.'),
    ('Servisne funkcije', 'Poništavanje inspekcija, reset CBS-a (ulje, kočione pločice, kočiona tekućina, pregled) i testovi sklopova.'),
    ('TPMS', 'Tlak i temperatura svake gume s tvorničkih BMW senzora (RDC) ili s Bluetooth TPMS senzora i USB prijamnika, s upozorenjem na nizak ili visok tlak.'),
+   ('Preinake vozila', 'Za preinačene motore: senzor tlaka u railu (Rail), senzor tlaka prednabijanja MAP i mjerač mase zraka MAF, nestandardni senzori i vlastite karakteristike, zasebna očitanja za dvije strane motora i digitalni SENT senzori.'),
   ],
   launch=[
    'Brojač launch controla pokazuje koliko je puta auto kretao s launch controlom. Aplikacija tu vrijednost očitava izravno iz upravljačke jedinice mjenjača, motora ili DSC-a (sustava za stabilnost vozila).',
@@ -42,6 +43,7 @@ T = dict(
   adapters_note='BMW serije G i U spojeni preko običnog ELM327 obično daju ograničene podatke jer su iza Ethernet pristupnika dostupni uglavnom standardni OBD parametri.',
   pro=[
    'TPMS prikazuje tlak i temperaturu u gumama zasebno za svaki od četiri kotača. Podaci dolaze s tvorničkih BMW senzora (RDC) u autima koja ih imaju ili s Bluetooth TPMS senzora i USB prijamnika u autima bez njih. Senzori se dodjeljuju kotačima, za prednju i stražnju osovinu mogu se postaviti granice tlaka, a aplikacija upozorava na nizak ili visok tlak. Tlak i temperatura u gumama mogu se prikazati i na nadzornoj ploči.',
+   'Preinake vozila je zaslon u izborniku PRO za preinačene motore. Za senzor tlaka u railu (Rail), senzor tlaka prednabijanja (MAP) i mjerač mase zraka (MAF) možeš unijeti vlastitu karakteristiku nestandardnog senzora: od 2 do 64 točke, svaka s ulaznim signalom i pripadajućom vrijednošću. Zaslon uživo prikazuje signal senzora (napon, frekvenciju u Hz ili SENT vrijednost) i vrijednost preračunatu prema toj karakteristici, odnosno tlak u barima ili masu zraka u kg/h. Kod motora s dvije strane postoje zasebna očitanja za drugu stranu, a novije upravljačke jedinice motora podržavaju digitalne SENT senzore. Karakteristika se sprema za taj auto ako aplikacija može očitati njegov VIN. Funkcija samo prikazuje očitanja i ništa ne zapisuje u upravljačku jedinicu, a dostupni signali ovise o upravljačkoj jedinici motora.',
    'Bimmer Dashboard je besplatan. Možeš ga preuzeti na Google Playu, a sve funkcije, uključujući izbornik PRO s očitanjem grešaka, korekcijama ubrizgavača, DPF-om, akumulatorom, TPMS-om, cestovnim dinamometrom, VIN dekoderom, servisnim funkcijama i brojačem launch controla, dostupne su besplatno, bez pretplate i bez kupnje.',
   ],
   faq_teaser='Odgovori na najčešća pitanja o aplikaciji, adapterima, podržanim autima i funkcijama.',

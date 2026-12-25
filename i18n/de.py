@@ -23,6 +23,7 @@ T = dict(
    ('VIN-Decoder', 'Modell, Motor, Getriebe und Ausstattung des Autos, aus dem VIN ausgelesen.'),
    ('Servicefunktionen', 'Inspektionsrückstellung, CBS-Reset (Öl, Bremsbeläge, Bremsflüssigkeit, Fahrzeugcheck) und Bauteiltests.'),
    ('TPMS', 'Reifendruck und Reifentemperatur jedes Reifens von den werkseitigen BMW-Sensoren (RDC) oder von Bluetooth-TPMS-Sensoren und einem USB-Empfänger, mit Warnung bei zu niedrigem oder zu hohem Druck.'),
+   ('Fahrzeugmodifikationen', 'Für modifizierte Motoren: Raildrucksensor (Rail), Ladedrucksensor MAP und Luftmassenmesser MAF, nicht serienmäßige Sensoren und eigene Kennlinien, getrennte Messwerte für zwei Motorbänke und digitale SENT-Sensoren.'),
   ],
   launch=[
    'Der Launch-Control-Zähler zeigt, wie oft das Auto mit Launch Control gestartet ist. Die App liest diesen Wert direkt aus dem Steuergerät des Getriebes, des Motors oder des DSC (Fahrstabilitätsregelung) aus.',
@@ -42,6 +43,7 @@ T = dict(
   adapters_note='BMW der Baureihen G und U liefern über einen einfachen ELM327 meist nur eingeschränkte Daten, weil hinter dem Ethernet-Gateway hauptsächlich Standard-OBD-Parameter verfügbar sind.',
   pro=[
    'TPMS zeigt Reifendruck und Reifentemperatur für jedes der vier Räder einzeln an. Die Daten stammen von den werkseitigen BMW-Sensoren (RDC) in Fahrzeugen, die diese haben, oder von Bluetooth-TPMS-Sensoren und einem USB-Empfänger in Fahrzeugen ohne diese. Die Sensoren werden den Rädern zugeordnet, für Vorder- und Hinterachse lassen sich Druckgrenzen festlegen, und die App warnt bei zu niedrigem oder zu hohem Druck. Reifendruck und Reifentemperatur lassen sich auch auf dem Dashboard anzeigen.',
+   'Fahrzeugmodifikationen ist ein Bildschirm im Menü PRO für modifizierte Motoren. Für den Raildrucksensor (Rail), den Ladedrucksensor (MAP) und den Luftmassenmesser (MAF) kannst du eine eigene Kennlinie für einen nicht serienmäßigen Sensor eingeben: 2 bis 64 Punkte, jeweils ein Eingangssignal und der zugehörige Wert. Der Bildschirm zeigt live das Sensorsignal (Spannung, Frequenz in Hz oder SENT-Wert) und den mit dieser Kennlinie berechneten Wert, also Druck in bar oder Luftmasse in kg/h. Bei Motoren mit zwei Bänken gibt es getrennte Messwerte für die zweite Bank, und neuere Motorsteuergeräte unterstützen digitale SENT-Sensoren. Die Kennlinie wird für das jeweilige Auto gespeichert, wenn die App dessen VIN auslesen kann. Die Funktion zeigt nur Werte an und schreibt nichts ins Steuergerät; welche Signale verfügbar sind, hängt vom Motorsteuergerät ab.',
    'Bimmer Dashboard ist kostenlos. Du kannst es bei Google Play herunterladen, und alle Funktionen, auch das Menü PRO mit Fehlerauslesen, Injektorkorrekturen, DPF, Batterie, TPMS, Straßen-Leistungsprüfstand, VIN-Decoder, Servicefunktionen und Launch-Control-Zähler, sind kostenlos verfügbar, ohne Abo und ohne Kauf.',
   ],
   faq_teaser='Antworten auf häufige Fragen zur App, zu Adaptern, unterstützten Autos und Funktionen.',

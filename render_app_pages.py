@@ -51,6 +51,7 @@ T = {
    ('Dekoder VIN', 'Model, silnik, skrzynia i wyposażenie auta odczytane z VIN.'),
    ('Funkcje serwisowe', 'Kasowanie inspekcji, reset CBS (olej, klocki, płyn hamulcowy, przegląd) i testy podzespołów.'),
    ('TPMS', 'Ciśnienie i temperatura każdej opony z fabrycznych czujników BMW (RDC) albo z czujników TPMS Bluetooth i odbiornika USB, z alarmem za niskiego lub za wysokiego ciśnienia.'),
+   ('Modyfikacje samochodu', 'Dla zmodyfikowanych silników: czujnik ciśnienia Rail, czujnik doładowania MAP i przepływomierz MAF, niestandardowe czujniki i własne charakterystyki, osobne odczyty dla dwóch banków silnika i cyfrowe czujniki SENT.'),
   ],
   launch=[
    'Licznik launch control pokazuje, ile razy auto startowało z launch control. Aplikacja odczytuje tę wartość prosto ze sterownika skrzyni, silnika albo DSC (układu stabilizacji toru jazdy).',
@@ -70,11 +71,12 @@ T = {
   adapters_note='BMW serii G i U połączone przez zwykły ELM327 dają zwykle ograniczone dane, bo za bramką Ethernet dostępne są głównie standardowe parametry OBD.',
   pro=[
    'TPMS pokazuje ciśnienie i temperaturę opon osobno dla każdego z czterech kół. Dane pochodzą z fabrycznych czujników BMW (RDC) w autach, które je mają, albo z czujników TPMS Bluetooth i odbiornika USB w autach bez nich. Czujniki przypisuje się do kół, można ustawić progi ciśnienia dla przedniej i tylnej osi, a aplikacja powiadamia o niskim lub wysokim ciśnieniu. Ciśnienie i temperaturę opon można też wyświetlić na pulpicie.',
+   'Modyfikacje samochodu to ekran w menu PRO dla zmodyfikowanych silników. Dla czujnika ciśnienia Rail, czujnika ciśnienia doładowania MAP i przepływomierza MAF możesz wpisać własną charakterystykę niestandardowego czujnika: od 2 do 64 punktów, sygnał wejściowy i odpowiadającą mu wartość. Ekran pokazuje na żywo sygnał czujnika (napięcie, częstotliwość w Hz albo wartość SENT) i wartość przeliczoną według tej charakterystyki, czyli ciśnienie w barach albo masę powietrza w kg/h. W silnikach z dwoma bankami są osobne odczyty dla drugiego banku, a w nowszych sterownikach obsługiwane są cyfrowe czujniki SENT. Charakterystyka zapisuje się dla danego auta, jeśli aplikacja odczyta jego VIN. Funkcja tylko wyświetla wskazania i niczego nie zapisuje w sterowniku, a dostępne sygnały zależą od sterownika silnika.',
    'Bimmer Dashboard jest bezpłatny. Można go pobrać z Google Play, a wszystkie funkcje, w tym menu PRO z odczytem błędów, korektami wtryskiwaczy, DPF, akumulatorem, TPMS, hamownią drogową, dekoderem VIN, funkcjami serwisowymi i licznikiem launch control, są dostępne bezpłatnie, bez subskrypcji i bez zakupu.',
   ],
   faq_teaser='Odpowiedzi na najczęstsze pytania o aplikację, adaptery, obsługiwane auta i funkcje.',
   faq_title='FAQ Bimmer Dashboard – adaptery OBD2, błędy, DPF i serwis',
-  faq_desc='85 odpowiedzi o diagnostyce BMW i MINI na Androidzie: jaki adapter OBD2 lub ENET wybrać, kasowanie błędów, DPF, rejestracja akumulatora, TPMS i adaptacje.',
+  faq_desc='86 odpowiedzi o diagnostyce BMW i MINI na Androidzie: jaki adapter OBD2 lub ENET wybrać, kasowanie błędów, DPF, rejestracja akumulatora, TPMS i adaptacje.',
   faq_h1='Pytania i odpowiedzi',
   faq_intro='Najczęstsze pytania o aplikację Bimmer Dashboard do diagnostyki BMW i MINI na Androida. Szczegóły funkcji są na <a href="/bimmer-dashboard/">stronie aplikacji</a>.',
   back='← Strona aplikacji',
@@ -105,6 +107,7 @@ T = {
    ('VIN decoder', "Your car's model, engine, gearbox and equipment, read from the VIN."),
    ('Service functions', 'Inspection reset, CBS reset (oil, brake pads, brake fluid, vehicle check) and component tests.'),
    ('TPMS', 'Tyre pressure and temperature of each tyre from the factory BMW sensors (RDC) or from Bluetooth TPMS sensors and a USB receiver, with low or high pressure alerts.'),
+   ('Vehicle modifications', 'For modified engines: fuel rail pressure (Rail), boost pressure (MAP) and mass airflow (MAF) sensors, non-standard sensors and custom calibration curves, separate readings for two engine banks, and digital SENT sensors.'),
   ],
   launch=[
    'The launch control counter shows how many times the car has started with launch control. The app reads this value straight from the gearbox, engine or DSC (stability control) control unit.',
@@ -124,6 +127,7 @@ T = {
   adapters_note='BMW G and U series cars connected through a plain ELM327 usually provide limited data, because behind the Ethernet gateway mostly standard OBD parameters are available.',
   pro=[
    'TPMS shows tyre pressure and temperature separately for each of the four wheels. The data comes from the factory BMW sensors (RDC) in cars that have them, or from Bluetooth TPMS sensors and a USB receiver in cars without them. Sensors are assigned to wheels, pressure limits can be set for the front and rear axle, and the app alerts you to low or high pressure. Tyre pressure and temperature can also be shown on the dashboard.',
+   'Vehicle modifications is a screen in the PRO menu for modified engines. For the fuel rail pressure sensor (Rail), the boost pressure sensor (MAP) and the mass airflow sensor (MAF) you can enter your own calibration curve for a non-standard sensor: 2 to 64 points, each an input signal and the matching value. The screen shows the live sensor signal (voltage, frequency in Hz or SENT value) and the value recalculated with that curve, that is pressure in bar or air mass in kg/h. On engines with two banks there are separate readings for the second bank, and newer engine control units support digital SENT sensors. The curve is saved for the car if the app can read its VIN. The feature only displays readings and writes nothing to the control unit, and the available signals depend on the engine control unit.',
    'Bimmer Dashboard is free. It can be downloaded from Google Play, and all features, including the PRO menu with fault reading, injector corrections, DPF, battery, TPMS, road dyno, VIN decoder, service functions and the launch control counter, are available free of charge, with no subscription or purchase.',
   ],
   faq_teaser='Answers to common questions about the app, adapters, supported cars and features.',
@@ -323,6 +327,7 @@ Key facts:
 - Full list: {ORIGIN}/bimmer-dashboard/#supported-adapters and the same section on each language version of the app page.
 - Launch control counter (PRO → Gearbox): reads how many times the car started with launch control from the gearbox, engine or DSC control unit; shows the reading history (up to 10 earlier readings) and, where the control unit stores it, counter resets and gearbox wear statistics clearings with the odometer at the last clearing. The launch control counter is free.
 - TPMS: tyre pressure and temperature for each of the four wheels, read from the factory BMW sensors (RDC) in cars that have them, or from Bluetooth TPMS sensors or a USB receiver in cars without them; sensors assigned to wheels, pressure limits per axle, low/high pressure alerts, readings can be shown on the dashboard.
+- Vehicle modifications (PRO → Vehicle modifications): for modified engines; fuel rail pressure (Rail), boost pressure (MAP) and mass airflow (MAF) sensors, including non-standard sensors with custom calibration curves of 2 to 64 points; live preview of the sensor signal (voltage, Hz or SENT) and the recalculated value (pressure in bar or air mass in kg/h); separate readings for two engine banks; digital SENT sensors in newer engine control units. Display only, nothing is written to the control unit. Available signals depend on the engine control unit.
 - Other features: live gauges and charts with recording, acceleration measurement from OBD and GPS, fault codes with descriptions, injector corrections and fuel trims, misfire notification, DPF regeneration status, battery state of health and replacement registration, CBS/SIA service resets, component tests.
 
 ## Pages

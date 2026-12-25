@@ -23,6 +23,7 @@ T = dict(
    ('Decodor VIN', 'Modelul, motorul, cutia de viteze și echiparea mașinii, citite din VIN.'),
    ('Funcții de service', 'Resetarea inspecțiilor, reset CBS (ulei, plăcuțe, lichid de frână, revizie) și teste de componente.'),
    ('TPMS', 'Presiunea și temperatura fiecărei anvelope de la senzorii din fabrică BMW (RDC) sau de la senzori TPMS Bluetooth și un receptor USB, cu alertă de presiune scăzută sau ridicată.'),
+   ('Modificări vehicul', 'Pentru motoare modificate: senzor de presiune rail (Rail), senzor de presiune de supraalimentare MAP și debitmetru MAF, senzori nestandard și curbe de calibrare proprii, citiri separate pentru două bancuri ale motorului și senzori digitali SENT.'),
   ],
   launch=[
    'Contorul launch control arată de câte ori a pornit mașina cu launch control. Aplicația citește această valoare direct din unitatea de comandă a cutiei de viteze, a motorului sau a DSC (sistemul de control al stabilității).',
@@ -42,6 +43,7 @@ T = dict(
   adapters_note='BMW-urile din seriile G și U conectate printr-un ELM327 obișnuit oferă de regulă date limitate, deoarece în spatele gateway-ului Ethernet sunt disponibili în principal parametrii OBD standard.',
   pro=[
    'TPMS afișează presiunea și temperatura anvelopelor separat pentru fiecare dintre cele patru roți. Datele provin de la senzorii din fabrică BMW (RDC) în mașinile care îi au, sau de la senzori TPMS Bluetooth și un receptor USB în mașinile care nu îi au. Senzorii se atribuie roților, se pot seta limite de presiune pentru puntea față și spate, iar aplicația te alertează la presiune scăzută sau ridicată. Presiunea și temperatura anvelopelor pot fi afișate și pe bord.',
+   'Modificări vehicul este un ecran din meniul PRO pentru motoare modificate. Pentru senzorul de presiune rail (Rail), senzorul de presiune de supraalimentare (MAP) și debitmetrul (MAF) poți introduce propria curbă de calibrare pentru un senzor nestandard: între 2 și 64 de puncte, fiecare cu un semnal de intrare și valoarea corespunzătoare. Ecranul afișează în timp real semnalul senzorului (tensiune, frecvență în Hz sau valoare SENT) și valoarea recalculată după această curbă, adică presiunea în bari sau masa de aer în kg/h. La motoarele cu două bancuri există citiri separate pentru al doilea banc, iar unitățile de comandă a motorului mai noi acceptă senzori digitali SENT. Curba se salvează pentru mașina respectivă dacă aplicația îi poate citi VIN-ul. Funcția doar afișează citiri și nu scrie nimic în unitatea de comandă, iar semnalele disponibile depind de unitatea de comandă a motorului.',
    'Bimmer Dashboard este gratuit. Poate fi descărcat din Google Play, iar toate funcțiile, inclusiv meniul PRO cu citirea erorilor, corecțiile injectoarelor, DPF, bateria, TPMS, dinamometrul rutier, decodorul VIN, funcțiile de service și contorul launch control, sunt disponibile gratuit, fără abonament și fără achiziție.',
   ],
   faq_teaser='Răspunsuri la cele mai frecvente întrebări despre aplicație, adaptoare, mașinile compatibile și funcții.',
